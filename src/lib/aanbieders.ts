@@ -195,7 +195,7 @@ export const aanbieders: Aanbieder[] = [
       bedrag: '€60 korting',
       bedragKort: '€60 totaal',
       deal: '3x €20 korting op je eerste 3 bestellingen',
-      voorwaarden: 'Geldig voor nieuwe klanten · Met onze kortingscode · Geldig t.e.m. 01/01/2027 · 3x €20 op de eerste 3 bestellingen',
+      voorwaarden: 'Geldig voor nieuwe klanten · Met onze kortingscode · Geldig t.e.m. 31/12/2027 · 3x €20 op de eerste 3 bestellingen',
       beschrijving: 'Krijg 3× €20 korting verspreid over je eerste 3 Foodbag-bestellingen. Totale besparing: €60. Gebruik onze kortingscode bij het afrekenen.',
     },
     ctaSubtekst: '3× €20 korting · met onze kortingscode',

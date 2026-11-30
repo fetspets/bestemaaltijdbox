@@ -84,7 +84,7 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       bedrag: "60 € de réduction",
       bedragKort: "60 € au total",
       deal: "3 × 20 € de réduction sur vos 3 premières commandes",
-      voorwaarden: "Réservé aux nouveaux clients · avec notre code promo · valable jusqu’au 01/01/2027 · 3 × 20 € sur les 3 premières commandes · livre en Wallonie",
+      voorwaarden: "Réservé aux nouveaux clients · avec notre code promo · valable jusqu’au 31/12/2027 · 3 × 20 € sur les 3 premières commandes · livre en Wallonie",
       beschrijving: "Recevez 3 × 20 € de réduction répartis sur vos trois premières commandes Foodbag, soit 60 € d'économie. Utilisez notre code promo lors du paiement. Livraison gratuite dans tout le pays.",
     },
     tagline: 'Ingrédients belges en circuit court — livre aussi en Wallonie',
