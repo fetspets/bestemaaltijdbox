@@ -130,7 +130,7 @@ export const blogPosts: BlogPost[] = [
       { q: 'Kan ik mijn maaltijdbox pauzeren tijdens de feestdagen?', a: 'Ja. Bij HelloFresh, Marley Spoon, Foodbag en Factor kan je een of meerdere weken overslaan zonder op te zeggen. Doe het wel vóór de deadline, anders wordt je box nog geleverd en aangerekend.' },
       { q: 'Welke maaltijdbox is het snelst in een drukke decembermaand?', a: 'Factor, omdat je de maaltijden enkel opwarmt. Wil je toch zelf koken, dan is Foodprepper het snelst: klaar in maximaal 15 minuten.' },
     ],
-    relatedSlugs: ['hellofresh-peugeot-molens-actie', 'hellofresh-pauzeren-week-overslaan', 'foodbag-opzeggen'],
+    relatedSlugs: ['hellofresh-pauzeren-week-overslaan', 'foodbag-opzeggen', 'maaltijdbox-zonder-abonnement-belgie'],
     relatedLinks: [
       { label: 'HelloFresh pauzeren of een week overslaan', href: '/blog/hellofresh-pauzeren-week-overslaan' },
       { label: 'Foodbag opzeggen of pauzeren', href: '/blog/foodbag-opzeggen' },
