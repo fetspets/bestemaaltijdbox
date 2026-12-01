@@ -12,6 +12,72 @@ import type { BlogPost } from '../blog';
  * kan wegvallen.
  */
 export const blogFr: Record<string, Partial<BlogPost>> = {
+  'gezond-eten-januari-goede-voornemens': {
+    titel: 'Bonnes résolutions 2027 : manger sainement en janvier sans cuisiner tous les soirs',
+    metaTitle: 'Manger sain en janvier sans cuisiner : ce qui tient vraiment ?',
+    metaDescription: "La plupart des résolutions ne passent pas février. Quelle box repas vous aide à tenir, combien coûte vraiment une semaine, et quel piège vaut mieux éviter ?",
+    excerpt: "Manger plus sainement fait chaque année partie des résolutions les plus populaires, mais elle cède souvent faute de temps. Deux approches qui facilitent les choses : ne pas cuisiner avec Factor, ou cuisiner vite et léger avec HelloFresh. Prix, labels et pièges.",
+    content: [
+      { type: 'p', text: "Manger plus sainement figure chaque année en haut de la liste des bonnes résolutions. Le problème est rarement la volonté, mais la pratique quotidienne : après une longue journée, il faut encore décider quoi manger, faire les courses et cuisiner. C'est là que la plupart des gens décrochent, souvent avant la fin de janvier." },
+      { type: 'p', text: "Une box repas supprime une partie de ces décisions. Il y a grosso modo deux façons de s'y prendre : ne pas cuisiner du tout, ou cuisiner rapidement des recettes déjà équilibrées. Nous comparons les deux, avec les prix affichés sur les sites des fournisseurs au 1er décembre 2026." },
+      {
+        type: 'notitie',
+        kop: 'Vérifié le 1er décembre 2026',
+        achtergrond: '#F0FDF4',
+        rand: '#86EFAC',
+        regels: [
+          { label: 'Factor :', tekst: "plats prêts à réchauffer dans les styles Riche en protéines (au moins 30 g), Calories maîtrisées (environ 550 kcal), Keto (moins de 15 g de glucides), Pescétarien et Chef's Choice. À partir de 8,79 € par repas dès 12 repas, plus 5,99 € de livraison." },
+          { label: 'HelloFresh :', tekst: "recettes marquées « Calories maîtrisées » ou « Riche en protéines » dans le menu de la semaine, parmi plus de 80 plats. Les nouveaux clients reçoivent via notre lien jusqu'à 70 € de réduction sur leurs 3 premières box." },
+        ],
+      },
+      { type: 'h2', text: 'Approche 1 : ne pas cuisiner du tout avec Factor' },
+      { type: 'p', text: "Factor (groupe HelloFresh) livre des plats fraîchement préparés que vous réchauffez simplement 2 à 3 minutes. Vous choisissez chaque semaine parmi environ 27 plats, classés par style alimentaire. Pour une résolution « manger sain », deux styles sont intéressants : Riche en protéines, avec au moins 30 grammes de protéines par repas, et Calories maîtrisées, avec des repas d'environ 550 kcal. Pour peu de glucides, il y a Keto." },
+      { type: 'p', text: "Le grand avantage : rien à décider ni à peser. Les portions et valeurs nutritionnelles sont fixes, ce qui aide à rester constant quelques semaines. Factor livre dans toute la Belgique, Wallonie comprise." },
+      { type: 'h2', text: 'Combien coûte Factor par semaine ?' },
+      { type: 'p', text: "Plus vous prenez de repas par semaine, moins le repas coûte cher. Voici les prix affichés par Factor au 1er décembre 2026, plus 5,99 € de livraison par box :" },
+      { type: 'ul', items: [
+        '4 repas : 11,49 € par repas (45,96 € la box)',
+        '6 repas : 9,99 € par repas (59,94 €)',
+        '8 repas : 9,49 € par repas (75,92 €)',
+        '10 repas : 9,19 € par repas (91,90 €)',
+        '12 repas ou plus : 8,79 € par repas (à partir de 105,48 €)',
+      ] },
+      { type: 'p', html: true, text: 'Via notre lien, les nouveaux clients reçoivent jusqu’à 40 % de réduction sur la première box, puis encore une réduction sur les box 2 à 4. Toutes les conditions sur <a href="/fr/code-promo/factor" style="color:#1B4332;font-weight:600;text-decoration:underline">notre page code promo Factor</a>.' },
+      { type: 'cta', tekst: 'Voir les styles alimentaires de Factor', slug: 'factor' },
+      { type: 'h2', text: 'Approche 2 : cuisiner vite et léger avec HelloFresh' },
+      { type: 'p', text: "Vous préférez cuisiner, mais sans réfléchir au menu ? HelloFresh est un bon compromis. Dans le menu de la semaine, de nombreuses recettes portent le label Calories maîtrisées ou Riche en protéines. Sur le menu du 5 au 11 décembre, nous en avons compté par exemple environ 27 « Calories maîtrisées » et 18 « Riche en protéines ». Il suffit de filtrer en choisissant vos recettes." },
+      { type: 'p', text: "L'avantage par rapport à Factor : vous mangez frais, c'est moins cher par portion et toute la famille peut suivre. L'inconvénient : vous passez encore 20 à 40 minutes en cuisine. Si vous manquez vraiment de temps, choisissez les recettes « Super rapide »." },
+      { type: 'p', html: true, text: 'Les nouveaux clients reçoivent via notre lien jusqu’à 70 € de réduction, répartis sur les 3 premières box (45 € + 15 € + 10 €). <a href="/fr/code-promo/hellofresh" style="color:#1B4332;font-weight:600;text-decoration:underline">Voir toutes les conditions</a>.' },
+      { type: 'cta', tekst: 'Voir le menu HelloFresh', slug: 'hellofresh' },
+      { type: 'h2', text: 'Quelle approche pour votre résolution ?' },
+      { type: 'ul', items: [
+        "Vous voulez perdre du poids et n'avez pas le temps le soir : Factor Calories maîtrisées.",
+        'Vous faites du sport et voulez plus de protéines sans calculer : Factor Riche en protéines.',
+        'Vous voulez manger plus sainement en famille : HelloFresh avec les labels Calories maîtrisées et Famille.',
+        "Vous voulez manger sain avec un budget serré : HelloFresh, moins cher par portion que les plats prêts.",
+      ] },
+      { type: 'h2', text: 'Trois conseils pour tenir au-delà de janvier' },
+      { type: 'ul', items: [
+        'Ne commencez pas à 7 jours sur 7. 3 à 5 repas, c’est plus tenable et moins cher ; les autres soirs, mangez simplement.',
+        'Programmez un rappel pour la date limite de modification ou de pause. Vous ne serez pas bloqué si une semaine se passe autrement.',
+        'Attention à la réduction de bienvenue : elle est répartie sur les premières box. Une pause trop longue peut en faire expirer une partie.',
+      ] },
+      { type: 'p', html: true, text: 'Envie d’en savoir plus sur les plats prêts aux macros fixes ? Lisez aussi <a href="/fr/blog/gezond-eten-zonder-tijd-belgie" style="color:#1B4332;font-weight:600;text-decoration:underline">manger sain sans avoir le temps</a>. Vous hésitez entre toutes les box ? <a href="/fr/quelle-box-repas" style="color:#1B4332;font-weight:600;text-decoration:underline">Faites le test en 1 minute</a>.' },
+    ],
+    faqKop: 'Questions fréquentes sur manger sain avec une box repas',
+    faq: [
+      { q: 'Quelle box repas pour perdre du poids ?', a: "Si vous ne voulez pas cuisiner, Factor Calories maîtrisées est le plus simple : des repas d'environ 550 kcal à réchauffer. Si vous préférez cuisiner, choisissez chez HelloFresh les recettes « Calories maîtrisées ». Une box repas ne remplace pas un avis médical ; pour un objectif précis, consultez un diététicien." },
+      { q: 'Combien coûte Factor par semaine ?', a: "Au 1er décembre 2026, Factor coûtait 11,49 € par repas pour 4 repas par semaine, jusqu'à 8,79 € par repas dès 12 repas, plus 5,99 € de livraison. Les nouveaux clients reçoivent via notre lien jusqu'à 40 % de réduction sur la première box." },
+      { q: 'Puis-je arrêter après janvier ?', a: "Oui. Factor comme HelloFresh se mettent en pause ou se résilient chaque semaine via votre compte, tant que vous le faites avant la date limite de la livraison suivante." },
+      { q: 'Factor et HelloFresh livrent-ils en Wallonie ?', a: 'Oui, les deux livrent dans toute la Belgique, Wallonie comprise.' },
+    ],
+    relatedLinks: [
+      { label: 'Code promo Factor : toutes les conditions', href: '/kortingscode/factor' },
+      { label: 'Code promo HelloFresh : toutes les conditions', href: '/kortingscode/hellofresh' },
+      { label: 'Factor vs HelloFresh comparés', href: '/vergelijk/factor-vs-hellofresh' },
+    ],
+    keywords: ['manger sain janvier', 'bonnes résolutions manger sain', 'manger sain sans cuisiner', 'box repas perdre du poids', 'factor calories', 'factor protéines', 'hellofresh calories'],
+  },
   'maaltijdbox-feestdagen-kerst': {
     titel: 'Box repas à Noël et au Nouvel An 2026 : menu de fête, box habituel ou pause ?',
     metaTitle: 'Box repas à Noël 2026 : lequel vous sauve en décembre ?',
