@@ -151,7 +151,7 @@
     "h1Regel1": "De beste maaltijdbox",
     "h1Regel2": "van",
     "h1Land": "België",
-    "h1Jaar": "in 2026",
+    "h1Jaar": "in {jaar}",
     "intro": "We onderzochten alle {n} actieve maaltijdboxen uitgebreid op basis van gebruikerservaringen, publieke data en officiële productinformatie. Eerlijke scores op smaak, prijs, gemak en duurzaamheid — onze scores en rangschikking worden nooit betaald.",
     "statBoxen": "boxen vergeleken",
     "statCriteria": "criteria beoordeeld",
@@ -219,14 +219,18 @@
     "hellofreshTitel": "HelloFresh welkomstdeal"
   },
   "homeFaq": {
-    "v0": "Welke maaltijdbox is de beste in België in 2026?",
+    "v0": "Welke maaltijdbox is de beste in België in {jaar}?",
     "a0": "HelloFresh scoort het hoogst als allrounder: groot receptaanbod, levering in heel België en een sterke welkomstdeal met tot €70 korting op je eerste 3 boxen. Foodbag is de beste Belgische keuze met lokale ingrediënten en €60 korting met onze kortingscode.",
     "v1": "Welke maaltijdbox is de goedkoopste in België?",
     "a1": "Foodprepper is de voordeligste met gratis bezorging (v.a. €4,75 per portie, zonder verplicht abonnement). Factor ligt in aankoopprijs iets lager (v.a. €5,27) maar rekent €5,99 bezorgkosten. HelloFresh kost v.a. €7,92 maar geeft nieuwe klanten tot €70 korting verdeeld over hun eerste 3 boxen.",
     "v2": "Welke maaltijdbox heeft nu de beste welkomstaanbieding?",
     "a2": "HelloFresh heeft een sterke welkomstdeal: tot €70 korting verdeeld over je eerste 3 boxen, automatisch toegepast via de link. Foodbag geeft €60 korting — 3x €20 op je eerste 3 bestellingen, met onze kortingscode bij het afrekenen.",
     "v3": "Kan ik een maaltijdbox uitproberen zonder abonnement?",
-    "a3": "Ja. Foodprepper, Foodbag en Foodmaker werken zonder verplicht abonnement — je bestelt wanneer het uitkomt. Foodprepper geeft daarbij €45 welkomstkorting over de eerste 3 bestellingen."
+    "a3": "Ja. Foodprepper, Foodbag en Foodmaker werken zonder verplicht abonnement — je bestelt wanneer het uitkomt. Foodprepper geeft daarbij €45 welkomstkorting over de eerste 3 bestellingen.",
+    "v4": "Welke maaltijdboxen zijn er in België?",
+    "a4": "We vergelijken {n} maaltijdboxen die in België leveren: {namen}. Niet elke box levert overal: Marley Spoon, Foodprepper en Ekomenu leveren enkel in Vlaanderen en Brussel. Met de test van 1 minuut zie je welke maaltijdbox bij jou past.",
+    "v5": "Kan ik een maaltijdbox makkelijk opzeggen?",
+    "a5": "Je kan je abonnement meestal flexibel pauzeren of stopzetten, vaak tot enkele dagen voor de volgende levering."
   },
   "banner": {
     "factorPitch": "Kant-en-klare chef-maaltijden zonder koken —",
@@ -281,16 +285,6 @@
     "v7o0": "Liever zonder abonnement",
     "v7o1": "Een abonnement is oké",
     "v7o2": "Maakt niet uit"
-  },
-  "homeFaq2": {
-    "v0": "Wat is de goedkoopste maaltijdbox in België?",
-    "a0": "Foodprepper is een budgetvriendelijke optie met een lage prijs per portie (v.a. €4,75), gratis bezorging en zonder verplicht abonnement. Factor heeft ook een lage instapprijs maar rekent bezorgkosten aan.",
-    "v1": "Kan ik een maaltijdbox makkelijk opzeggen?",
-    "a1": "Je kan je abonnement meestal flexibel pauzeren of stopzetten, vaak tot enkele dagen voor de volgende levering.",
-    "v2": "Welke maaltijdbox is het beste voor gezinnen?",
-    "a2": "Foodbag is onze keuze voor gezinnen: lokale ingrediënten en snelle recepten voor 2-5 personen.",
-    "v3": "Zijn maaltijdboxen goedkoper dan zelf boodschappen doen?",
-    "a3": "Niet altijd, maar ze besparen je tijd en voedselverspilling. Maaltijdboxen kosten doorgaans meer per portie dan zelf koken."
   },
   "overOns": {
     "broodkruimel": "Over ons",

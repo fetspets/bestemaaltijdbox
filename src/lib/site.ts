@@ -20,6 +20,9 @@ export const LAATST_BIJGEWERKT_PER_TAAL: Record<string, string> = {
 /** Dezelfde controledatum in ISO-vorm, voor dateModified in de markup. */
 export const LAATST_GECONTROLEERD_ISO = '2026-12-02';
 
+/** Jaar in titels en H1, volgt de laatste controle (schuift mee bij de januari-audit). */
+export const JAAR = LAATST_GECONTROLEERD_ISO.slice(0, 4);
+
 const MAANDEN: Record<string, string> = {
   januari: '01', februari: '02', maart: '03', april: '04', mei: '05', juni: '06',
   juli: '07', augustus: '08', september: '09', oktober: '10', november: '11', december: '12',

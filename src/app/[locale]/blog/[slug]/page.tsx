@@ -392,6 +392,14 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
         </section>
       )}
 
+      {/* Interne link naar de homepage met het hoofdzoekwoord als ankertekst */}
+      <div style={{ marginTop: 40, padding: '16px 18px', background: 'var(--cream)', border: '1px solid var(--rule)', borderRadius: 12, fontSize: 15 }}>
+        {fr ? 'Vous cherchez le box repas qui vous convient ? ' : 'Op zoek naar de maaltijdbox die bij jou past? '}
+        <Link href="/" style={{ color: '#1B4332', fontWeight: 700, textDecoration: 'underline' }}>
+          {fr ? 'Comparez tous les box repas en Belgique' : 'Vergelijk alle maaltijdboxen in België'}
+        </Link>
+      </div>
+
       {/* Back to blog */}
       <div style={{ marginTop: 40 }}>
         <Link href="/blog" style={{ fontSize: 14, fontWeight: 600, color: 'var(--green)', textDecoration: 'none' }}>

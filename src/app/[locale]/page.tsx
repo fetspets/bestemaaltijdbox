@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import HomePageClient from './HomePageClient';
 import { buildMetadata } from '@/lib/seo';
 import { actieveAanbiedersVoor, gerangschiktVoor } from '@/lib/teksten';
-import { LAATST_BIJGEWERKT, laatstBijgewerkt } from '@/lib/site';
+import { JAAR, LAATST_BIJGEWERKT, laatstBijgewerkt } from '@/lib/site';
 import { getActieveSponsoring } from '@/lib/sponsoring';
 import { actieveActie } from '@/lib/acties';
 import type { Locale } from '@/i18n/routing';
@@ -21,16 +21,16 @@ export async function generateMetadata(
     route: '/',
     titel:
       locale === 'fr'
-        ? `Meilleure box repas en Belgique 2026 : laquelle vaut vraiment le coup ?`
-        : `Beste maaltijdbox België 2026 — ${n} boxen eerlijk vergeleken`,
+        ? `Meilleure box repas en Belgique ${JAAR} : laquelle vaut vraiment le coup ?`
+        : `Beste maaltijdbox België ${JAAR}: ${n} maaltijdboxen eerlijk vergeleken`,
     beschrijving:
       locale === 'fr'
         ? `Comparez HelloFresh, Foodbag, Factor et ${n - 3} autres sur le prix, le goût et les réductions — et voyez lesquels livrent en Wallonie. Indépendant · mis à jour en ${laatstBijgewerkt(locale)}.`
-        : `Vergelijk HelloFresh, Foodbag, Marley Spoon en ${n - 3} anderen op prijs, smaak en kortingen. Onafhankelijk beoordeeld · bijgewerkt ${LAATST_BIJGEWERKT} · deals tot €70.`,
+        : `Welke maaltijdbox is echt de beste in België, en welke valt tegen? We vergeleken ${n} maaltijdboxen op prijs, smaak en korting. Onafhankelijk · bijgewerkt ${LAATST_BIJGEWERKT}.`,
     keywords:
       locale === 'fr'
         ? ['meilleur box repas belgique', 'box repas wallonie', 'comparatif box repas', 'hellofresh avis', 'box repas 2026']
-        : ['beste maaltijdbox belgië', 'maaltijdbox vergelijken', 'hellofresh kortingscode', 'foodbag review', 'maaltijdbox 2026'],
+        : ['beste maaltijdbox belgië', 'maaltijdbox', 'maaltijdboxen', 'maaltijdbox vergelijken', 'hellofresh kortingscode', 'foodbag review', 'maaltijdbox 2026'],
   });
 }
 

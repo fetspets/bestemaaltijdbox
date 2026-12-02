@@ -2,7 +2,7 @@
 import Link from '@/components/TaalLink';
 import type { Aanbieder } from '@/lib/aanbieders';
 import type { Locale } from '@/i18n/routing';
-import { laatstBijgewerkt } from '@/lib/site';
+import { JAAR, laatstBijgewerkt } from '@/lib/site';
 import { absoluteUrl } from '@/lib/seo';
 import GesponsordLabel from '@/components/GesponsordLabel';
 import Quiz from '@/components/Quiz';
@@ -54,9 +54,10 @@ export default function HomePageClient({
   const t = useTranslations('home');
   const tf = useTranslations('homeFaq');
   const tc = useTranslations('cta');
-  const tf2 = useTranslations('homeFaq2');
-  const faqLijst = [0, 1, 2, 3].map(i => ({ q: tf(`v${i}`), a: tf(`a${i}`) }));
   const aantalAanbieders = lijst.length;
+  // Eén lijst voor de zichtbare FAQ én de FAQPage-markup, zodat die altijd overeenkomen.
+  const namen = lijst.map(a => a.naam).join(', ');
+  const faqLijst = [0, 1, 2, 3, 4, 5].map(i => ({ q: tf(`v${i}`, { jaar: JAAR }), a: tf(`a${i}`, { jaar: JAAR, n: aantalAanbieders, namen }) }));
   const jsonLd = bouwJsonLd(lijst, taal);
   const top3 = lijst.slice(0, 3);
   const rest = lijst.slice(3);
@@ -122,7 +123,7 @@ export default function HomePageClient({
       {/* HERO */}
       <div style={{ maxWidth: 1100, margin: '0 auto', padding: '32px 20px 24px' }}>
         <h1 style={{ fontFamily: 'Fraunces, serif', fontSize: 'clamp(28px, 8vw, 52px)', fontWeight: 900, lineHeight: 1.1, letterSpacing: '-0.02em', marginBottom: 12 }}>
-          {t('h1Regel1')}<br />{t('h1Regel2')} <span style={{ color: 'var(--mint)' }}>{t('h1Land')}</span> {t('h1Jaar')}
+          {t('h1Regel1')}<br />{t('h1Regel2')} <span style={{ color: 'var(--mint)' }}>{t('h1Land')}</span> {t('h1Jaar', { jaar: JAAR })}
         </h1>
         <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.65, marginBottom: 20, maxWidth: 560 }}>
           {t('intro', { n: aantalAanbieders })}
@@ -133,7 +134,7 @@ export default function HomePageClient({
 
         {/* Stats */}
         <div style={{ display: 'flex', gap: 24, marginBottom: 24, flexWrap: 'wrap' }}>
-          {[[String(aantalAanbieders), t('statBoxen')], ['5', t('statCriteria')], ['2026', t('statBijgewerkt')]].map(([num, label]) => (
+          {[[String(aantalAanbieders), t('statBoxen')], ['5', t('statCriteria')], [JAAR, t('statBijgewerkt')]].map(([num, label]) => (
             <div key={label}>
               <div style={{ fontFamily: 'Fraunces, serif', fontSize: 28, fontWeight: 900, color: '#1B4332' }}>{num}</div>
               <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 2 }}>{label}</div>
@@ -391,7 +392,7 @@ export default function HomePageClient({
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 14 }}>
             {[
-              ...[0, 1, 2, 3].map(i => ({ q: tf2(`v${i}`), a: tf2(`a${i}`) })),
+              ...faqLijst,
             ].map(({ q, a }) => (
               <div key={q} style={{ background: 'white', borderRadius: 12, padding: 20, border: '1px solid var(--rule)' }}>
                 <div style={{ fontFamily: 'Fraunces, serif', fontSize: 14, fontWeight: 700, marginBottom: 8, color: 'var(--ink)' }}>{q}</div>
