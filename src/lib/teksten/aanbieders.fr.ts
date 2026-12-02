@@ -135,19 +135,19 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
     ctaTekst2: "Voir l'offre de bienvenue",
     kortingsCode: {
       code: null,
-      bedrag: "Offre de bienvenue",
-      bedragKort: 'Voir le site',
-      deal: "Découvrez l'offre de bienvenue actuelle sur marleyspoon.be",
+      bedrag: "jusqu'à 100 €",
+      bedragKort: "jusqu'à 100 €",
+      deal: "Jusqu'à 100 € de réduction sur vos 12 premières box",
       nietGegarandeerd: true,
-      voorwaarden: "Nouveaux clients · offre actuelle sur marleyspoon.be · résiliable · livraison 6,99 €/commande · Flandre et Bruxelles uniquement",
-      beschrijving: "Marley Spoon adapte régulièrement son offre de bienvenue. L'offre actuelle pour les nouveaux clients s'affiche sur marleyspoon.be. La livraison coûte 6,99 € par commande. Attention : pas de livraison en Wallonie.",
+      voorwaarden: "Offre de Marley Spoon (pas un code de notre part) · nouveaux clients · répartie sur 12 box · résiliable · livraison 6,99 €/commande · Flandre et Bruxelles uniquement · situation au 2 décembre 2026",
+      beschrijving: "Marley Spoon offre lui-même jusqu'à 100 € de réduction aux nouveaux clients, répartis sur les 12 premières box. Ce n'est pas un code exclusif : l'offre s'affiche en haut de marleyspoon.be. Vérifiez au paiement que la réduction figure dans votre panier. La livraison coûte 6,99 € par commande. Attention : pas de livraison en Wallonie.",
     },
     tagline: 'Recettes de chef — mais pas de livraison en Wallonie',
     beschrijving:
       "Marley Spoon propose les recettes les plus travaillées de notre comparatif. Attention toutefois : la livraison est limitée à la Flandre et à Bruxelles. Si vous habitez en Wallonie, ce fournisseur n'est pas une option.",
     opzegTermijn: '5 jours avant la livraison',
     uitgebreideReview: {
-      prijsTabelIntro: "Prix normal pour 2 personnes / 3 repas par semaine. Une éventuelle offre de bienvenue s'affiche sur marleyspoon.be.",
+      prijsTabelIntro: "Prix normal pour 2 personnes / 3 repas par semaine. Selon Marley Spoon, les nouveaux clients reçoivent jusqu'à 100 € de réduction, répartis sur les 12 premières box ; la réduction par box est donc plus faible.",
       prijsTabel: [
         { box: 'Semaine 1', normaal: '46,74 € + 6,99 € de livraison', korting: '—', betaal: '53,73 €', besparing: '—' },
         { box: 'Semaine 2', normaal: '46,74 € + 6,99 € de livraison', korting: '—', betaal: '53,73 €', besparing: '—' },
@@ -198,7 +198,7 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       'Temps de préparation plus long (45 à 60 minutes)',
     ],
     besteVoor: 'les amateurs de cuisine à Bruxelles et en Flandre',
-    ctaSubtekst: 'offre de bienvenue actuelle sur marleyspoon.be · vérifiez votre code postal',
+    ctaSubtekst: "jusqu'à 100 € sur vos 12 premières box · vérifiez votre code postal",
     seoTitle: 'Marley Spoon avis (2026) : livre-t-il en Wallonie ?',
     seoDescription:
       "Marley Spoon ne livre qu'en Flandre et à Bruxelles. Notre avis complet : qualité des recettes, prix, frais de livraison et alternatives pour la Wallonie.",
