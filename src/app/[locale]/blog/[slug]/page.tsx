@@ -102,7 +102,7 @@ const ALGEMENE_BLOGS = new Set([
   'maaltijdbox-feestdagen-kerst', 'maaltijdbox-supermarkt-belgie', 'maaltijdbox-zonder-abonnement-belgie',
   'maaltijdbox-maaltijdcheques-belgie', 'maaltijdbox-of-zelf-koken-belgie', 'vegetarisch-koken-maaltijdbox',
   'maaltijdbox-starten-beginners', 'kant-en-klare-maaltijden-zonder-koken-belgie', 'gezond-eten-zonder-tijd-belgie',
-  'delhaize-maaltijdbox', 'colruyt-maaltijdbox', 'hoe-maaltijdbox-opzeggen-belgie',
+  'delhaize-maaltijdbox', 'colruyt-maaltijdbox', 'hoe-maaltijdbox-opzeggen-belgie', 'maaltijdbox-student-examens',
 ]);
 
 export default async function BlogDetailPage({ params }: { params: Promise<{ slug: string; locale: string }> }) {
