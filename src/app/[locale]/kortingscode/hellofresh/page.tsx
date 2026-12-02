@@ -79,7 +79,7 @@ const TEKST: Record<'nl' | 'fr', Tekst> = {
     bedragenKop: 'Waarom zie je elders €75, €90 of zelfs €110 korting?',
     bedragen: [
       'Wie op "HelloFresh kortingscode" zoekt, ziet bedragen die flink uiteenlopen. Dat komt meestal doordat kortingssites Nederlandse acties (voor hellofresh.nl) of oudere acties tonen, of de gratis eerste levering meetellen.',
-      'Wij keken op 23 november 2026 op hellofresh.be zelf: daar staat voor nieuwe klanten in België "tot €70 korting". Dat is ook wat je via onze link krijgt: €45 + €15 + €10 op je eerste 3 boxen.',
+      'Wij keken op 1 december 2026 op hellofresh.be zelf: daar staat voor nieuwe klanten in België "tot €70 korting". Dat is ook wat je via onze link krijgt: €45 + €15 + €10 op je eerste 3 boxen.',
     ],
     nietWerktKop: 'Werkt je HelloFresh-kortingscode niet? De 5 vaakste oorzaken',
     nietWerkt: [
@@ -91,7 +91,7 @@ const TEKST: Record<'nl' | 'fr', Tekst> = {
     ],
     faqKop: 'Veelgestelde vragen over HelloFresh-korting',
     faq: [
-      { q: 'Is er een HelloFresh Black Friday-korting in 2026?', a: 'Bij onze controle op 23 november 2026 toonde de Black Friday-pagina van HelloFresh België dezelfde welkomstkorting als de rest van het jaar: tot €70 op je eerste 3 boxen. Een extra Black Friday-korting zagen we niet. Komt die er toch, dan vermelden we ze hier.' },
+      { q: 'Heeft HelloFresh een kerstbox in 2026?', a: "Ja. De HelloFresh Kerstbox is een viergangendiner voor 2, 4 of 6 personen, klassiek of vegetarisch. Je bestelt hem eenmalig, zonder abonnement, tot uiterlijk 20 december, voor levering op 22 of 23 december. Ook bestaande klanten kunnen hem bestellen." },
       { q: 'Heb ik een kortingscode nodig voor HelloFresh?', a: 'Nee. Via onze link wordt de welkomstkorting automatisch toegepast wanneer je je als nieuwe klant inschrijft. Je hoeft niets in te vullen.' },
       { q: 'Krijg ik ook korting als bestaande klant?', a: 'De welkomstkorting is enkel voor nieuwe klanten of klanten die langer dan een jaar geleden opzegden. Als bestaande klant kan je wel vrienden uitnodigen via je account; zij krijgen dan korting op hun eerste box.' },
       { q: 'Kan ik HelloFresh na de korting gewoon stopzetten?', a: 'Ja. Je abonnement is wekelijks te pauzeren of op te zeggen via je account, ook tijdens de periode waarin je korting krijgt. Let wel op de deadline om een levering nog aan te passen.' },
@@ -140,7 +140,7 @@ const TEKST: Record<'nl' | 'fr', Tekst> = {
     bedragenKop: 'Pourquoi voit-on ailleurs 75 €, 90 € voire 110 € de réduction ?',
     bedragen: [
       'En cherchant « code promo HelloFresh », on tombe sur des montants très différents. La plupart du temps, les sites de codes promo affichent des offres néerlandaises (pour hellofresh.nl), d’anciennes actions, ou comptent la première livraison gratuite.',
-      'Nous avons vérifié le 23 novembre 2026 directement sur hellofresh.be : pour les nouveaux clients en Belgique, c’est « jusqu’à 70 € de réduction ». C’est aussi ce que vous obtenez via notre lien : 45 € + 15 € + 10 € sur vos 3 premières box.',
+      'Nous avons vérifié le 1er décembre 2026 directement sur hellofresh.be : pour les nouveaux clients en Belgique, c’est « jusqu’à 70 € de réduction ». C’est aussi ce que vous obtenez via notre lien : 45 € + 15 € + 10 € sur vos 3 premières box.',
     ],
     nietWerktKop: 'Votre code promo HelloFresh ne fonctionne pas ? Les 5 causes les plus fréquentes',
     nietWerkt: [
@@ -152,7 +152,7 @@ const TEKST: Record<'nl' | 'fr', Tekst> = {
     ],
     faqKop: 'Questions fréquentes sur les réductions HelloFresh',
     faq: [
-      { q: 'Y a-t-il une réduction Black Friday chez HelloFresh en 2026 ?', a: 'Lors de notre contrôle du 23 novembre 2026, la page Black Friday de HelloFresh Belgique affichait la même offre de bienvenue que le reste de l’année : jusqu’à 70 € sur vos 3 premières box. Nous n’avons pas vu de réduction Black Friday supplémentaire. Si elle arrive, nous l’indiquerons ici.' },
+      { q: 'HelloFresh propose-t-il une box de Noël en 2026 ?', a: "Oui. La box de Noël HelloFresh est un dîner de quatre services pour 2, 4 ou 6 personnes, classique ou végétarien. Elle se commande une seule fois, sans abonnement, au plus tard le 20 décembre, pour une livraison le 22 ou le 23 décembre. Les clients existants peuvent aussi la commander." },
       { q: 'Ai-je besoin d’un code promo pour HelloFresh ?', a: 'Non. Via notre lien, l’offre de bienvenue est appliquée automatiquement lorsque vous vous inscrivez comme nouveau client. Vous n’avez rien à saisir.' },
       { q: 'Ai-je droit à une réduction en tant que client existant ?', a: 'L’offre de bienvenue est réservée aux nouveaux clients ou à ceux qui ont résilié il y a plus d’un an. En tant que client, vous pouvez par contre parrainer des amis via votre compte ; ils reçoivent alors une réduction sur leur première box.' },
       { q: 'Puis-je arrêter HelloFresh après la réduction ?', a: 'Oui. Votre abonnement peut être mis en pause ou résilié chaque semaine via votre compte, même pendant la période de réduction. Faites juste attention à la date limite pour modifier une livraison.' },
