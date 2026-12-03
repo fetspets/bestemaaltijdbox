@@ -112,6 +112,16 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
   if (!post) notFound();
 
   const relatedAanbieders = aanbiedersVoor(taal).filter(a => post.relatedSlugs.includes(a.slug));
+  // relatedSlugs mag ook blogslugs bevatten: die komen onder "Lees ook", na de handmatige links.
+  const handLinks = post.relatedLinks ?? [];
+  const leesOok = [
+    ...handLinks,
+    ...post.relatedSlugs
+      .map(s => blogPostVoor(s, taal))
+      .filter((b): b is NonNullable<typeof b> => !!b && b.slug !== post.slug)
+      .map(b => ({ label: b.titel, href: `/blog/${b.slug}` }))
+      .filter(l => !handLinks.some(h => h.href === l.href)),
+  ];
   const fr = taal === 'fr';
   const u = UI[fr ? 'fr' : 'nl'];
   const eur = fr ? eurFr : eurNl;
@@ -376,13 +386,13 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
       )}
 
       {/* Lees ook — contextuele links naar andere blogs/pagina's */}
-      {post.relatedLinks && post.relatedLinks.length > 0 && (
+      {leesOok.length > 0 && (
         <section style={{ marginTop: 32 }}>
           <h2 style={{ fontFamily: 'Fraunces, serif', fontSize: 22, fontWeight: 800, marginBottom: 20, color: 'var(--ink)' }}>
             {u.leesOok}
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-            {post.relatedLinks.map(l => (
+            {leesOok.map(l => (
               <Link key={l.href} href={l.href} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, padding: '14px 16px', border: '2px solid var(--rule)', borderRadius: 10, textDecoration: 'none', color: 'var(--ink)', fontSize: 14, fontWeight: 600 }}>
                 <span>{linkLabel(l)}</span>
                 <span style={{ color: 'var(--green)', whiteSpace: 'nowrap' }}>{u.leesMeer}</span>

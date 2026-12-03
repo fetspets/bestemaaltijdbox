@@ -74,7 +74,7 @@ const TEKST: Record<'nl' | 'fr', Tekst> = {
     greenpanKop: 'Krijg je nog een gratis GreenPan-pan bij HelloFresh?',
     greenpan: [
       'Nee. De actie waarbij nieuwe klanten een gratis GreenPan-pan kregen, liep in mei en juni 2026 en is afgelopen. Bij onze laatste controle (2 november 2026) zagen we geen nieuwe actie met een pan.',
-      'Wat er nu wel is: tot €70 korting op je eerste 3 boxen (€45 + €15 + €10), automatisch via onze link. Wie zich tot en met 30 november 2026 inschrijft, krijgt er bovendien een gratis Peugeot-molenset bij. Komt er een nieuwe pan-actie, dan zetten we die hier.',
+      'Wat er nu wel is: tot €70 korting op je eerste 3 boxen (€45 + €15 + €10), automatisch via onze link. Komt er een nieuwe pan-actie, dan zetten we die hier.',
     ],
     bedragenKop: 'Waarom zie je elders €75, €90 of zelfs €110 korting?',
     bedragen: [
@@ -135,7 +135,7 @@ const TEKST: Record<'nl' | 'fr', Tekst> = {
     greenpanKop: 'Reçoit-on encore une poêle GreenPan offerte chez HelloFresh ?',
     greenpan: [
       "Non. L'action qui offrait une poêle GreenPan aux nouveaux clients a eu lieu en mai et juin 2026 et est terminée. Lors de notre dernier contrôle (2 novembre 2026), nous n'avons vu aucune nouvelle action avec une poêle.",
-      "Ce qui existe aujourd'hui : jusqu'à 70 € de réduction sur vos 3 premières box (45 € + 15 € + 10 €), automatiquement via notre lien. En vous inscrivant jusqu'au 30 novembre 2026, vous recevez en plus un set de moulins Peugeot offert. Si une nouvelle action avec une poêle arrive, nous l'ajouterons ici.",
+      "Ce qui existe aujourd'hui : jusqu'à 70 € de réduction sur vos 3 premières box (45 € + 15 € + 10 €), automatiquement via notre lien. Si une nouvelle action avec une poêle arrive, nous l'ajouterons ici.",
     ],
     bedragenKop: 'Pourquoi voit-on ailleurs 75 €, 90 € voire 110 € de réduction ?',
     bedragen: [
