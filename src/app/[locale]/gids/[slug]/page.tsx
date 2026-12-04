@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import type { Locale } from '@/i18n/routing';
 import { buildMetadata, articleJsonLd } from '@/lib/seo';
 import QuizTeaser from '@/components/QuizTeaser';
+import Prijsindex, { prijsindexFaq } from '@/components/Prijsindex';
 import { lokaliseerPad } from '@/i18n/paden';
 import { generateGidsStaticParams, berekenWeekprijs } from '@/lib/gidsen';
 import { gidsVoor, aanbiederVoor } from '@/lib/teksten';
@@ -38,11 +39,14 @@ export default async function GidsPagina({ params }: { params: Promise<{ slug: s
   const tl = await getTranslations('labels');
   const fr = taal === 'fr';
   const eur = (n: number) => (fr ? `${n.toFixed(2).replace('.', ',')} €` : `€${n.toFixed(2)}`);
+  // De prijsgids krijgt de prijsindex (cijfers uit aanbieders.ts) en een berekende FAQ-vraag erbij.
+  const metPrijsindex = g.slug === 'goedkoopste-maaltijdbox-belgie';
+  const faqLijst = [...g.faq, ...(metPrijsindex ? prijsindexFaq(taal) : [])];
 
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: g.faq.map(({ q, a }) => ({
+    mainEntity: faqLijst.map(({ q, a }) => ({
       '@type': 'Question',
       name: q,
       acceptedAnswer: { '@type': 'Answer', text: a },
@@ -197,6 +201,8 @@ export default async function GidsPagina({ params }: { params: Promise<{ slug: s
           <p style={{ fontSize: 11, color: 'var(--muted)', marginTop: 8 }}>{g.prijsTabel.voetnoot}</p>
         </div>
 
+        {metPrijsindex && <Prijsindex taal={taal} />}
+
         {/* Top 3 welkomstdeal vs reguliere prijs */}
         <div style={{ marginBottom: 40 }}>
           <h2 style={{ fontFamily: 'Fraunces, serif', fontSize: 22, fontWeight: 900, marginBottom: 16, paddingBottom: 12, borderBottom: '2px solid var(--ink)' }}>
@@ -269,7 +275,7 @@ export default async function GidsPagina({ params }: { params: Promise<{ slug: s
             {g.faqKop}
           </h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 12 }}>
-            {g.faq.map(({ q, a }) => (
+            {faqLijst.map(({ q, a }) => (
               <div key={q} style={{ background: 'white', borderRadius: 12, padding: 20, border: '1px solid var(--rule)' }}>
                 <div style={{ fontFamily: 'Fraunces, serif', fontSize: 14, fontWeight: 700, marginBottom: 8 }}>{q}</div>
                 <div style={{ fontSize: 13, lineHeight: 1.7, color: '#4B5563' }}>{a}</div>

@@ -842,6 +842,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
     ],
     relatedLinks: [
       { label: 'Code promo HelloFresh : jusqu’à 70 € de réduction', href: '/kortingscode/hellofresh' },
+      { label: 'Combien coûte un box repas par portion ? Notre indice des prix', href: '/gids/goedkoopste-maaltijdbox-belgie' },
     ],
   },
   'maaltijdbox-supermarkt-belgie': {

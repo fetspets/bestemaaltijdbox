@@ -1358,6 +1358,9 @@ export const blogPosts: BlogPost[] = [
       { type: 'p', text: 'Wie disciplineerd en zuinig boodschappen doet, kan goedkoper uitkomen met zelf koken. Voor de meeste Belgen die druk zijn en regelmatig verspillen, is het verschil in de praktijk kleiner dan gedacht — en soms is de maaltijdbox zelfs goedkoper als je alles meerekent.' },
     ],
     relatedSlugs: ['hellofresh', 'foodbag', 'marley-spoon'],
+    relatedLinks: [
+      { label: 'Wat kost een maaltijdbox per portie? Onze prijsindex', href: '/gids/goedkoopste-maaltijdbox-belgie' },
+    ],
   },
   {
     slug: 'hoe-maaltijdbox-opzeggen-belgie',
