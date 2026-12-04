@@ -37,7 +37,7 @@ const mediaan = (w: number[]) => {
 export function prijsindex(taal: Locale) {
   const rijen: PrijsindexRij[] = aanbiedersVoor(taal)
     .filter(a => a.status === 'active')
-    .map(a => {
+    .map((a): PrijsindexRij => {
       const bezorging = a.gratisBezorging ? 0 : (a.bezorgkosten ?? 0);
       return {
         slug: a.slug,
