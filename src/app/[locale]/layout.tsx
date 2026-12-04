@@ -12,7 +12,7 @@ import { Analytics } from '@vercel/analytics/next';
 import { getActieveSponsoring } from '@/lib/sponsoring';
 import { actieveActie } from '@/lib/acties';
 import { actieveAanbieders } from '@/lib/aanbieders';
-import { LAATST_BIJGEWERKT } from '@/lib/site';
+import { JAAR, LAATST_BIJGEWERKT } from '@/lib/site';
 import { SITE_URL, SITE_NAAM, STANDAARD_LOCALE, ogAfbeelding } from '@/lib/seo';
 import { NextIntlClientProvider, hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
@@ -33,19 +33,19 @@ export const metadata: Metadata = {
   // Maakt relatieve URL's in openGraph en alternates mogelijk.
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `Beste maaltijdbox België 2026 — ${aantalAanbieders} boxen eerlijk vergeleken`,
+    default: `Beste maaltijdbox België ${JAAR}: ${aantalAanbieders} maaltijdboxen eerlijk vergeleken`,
     template: '%s | BesteMaaltijdbox.be',
   },
   description: `Vergelijk HelloFresh, Foodbag, Marley Spoon en ${aantalAanbieders - 3} anderen op prijs, smaak en kortingen. Onafhankelijk beoordeeld · bijgewerkt ${LAATST_BIJGEWERKT} · deals tot €70.`,
-  keywords: ['beste maaltijdbox belgië', 'maaltijdbox vergelijken', 'hellofresh kortingscode', 'foodbag review', 'maaltijdbox 2026'],
+  keywords: ['beste maaltijdbox belgië', 'maaltijdbox vergelijken', 'hellofresh kortingscode', 'foodbag review', `maaltijdbox ${JAAR}`],
   openGraph: {
-    title: `Beste maaltijdbox België 2026 — ${aantalAanbieders} boxen eerlijk vergeleken`,
+    title: `Beste maaltijdbox België ${JAAR}: ${aantalAanbieders} maaltijdboxen eerlijk vergeleken`,
     description: `Vergelijk HelloFresh, Foodbag, Marley Spoon en ${aantalAanbieders - 3} anderen op prijs, smaak en kortingen. Onafhankelijk beoordeeld · bijgewerkt ${LAATST_BIJGEWERKT} · deals tot €70.`,
     url: '/',
     siteName: SITE_NAAM,
     locale: STANDAARD_LOCALE,
     type: 'website',
-    images: [{ url: ogAfbeelding('Beste maaltijdbox België 2026'), width: 1200, height: 630 }],
+    images: [{ url: ogAfbeelding(`Beste maaltijdbox België ${JAAR}`), width: 1200, height: 630 }],
   },
   twitter: { card: 'summary_large_image' },
   robots: { index: true, follow: true },

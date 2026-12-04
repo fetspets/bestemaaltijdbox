@@ -15,7 +15,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
   'maaltijdbox-student-examens': {
     titel: 'Box repas pendant les examens : bien manger au kot sans perdre de temps en cuisine',
     metaTitle: 'Box repas pendant les examens : laquelle pour votre kot ?',
-    metaDescription: "Pas le temps de cuisiner pendant le blocus ? Quelle box repas fonctionne au kot, combien vous payez vraiment par repas, et comment ne pas rester coincé après votre dernier examen ?",
+    metaDescription: "Pas le temps de cuisiner pendant le blocus ? Quelle box repas marche au kot, combien coûte vraiment un repas et comment arrêter après la session ?",
     excerpt: "Pendant les examens, vous voulez étudier, pas faire les courses et cuisiner chaque soir. Trois approches qui marchent au kot : réchauffer avec Factor, cuisiner en 15 minutes avec Foodprepper ou cuisiner normalement avec HelloFresh. Prix, livraison en Wallonie et comment arrêter ensuite.",
     content: [
       { type: 'p', text: "En janvier, la plupart des étudiants sont en blocus ou en pleine session. À l'UGent par exemple, la session d'examens va du 4 au 30 janvier 2027, et les autres universités et hautes écoles tombent dans les mêmes semaines. C'est justement là que bien manger passe à la trappe : des pâtes tous les soirs, un snack à la bibliothèque ou un repas acheté tard le soir." },
@@ -422,7 +422,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
   'hellofresh-peugeot-molens-actie': {
     titel: 'Offre HelloFresh Peugeot : comment recevoir les moulins à poivre et sel offerts',
     metaTitle: 'Offre HelloFresh Peugeot : moulins offerts, mais attention au piège',
-    metaDescription: "Moulins à poivre et sel Peugeot offerts (valeur 56 €) chez HelloFresh, uniquement en novembre. Combien de box commander, combien cela coûte vraiment et à quoi faire attention ?",
+    metaDescription: "Moulins Peugeot offerts (valeur 56 €) chez HelloFresh : combien de box commander, combien ça coûte vraiment et à quoi faire attention ?",
     excerpt: "En commençant HelloFresh en novembre, vous recevez un set de moulins Peugeot Bistro Duo d'une valeur de 56 € en plus de la réduction de bienvenue. Mais seulement avec votre 5e box. Fonctionnement, prix et pour qui cela vaut la peine.",
     faqKop: 'Questions fréquentes sur l’offre HelloFresh Peugeot',
     content: [
@@ -477,7 +477,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
   },
   'hoe-werkt-hellofresh': {
     titel: 'Comment fonctionne HelloFresh ? De la commande à la box devant votre porte',
-    metaTitle: 'HelloFresh en Belgique : comment ça marche vraiment ? (livraison, recettes, pause)',
+    metaTitle: 'Comment fonctionne HelloFresh en Belgique ? Ce qu’il faut savoir',
     metaDescription: 'Avant votre première box HelloFresh : comment choisir vos recettes, quand vous êtes livré, et la date limite que beaucoup de nouveaux clients ratent.',
     excerpt: "Vous choisissez une box, composez votre menu chaque semaine et tout arrive au frais chez vous. Mais il y a une date limite à connaître. HelloFresh en Belgique, étape par étape.",
     faqKop: 'Questions fréquentes sur le fonctionnement de HelloFresh',
@@ -536,7 +536,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
   'hellofresh-menu-recepten': {
     titel: 'Menu HelloFresh de la semaine : que choisir, et comment bien choisir ?',
     metaTitle: 'Menu HelloFresh de la semaine : combien de choix avez-vous vraiment ?',
-    metaDescription: "Nous avons compté un menu HelloFresh complet : combien de recettes, combien de végétariennes, combien prêtes en 20 minutes, et ce que signifient les étiquettes. Plus nos conseils.",
+    metaDescription: "Nous avons compté un menu HelloFresh complet : combien de recettes, combien de végétariennes, combien en 20 minutes, et que veulent dire les étiquettes ?",
     excerpt: "Nous avons compté le menu HelloFresh du 21 au 27 novembre 2026 : 80 recettes et variantes, dont 22 végétariennes. Que contient le menu, que signifient les étiquettes et comment bien choisir ?",
     faqKop: 'Questions fréquentes sur le menu HelloFresh',
     content: [
@@ -588,7 +588,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
   'hellofresh-pauzeren-week-overslaan': {
     titel: 'Mettre HelloFresh en pause ou sauter une semaine : comment faire (et jusqu’à quand)',
     metaTitle: 'Pause HelloFresh : jusqu’à quand et quid de votre réduction ? (2026)',
-    metaDescription: "Sauter une semaine, faire une pause plus longue ou changer de jour de livraison chez HelloFresh : la marche à suivre. Plus le piège de la réduction de bienvenue à connaître avant.",
+    metaDescription: "Sauter une semaine, faire une pause ou changer de jour chez HelloFresh : la marche à suivre, et le piège de la réduction de bienvenue à éviter.",
     excerpt: "En voyage, au restaurant ou simplement pas envie ? Chez HelloFresh, vous mettez une semaine ou plus en pause. Comment faire, jusqu'à quand, et pourquoi réfléchir pendant la période de bienvenue.",
     faqKop: 'Questions fréquentes sur la pause HelloFresh',
     content: [
@@ -644,7 +644,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
   },
   'hellofresh-alternatieven-belgie': {
     titel: 'Alternatives à HelloFresh en Belgique : quel box vous convient mieux ?',
-    metaTitle: 'Alternatives à HelloFresh en Belgique (2026) : quel box vous convient ?',
+    metaTitle: 'Alternatives à HelloFresh en Belgique : quel box vous convient ?',
     metaDescription: "Moins cher, plus belge ou sans cuisiner ? 5 alternatives à HelloFresh comparées sur le prix, la livraison et la réduction de bienvenue. Découvrez laquelle vous convient.",
     excerpt: "HelloFresh est le plus grand box repas de Belgique, mais pas le meilleur pour tout le monde. Cinq alternatives comparées : moins chères, plus belges, plus gourmandes ou sans cuisiner.",
     faqKop: 'Questions fréquentes sur les alternatives à HelloFresh',
@@ -783,7 +783,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
   'is-hellofresh-het-waard': {
     titel: 'HelloFresh vaut-il le coup ? Ce que vous payez vraiment par rapport au supermarché',
     metaTitle: 'HelloFresh vaut-il le coup ? Voici ce que vous payez vraiment (2026)',
-    metaDescription: "HelloFresh est-il plus cher que faire ses courses ? Nous faisons le calcul avec des prix belges : avec et sans réduction de bienvenue, livraison et coûts que l'on ne voit pas.",
+    metaDescription: "HelloFresh est-il plus cher que faire ses courses ? Notre calcul avec des prix belges, avec et sans réduction, livraison et coûts cachés compris.",
     excerpt: "Avec la réduction de bienvenue, HelloFresh est bon marché les premières semaines. Ensuite, vous payez plus par portion qu'au supermarché. Quand cela vaut-il quand même la peine ?",
     faqKop: 'Questions fréquentes : HelloFresh vaut-il le coup ?',
     content: [
@@ -922,9 +922,9 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
   },
   'maaltijdbox-maaltijdcheques-belgie': {
     titel: 'Payer un box repas avec des titres-repas en Belgique : qui les accepte ?',
-    metaTitle: 'Titres-repas 2026 : quel box repas les accepte, et que peut-on encore acheter ?',
+    metaTitle: 'Titres-repas et box repas : lesquels les acceptent, et comment ?',
     metaDescription:
-      "Oui, mais pas chez tous les box repas. Quels 3 box acceptent Monizze, Pluxee et Edenred, comment payer (même avec abonnement) et ce que vous pouvez acheter avec vos titres-repas.",
+      "Oui, mais pas partout. Quels 3 box repas acceptent Monizze, Pluxee et Edenred, comment payer avec un abonnement et que pouvez-vous encore acheter ?",
     excerpt:
       "Trois box repas acceptent les titres-repas électroniques Monizze, Pluxee (Sodexo) et Edenred : Foodbag, HelloFresh et Foodprepper. Mais l'un des trois ne livre pas en Wallonie.",
     faqKop: 'Questions fréquentes sur les titres-repas',
@@ -1626,7 +1626,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
 
   'factor-review-belgie': {
     titel: 'Factor : notre avis sur les plats prêts à réchauffer en Belgique',
-    metaTitle: 'Factor avis Belgique 2026 : les plats prêts valent-ils vraiment le prix ?',
+    metaTitle: 'Factor avis Belgique : les plats prêts valent-ils le prix ?',
     metaDescription: "Nous avons testé Factor : le goût, le vrai coût d'une semaine après la réduction, et pour qui ça vaut (ou pas) la peine. Notre note honnête et les pièges.",
     excerpt:
       "Factor livre des plats de chef prêts à réchauffer en deux à trois minutes — aucune cuisson. Nous avons testé le prix, le goût, les styles diététiques et la couverture de livraison.",
@@ -1745,7 +1745,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
 
   'gezond-eten-zonder-tijd-belgie': {
     titel: 'Manger équilibré sans temps : repas high-protein et contrôlés en calories livrés',
-    metaTitle: 'Manger équilibré sans temps (2026) — repas high-protein livrés en Belgique',
+    metaTitle: 'Manger équilibré sans temps : repas high-protein livrés à domicile',
     metaDescription:
       "Manger équilibré avec un agenda chargé ? Des repas prêts high-protein et contrôlés en calories, livrés à domicile. Comment ça marche et à quoi faire attention.",
     excerpt:
@@ -1874,7 +1874,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
   'hellofresh-opzeggen': {
     titel: 'Résilier ou arrêter HelloFresh : stopper ou mettre en pause votre abonnement (2026)',
     metaTitle: "Résilier HelloFresh : jusqu'à quand est-ce encore possible ?",
-    metaDescription: "Résilier HelloFresh prend une minute, mais si vous ratez le délai, une box arrive quand même. Les étapes, le délai selon votre jour de livraison et que faire si vous êtes en retard.",
+    metaDescription: "Résilier HelloFresh prend une minute, mais ratez le délai et une box arrive quand même. Les étapes, le bon délai et que faire si vous êtes en retard.",
     excerpt: "Résilier HelloFresh prend une minute depuis votre compte. Le seul point d'attention est le délai, qui dépend de votre jour de livraison.",
     content: [
       { type: 'p', text: "Vous pouvez résilier HelloFresh à tout moment, sans préavis. Tout se fait depuis votre compte, sans appeler personne. Il faut seulement respecter le délai hebdomadaire : si vous résiliez trop tard, la box suivante part quand même. Voici les étapes et les délais tels que HelloFresh les publie (vérifié le 16 novembre 2026)." },
@@ -1917,7 +1917,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
 
   'factor-opzeggen': {
     titel: 'Résilier Factor : étapes, délai et annulation de la première box (2026)',
-    metaTitle: 'Résilier Factor Meals en Belgique : comment arrêter (et quoi savoir avant)',
+    metaTitle: 'Résilier Factor en Belgique : comment arrêter (et quoi savoir avant)',
     metaDescription: "Résilier Factor sur le site ou dans l'application, ou plutôt sauter une semaine ? Les étapes, la date limite et que faire de votre première box. Vérifié en octobre 2026.",
     excerpt: "Chez Factor, résilier revient à désactiver l'abonnement. C'est possible à tout moment, mais avant le délai hebdomadaire. La première box s'annule via le service client.",
     content: [
