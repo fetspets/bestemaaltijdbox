@@ -1504,7 +1504,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'factor-review-belgie',
     titel: 'Factor review België 2026: kant-en-klaar zonder koken getest',
-    metaTitle: 'Factor review België 2026: is kant-en-klaar zonder koken het geld waard?',
+    metaTitle: 'Factor review België: is kant-en-klaar het geld waard?',
     metaDescription: 'We testten Factor: hoe smaakt het, wat kost een week echt na de korting, en voor wie is het (niet) de moeite? Onze eerlijke score en de valkuilen.',
     gepubliceerd: 'juli 2026',
     excerpt: 'Factor levert kant-en-klare chef-maaltijden die je in 2-3 minuten opwarmt — geen koken. We testten prijs, smaak, de dieetstijlen en voor wie het de moeite is.',
@@ -1555,7 +1555,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'kant-en-klare-maaltijden-zonder-koken-belgie',
     titel: 'Kant-en-klare maaltijden zonder koken in België: hoe werkt het en wat kost het?',
-    metaTitle: 'Kant-en-klare maaltijden zonder koken in België (2026) — gids & prijzen',
+    metaTitle: 'Kant-en-klare maaltijden aan huis in België: wat kost het echt?',
     metaDescription: 'Maaltijden zonder koken, thuisbezorgd: hoe werkt het, wat kost het en welke aanbieders zijn er in België? Factor, Crowd Cooks en Foodmaker vergeleken.',
     gepubliceerd: 'juli 2026',
     excerpt: 'Geen tijd of zin om te koken? Kant-en-klare maaltijdservices bezorgen verse gerechten die je enkel opwarmt. We leggen uit hoe het werkt, wat het kost en welke aanbieders er in België zijn.',
@@ -1603,7 +1603,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'gezond-eten-zonder-tijd-belgie',
     titel: 'Gezond eten zonder tijd: high-protein en caloriebewuste maaltijden aan huis',
-    metaTitle: 'Gezond eten zonder tijd (2026) — high-protein maaltijden aan huis in België',
+    metaTitle: 'Gezond eten zonder tijd: high-protein maaltijden aan huis',
     metaDescription: 'Gezond eten met een druk schema? High-protein en caloriebewuste kant-en-klare maaltijden, thuisbezorgd. Hoe het werkt en waar je op moet letten.',
     gepubliceerd: 'juli 2026',
     excerpt: 'Gezond eten sneuvelt vaak door tijdsgebrek. Kant-en-klare maaltijden met vaste macro\'s — high-protein of caloriebewust — maken het makkelijker om vol te houden. We leggen uit hoe en waar op te letten.',
@@ -1784,7 +1784,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'factor-opzeggen',
     titel: 'Factor opzeggen: stappen, deadline en je eerste box annuleren (2026)',
-    metaTitle: 'Factor Meals opzeggen in België: zo stop je (en wat je eerst moet weten)',
+    metaTitle: 'Factor opzeggen in België: zo stop je (en dit moet je eerst weten)',
     metaDescription: 'Factor opzeggen via de site of de app, of liever een week overslaan? De stappen, de deadline en wat je met je eerste box kan doen. Gecontroleerd in oktober 2026.',
     gepubliceerd: 'oktober 2026',
     datumISO: '2026-10-12',
