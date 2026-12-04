@@ -82,6 +82,8 @@ export default async function RootLayout({
         {/* eslint-disable-next-line @typescript-eslint/ban-ts-comment */}
         {/* @ts-ignore */}
         <meta name="impact-site-verification" value="075beb09-740b-4a00-a981-14a75a9e2f6c" />
+        {/* Daisycon-verificatie van media BesteMaaltijdbox.be (456334) */}
+        <meta name="c4c50f11317f516" content="ed774a31a90d2a1e1e9dd48a94c9f01b" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
