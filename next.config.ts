@@ -13,6 +13,13 @@ const nextConfig: NextConfig = {
         destination: 'https://bestemaaltijdbox.be/:path*',
         permanent: true,
       },
+      // Overzichtspaden zonder eigen pagina (Search Console meldde ze als 404, dec 2026)
+      { source: '/aanbieder', destination: '/', permanent: true },
+      { source: '/vergelijk', destination: '/', permanent: true },
+      { source: '/fr/fournisseur', destination: '/fr', permanent: true },
+      { source: '/fr/comparatif', destination: '/fr', permanent: true },
+      // "/portie" werd door Google uit prijsteksten als "€4,75/portie" gehaald
+      { source: '/portie', destination: '/gids/goedkoopste-maaltijdbox-belgie', permanent: true },
       // Oude aanbieders doorsturen naar Foodbag
       {
         source: '/aanbieder/smartmat',

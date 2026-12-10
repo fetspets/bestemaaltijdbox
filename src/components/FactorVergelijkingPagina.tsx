@@ -69,8 +69,7 @@ export default function FactorVergelijkingPagina({ data, taal = 'nl' }: { data: 
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: L.home, item: taal === 'fr' ? absoluteUrl('/fr') : SITE_URL },
-      { '@type': 'ListItem', position: 2, name: L.vergelijk, item: absoluteUrl(lokaliseerPad('/vergelijk', taal)) },
-      { '@type': 'ListItem', position: 3, name: `Factor vs ${kookbox.naam}`, item: canonical },
+      { '@type': 'ListItem', position: 2, name: `Factor vs ${kookbox.naam}`, item: canonical },
     ],
   };
 
