@@ -208,8 +208,8 @@ export const aanbieders: Aanbieder[] = [
     besteVoor: 'Belgische kwaliteit',
     minMaaltijdenPerWeek: 1,
     badge: { label: '🇧🇪 Belgische keuze', bg: '#DBEAFE', color: '#1E40AF' },
-    seoTitle: 'Foodbag prijs & review 2026: wat kost het echt? (8,1/10)',
-    seoDescription: 'Wat betaal je écht per persoon bij Foodbag, mét en zonder welkomstkorting? Onze rekensom, wat er verandert na de eerste boxen, en voor wie het de moeite is.',
+    seoTitle: 'Foodbag prijs en review: hoeveel betaal je echt per persoon?',
+    seoDescription: 'Wat kost Foodbag per persoon, mét en zonder welkomstkorting? Onze rekensom, wat er na de eerste boxen verandert, en voor wie het de moeite loont.',
   },
   {
     slug: 'marley-spoon',
