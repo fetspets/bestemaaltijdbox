@@ -267,7 +267,8 @@ export const aanbieders: Aanbieder[] = [
     belgisch: false,
     vegetarisch: true,
     bio: false,
-    affiliateUrl: 'https://go.adt246.net/t/t?a=1709214807&as=2059394978&t=2&tk=1',
+    // Adtraction-programma stopt op 31/12/2026 (mail 16/12): rechtstreekse link, geen commissie meer.
+    affiliateUrl: 'https://marleyspoon.be/',
     kortingsCode: {
       code: null,
       bedrag: 'tot €100',
