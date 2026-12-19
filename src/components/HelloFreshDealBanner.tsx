@@ -7,7 +7,7 @@ import Link from '@/components/TaalLink';
 const SHOW_ON = ['/', '/aanbieder/hellofresh', '/vergelijk/hellofresh-vs-foodbag', '/vergelijk/hellofresh-vs-marley-spoon'];
 const SHOW_ON_FR = ['/fr', '/fr/fournisseur/hellofresh', '/fr/comparatif/hellofresh-vs-foodbag', '/fr/comparatif/hellofresh-vs-marley-spoon'];
 
-export default function HelloFreshDealBanner() {
+export default function HelloFreshDealBanner({ tekst }: { /** Server-side bepaald, zodat een lopende actie meetelt. */ tekst?: string }) {
   const pathname = usePathname();
   const fr = useLocale() === 'fr';
   const [dismissed, setDismissed] = useState(false);
@@ -28,9 +28,9 @@ export default function HelloFreshDealBanner() {
       zIndex: 50,
     }}>
       <span style={{ fontSize: 14, fontWeight: 600, textAlign: 'center', lineHeight: 1.5 }}>
-        {fr
+        {tekst ?? (fr
           ? '🥗 Offre HelloFresh : jusqu’à 70 € de réduction sur vos 3 premières box, appliquée automatiquement via notre lien, sans code.'
-          : '🥗 HelloFresh-deal: tot €70 korting op je eerste 3 boxen — automatisch via onze link, geen code nodig.'}
+          : '🥗 HelloFresh-deal: tot €70 korting op je eerste 3 boxen — automatisch via onze link, geen code nodig.')}
       </span>
       <Link
         data-plaatsing="hellofresh-banner"

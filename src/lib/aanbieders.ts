@@ -1,3 +1,5 @@
+import { hfData } from './hellofreshCampagne';
+
 export interface KortingsCode {
   code: string | null;
   /** Loopt in een zin mee, bv. `Activeer ${bedrag} →`. */
@@ -666,7 +668,8 @@ export function levertInWallonie(a: Aanbieder): boolean {
 export const actieveAanbieders: Aanbieder[] = aanbieders.filter(a => a.status === 'active');
 
 export function getAanbieder(slug: string): Aanbieder | undefined {
-  return aanbieders.find(a => a.slug === slug);
+  // Teksten aangepast aan een lopende HelloFresh-actie (zie hellofreshCampagne.ts).
+  return hfData(aanbieders).find(a => a.slug === slug);
 }
 
 export function getActieveAanbieders(): Aanbieder[] {
@@ -678,6 +681,7 @@ export function getTopAanbieders(n: number): Aanbieder[] {
 }
 
 export function getAanbiedersByFilter(filter: string): Aanbieder[] {
-  if (filter === 'alle') return actieveAanbieders;
-  return actieveAanbieders.filter(a => a.geschiktVoor.includes(filter));
+  const actief = hfData(actieveAanbieders);
+  if (filter === 'alle') return actief;
+  return actief.filter(a => a.geschiktVoor.includes(filter));
 }

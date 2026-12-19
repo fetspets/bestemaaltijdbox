@@ -4,6 +4,7 @@ import HelloFreshNovemberActie from '@/components/HelloFreshNovemberActie';
 import Link from '@/components/TaalLink';
 import { laatstBijgewerkt } from '@/lib/site';
 import { faqJsonLd } from '@/lib/seo';
+import { actieLoopt } from '@/lib/acties';
 
 // De metadata voor deze route staat in layout.tsx. Stond hier eerder ook,
 // met een afwijkende titel; Next koos dan deze en de layout-versie was dood.
@@ -164,13 +165,107 @@ const TEKST: Record<'nl' | 'fr', Tekst> = {
   },
 };
 
+// KitchenAid-actie (28/12/2026 – 14/02/2027): andere welkomstkorting (tot €65:
+// €51,50 + €7,50 + €6, 49 dagen) én een gratis Mini Chopper bij de 4e box.
+// Overschrijft enkel de velden met bedragen; na de actie geldt TEKST weer.
+const KITCHENAID: Record<'nl' | 'fr', Partial<Tekst>> = {
+  nl: {
+    badge: '🎁 Actie tot 14 februari',
+    h1: d => `HelloFresh kortingscode ${d} — tot €65 korting + gratis KitchenAid-chopper`,
+    intro: <>
+      Tot 14 februari krijgen nieuwe klanten bij HelloFresh{' '}
+      <strong>tot €65 korting op hun eerste 3 boxen</strong> én{' '}
+      <strong>een gratis KitchenAid Mini Chopper (t.w.v. €99) bij hun 4e box</strong>. De korting
+      wordt <strong>automatisch toegepast via onze link</strong>; vraagt de site toch om een code,
+      gebruik dan <strong>BESTEMAALTIJDBOXHF65</strong>.
+    </>,
+    kaartTitel: 'Tot €65 korting + gratis KitchenAid Mini Chopper',
+    kaartSub: 'Automatisch via onze link · code BESTEMAALTIJDBOXHF65 · tot 14 februari',
+    kaartNoot: 'Korting op je eerste 3 boxen · chopper bij je 4e box binnen 8 weken · enkel nieuwe klanten',
+    stappen: [
+      'Klik op "Activeer deal" hierboven.',
+      'Je komt op de actiepagina van HelloFresh — de korting staat klaar via onze link (anders: code BESTEMAALTIJDBOXHF65).',
+      'Schrijf je in vóór 14 februari als nieuwe klant en stel je eerste box samen.',
+      'Je krijgt tot €65 korting over je eerste 3 boxen (€51,50 + €7,50 + €6).',
+      'Ontvang je 4e box binnen 8 weken na je inschrijving: binnen 14 dagen na betaling krijg je per mail een code voor je gratis KitchenAid Mini Chopper.',
+    ],
+    voorwaarden: [
+      'Exclusief voor nieuwe klanten of klanten die >1 jaar geleden hebben opgezegd · 1 keer per huishouden',
+      'Kortingsverdeling over je eerste 3 boxen: €51,50 + €7,50 + €6 (samen €65)',
+      'Eerste bezorging gratis, daarna worden bezorgkosten aangerekend',
+      'Korting vervalt 49 dagen na bestelling van je 1e box',
+      'Chopper: inschrijven tussen 28/12/2026 en 14/02/2027, 4e box binnen 8 weken, code inwisselen op kitchenaid.be tot 25/04/2027',
+      'Geen chopper als je opzegt vóór je 4e box geleverd is · kleur (Almond Cream of Onyx Black) niet gegarandeerd · levering tot 4 weken · zolang de voorraad strekt',
+      'Wekelijks opzegbaar + 14 dagen herroepingsrecht · niet te combineren met andere acties',
+    ],
+    greenpan: [
+      'Nee. De actie waarbij nieuwe klanten een gratis GreenPan-pan kregen, liep in mei en juni 2026 en is afgelopen.',
+      'Wat er nu wel is: tot 14 februari een gratis KitchenAid Mini Chopper (t.w.v. €99) bij je 4e box, bovenop tot €65 korting op je eerste 3 boxen. Alles over de voorwaarden lees je hierboven.',
+    ],
+    bedragen: [
+      'Wie op "HelloFresh kortingscode" zoekt, ziet bedragen die flink uiteenlopen. Dat komt meestal doordat kortingssites Nederlandse acties (voor hellofresh.nl) of oudere acties tonen, of de gratis eerste levering meetellen.',
+      'Tijdens de KitchenAid-actie (tot 14 februari) krijg je via onze link in België tot €65 korting (€51,50 + €7,50 + €6) plus een gratis chopper bij je 4e box. Opgeteld is dat meer waard dan de gewone welkomstkorting.',
+    ],
+    faq: [
+      { q: 'Hoe krijg ik de gratis KitchenAid-chopper van HelloFresh?', a: 'Schrijf je tussen 28 december 2026 en 14 februari 2027 in als nieuwe klant via deze actie (code BESTEMAALTIJDBOXHF65) en ontvang je 4e box binnen 8 weken. Binnen 14 dagen na betaling van die box krijg je per mail een code, die je tot 25 april 2027 inwisselt op kitchenaid.be. Zeg je op vóór je 4e box, dan vervalt de chopper.' },
+      { q: 'Heb ik een kortingscode nodig voor HelloFresh?', a: 'Normaal niet: via onze link wordt de korting automatisch toegepast. Vraagt de site toch om een code, gebruik dan BESTEMAALTIJDBOXHF65. Die code is ook nodig voor de gratis chopper.' },
+      { q: 'Krijg ik ook korting als bestaande klant?', a: 'De welkomstkorting en de chopper zijn enkel voor nieuwe klanten of klanten die langer dan een jaar geleden opzegden. Als bestaande klant kan je wel vrienden uitnodigen via je account; zij krijgen dan korting op hun eerste box.' },
+      { q: 'Kan ik HelloFresh na de korting gewoon stopzetten?', a: 'Ja, wekelijks via je account (3 tot 6 dagen vóór levering). Wil je de chopper, wacht dan tot je 4e box geleverd is: wie eerder opzegt, krijgt hem niet.' },
+    ],
+  },
+  fr: {
+    badge: '🎁 Offre jusqu’au 14 février',
+    h1: d => `Code promo HelloFresh ${d} — jusqu’à 65 € de réduction + hachoir KitchenAid offert`,
+    intro: <>
+      Jusqu&apos;au 14 février, les nouveaux clients HelloFresh reçoivent{' '}
+      <strong>jusqu&apos;à 65 € de réduction sur leurs 3 premières box</strong> et{' '}
+      <strong>un mini-hachoir KitchenAid offert (valeur 99 €) à leur 4e box</strong>. La réduction est{' '}
+      <strong>appliquée automatiquement via notre lien</strong> ; si un code vous est demandé,
+      utilisez <strong>BESTEMAALTIJDBOXHF65</strong>.
+    </>,
+    kaartTitel: 'Jusqu’à 65 € de réduction + mini-hachoir KitchenAid offert',
+    kaartSub: 'Automatique via notre lien · code BESTEMAALTIJDBOXHF65 · jusqu’au 14 février',
+    kaartNoot: 'Réduction sur vos 3 premières box · hachoir à la 4e box dans les 8 semaines · nouveaux clients uniquement',
+    stappen: [
+      'Cliquez sur « Activer l’offre » ci-dessus.',
+      'Vous arrivez sur la page de l’offre HelloFresh : la réduction est prête via notre lien (sinon : code BESTEMAALTIJDBOXHF65).',
+      'Inscrivez-vous avant le 14 février comme nouveau client et composez votre première box.',
+      'Vous recevez jusqu’à 65 € de réduction sur vos 3 premières box (51,50 € + 7,50 € + 6 €).',
+      'Recevez votre 4e box dans les 8 semaines suivant l’inscription : dans les 14 jours après paiement, un code pour votre mini-hachoir KitchenAid vous est envoyé par e-mail.',
+    ],
+    voorwaarden: [
+      'Réservé aux nouveaux clients ou aux clients ayant résilié il y a plus d’un an · une fois par ménage',
+      'Répartition sur vos 3 premières box : 51,50 € + 7,50 € + 6 € (65 € au total)',
+      'Première livraison gratuite, ensuite des frais de livraison sont facturés',
+      'La réduction expire 49 jours après la commande de votre 1re box',
+      'Hachoir : inscription entre le 28/12/2026 et le 14/02/2027, 4e box dans les 8 semaines, code à utiliser sur kitchenaid.be avant le 25/04/2027',
+      'Pas de hachoir si vous résiliez avant la livraison de la 4e box · couleur (Almond Cream ou Onyx Black) non garantie · livraison jusqu’à 4 semaines · dans la limite des stocks',
+      'Résiliable chaque semaine + droit de rétractation de 14 jours · non cumulable avec d’autres offres',
+    ],
+    greenpan: [
+      "Non. L'action qui offrait une poêle GreenPan aux nouveaux clients a eu lieu en mai et juin 2026 et est terminée.",
+      "Ce qui existe aujourd'hui : jusqu'au 14 février, un mini-hachoir KitchenAid offert (valeur 99 €) à votre 4e box, en plus de jusqu'à 65 € de réduction sur vos 3 premières box. Toutes les conditions sont détaillées plus haut.",
+    ],
+    bedragen: [
+      'En cherchant « code promo HelloFresh », on tombe sur des montants très différents. La plupart du temps, les sites de codes promo affichent des offres néerlandaises (pour hellofresh.nl), d’anciennes actions, ou comptent la première livraison gratuite.',
+      'Pendant l’action KitchenAid (jusqu’au 14 février), vous obtenez via notre lien en Belgique jusqu’à 65 € de réduction (51,50 € + 7,50 € + 6 €) plus un hachoir offert à la 4e box. Au total, cela vaut plus que l’offre de bienvenue habituelle.',
+    ],
+    faq: [
+      { q: 'Comment obtenir le mini-hachoir KitchenAid offert par HelloFresh ?', a: 'Inscrivez-vous entre le 28 décembre 2026 et le 14 février 2027 comme nouveau client via cette action (code BESTEMAALTIJDBOXHF65) et recevez votre 4e box dans les 8 semaines. Dans les 14 jours après le paiement de cette box, vous recevez un code par e-mail, à utiliser sur kitchenaid.be avant le 25 avril 2027. Si vous résiliez avant la 4e box, le hachoir est annulé.' },
+      { q: 'Ai-je besoin d’un code promo pour HelloFresh ?', a: 'Normalement non : via notre lien, la réduction est appliquée automatiquement. Si un code vous est demandé, utilisez BESTEMAALTIJDBOXHF65. Ce code est aussi nécessaire pour le hachoir offert.' },
+      { q: 'Ai-je droit à une réduction en tant que client existant ?', a: 'L’offre de bienvenue et le hachoir sont réservés aux nouveaux clients ou à ceux qui ont résilié il y a plus d’un an. En tant que client, vous pouvez par contre parrainer des amis via votre compte ; ils reçoivent alors une réduction sur leur première box.' },
+      { q: 'Puis-je arrêter HelloFresh après la réduction ?', a: 'Oui, chaque semaine via votre compte (3 à 6 jours avant la livraison). Si vous voulez le hachoir, attendez la livraison de votre 4e box : en résiliant avant, vous ne le recevez pas.' },
+    ],
+  },
+};
+
 const H2 = { fontFamily: 'Fraunces, serif', fontSize: 20, fontWeight: 900, marginBottom: 12, color: '#1C1C1C' } as const;
 const P = { fontSize: 15, color: '#4B5563', lineHeight: 1.7, marginBottom: 10 } as const;
 
 export default async function HelloFreshKortingscode({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const taal = locale === 'fr' ? 'fr' : 'nl';
-  const t = TEKST[taal];
+  const t: Tekst = actieLoopt('hellofresh-kitchenaid-2027') ? { ...TEKST[taal], ...KITCHENAID[taal] } : TEKST[taal];
   const datum = laatstBijgewerkt(taal);
 
   return (

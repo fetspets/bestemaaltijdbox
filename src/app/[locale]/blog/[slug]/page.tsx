@@ -9,6 +9,8 @@ import { blogPostsVoor, blogPostVoor, aanbiederVoor, aanbiedersVoor } from '@/li
 
 import GesponsordLabel from '@/components/GesponsordLabel';
 import HelloFreshNovemberActie from '@/components/HelloFreshNovemberActie';
+import { hfData } from '@/lib/hellofreshCampagne';
+import { acties } from '@/lib/acties';
 import HelloFreshGidsen from '@/components/HelloFreshGidsen';
 import QuizTeaser from '@/components/QuizTeaser';
 import KortingscodeBox from '@/components/KortingscodeBox';
@@ -148,7 +150,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
           </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-            {OPZEG_DEALS[fr ? 'fr' : 'nl'].filter(a => a.href !== `/ga/${opzegAanbieder}`).map(a => (
+            {hfData(OPZEG_DEALS[fr ? 'fr' : 'nl']).filter(a => a.href !== `/ga/${opzegAanbieder}`).map(a => (
               <div key={a.naam} style={{ background: 'white', borderRadius: 12, border: '1.5px solid #E5E7EB', padding: '16px', display: 'flex', alignItems: 'center', gap: 14, flexWrap: 'wrap' }}>
                 <div style={{ width: 40, height: 40, borderRadius: 10, background: a.bg, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 20, flexShrink: 0, overflow: 'hidden' }}>
                   {a.logo.startsWith('/') ? <img src={a.logo} alt={a.naam} style={{ width: '100%', height: '100%', objectFit: 'contain', padding: 4 }} /> : a.logo}
@@ -209,7 +211,7 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
       )}
 
       {/* Tijdelijke HelloFresh-actie (november) op de HelloFresh-artikels */}
-      {(post.sponsor?.gaSlug === 'hellofresh' || slug === 'is-hellofresh-het-waard') && slug !== 'hellofresh-peugeot-molens-actie' && (
+      {(post.sponsor?.gaSlug === 'hellofresh' || slug === 'is-hellofresh-het-waard') && !acties.some(a => a.slug === 'hellofresh' && a.teksten.nl.blogSlug === slug) && (
         <HelloFreshNovemberActie taal={taal === 'fr' ? 'fr' : 'nl'} plaatsing="hellofresh-actie-blog" welkomAlsGeenActie />
       )}
 

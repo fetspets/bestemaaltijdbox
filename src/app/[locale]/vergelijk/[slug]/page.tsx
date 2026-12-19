@@ -1,4 +1,5 @@
 import Link from '@/components/TaalLink';
+import { hfTekst } from '@/lib/hellofreshCampagne';
 import HelloFreshGidsen from '@/components/HelloFreshGidsen';
 import HelloFreshNovemberActie from '@/components/HelloFreshNovemberActie';
 import { getTranslations } from 'next-intl/server';
@@ -20,7 +21,7 @@ export async function generateStaticParams() {
 function metaTeksten(v: { seoTitle?: string; seoDescription?: string }, n1: string, n2: string, fr: boolean) {
   const title = v.seoTitle ?? (fr ? `${n1} ou ${n2} 2026 — comparés sur le prix, le goût et la flexibilité` : `${n1} vs ${n2} 2026 — getest op prijs, smaak en flexibiliteit`);
   const description = v.seoDescription ?? (fr ? `${n1} ou ${n2} ? Comparés sur le prix par portion, le goût, la variété et les offres de bienvenue. Jusqu'à 70 € de réduction sur votre première box.` : `${n1} of ${n2}? Beide vergeleken op prijs per portie, smaak, variatie en welkomstvoordelen. Bespaar tot €70 op je eerste box.`);
-  return { title, description };
+  return { title, description: hfTekst(description) };
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string; locale: string }> }) {

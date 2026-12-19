@@ -1,14 +1,31 @@
-import { aanbieders, type Aanbieder } from '../aanbieders';
-import { aanbiedersFr } from './aanbieders.fr';
-import { vergelijkingen, type Vergelijking } from '../vergelijkingen';
-import { vergelijkingenFr } from './vergelijkingen.fr';
-import { situaties, type Situatie } from '../situaties';
-import { situatiesFr } from './situaties.fr';
-import { gidsen, type Gids } from '../gidsen';
-import { gidsenFr } from './gidsen.fr';
-import { blogPosts, type BlogPost } from '../blog';
-import { blogFr } from './blog.fr';
+import { aanbieders as aanbiedersBron, type Aanbieder } from '../aanbieders';
+import { aanbiedersFr as aanbiedersFrBron } from './aanbieders.fr';
+import { vergelijkingen as vergelijkingenBron, type Vergelijking } from '../vergelijkingen';
+import { vergelijkingenFr as vergelijkingenFrBron } from './vergelijkingen.fr';
+import { situaties as situatiesBron, type Situatie } from '../situaties';
+import { situatiesFr as situatiesFrBron } from './situaties.fr';
+import { gidsen as gidsenBron, type Gids } from '../gidsen';
+import { gidsenFr as gidsenFrBron } from './gidsen.fr';
+import { blogPosts as blogPostsBron, type BlogPost } from '../blog';
+import { blogFr as blogFrBron } from './blog.fr';
+import { hfData } from '../hellofreshCampagne';
 import type { Locale } from '@/i18n/routing';
+
+// Alle teksten gaan door hfData: loopt er een HelloFresh-actie met een andere
+// welkomstkorting, dan staan de juiste bedragen overal (zie hellofreshCampagne.ts).
+// Getters i.p.v. constanten, zodat de datumcheck per request gebeurt.
+const bron = {
+  get aanbieders() { return hfData(aanbiedersBron); },
+  get aanbiedersFr() { return hfData(aanbiedersFrBron); },
+  get vergelijkingen() { return hfData(vergelijkingenBron); },
+  get vergelijkingenFr() { return hfData(vergelijkingenFrBron); },
+  get situaties() { return hfData(situatiesBron); },
+  get situatiesFr() { return hfData(situatiesFrBron); },
+  get gidsen() { return hfData(gidsenBron); },
+  get gidsenFr() { return hfData(gidsenFrBron); },
+  get blogPosts() { return hfData(blogPostsBron); },
+  get blogFr() { return hfData(blogFrBron); },
+};
 
 /**
  * Voegt de taalonafhankelijke feiten uit aanbieders.ts samen met de teksten
@@ -24,10 +41,10 @@ import type { Locale } from '@/i18n/routing';
  * te sporen is dan een blanco pagina.
  */
 export function aanbiedersVoor(locale: Locale): Aanbieder[] {
-  if (locale === 'nl') return aanbieders;
+  if (locale === 'nl') return bron.aanbieders;
 
-  return aanbieders.map(a => {
-    const fr = aanbiedersFr[a.slug];
+  return bron.aanbieders.map(a => {
+    const fr = bron.aanbiedersFr[a.slug];
     if (!fr) return a;
     return {
       ...a,
@@ -74,7 +91,7 @@ export function gerangschiktVoor(locale: Locale): Aanbieder[] {
  * twee alinea's verder bij zeggen dat er niet geleverd wordt.
  */
 export function rangVoor(slug: string, locale: Locale): number | undefined {
-  if (locale === 'nl') return aanbieders.find(a => a.slug === slug)?.ranking;
+  if (locale === 'nl') return bron.aanbieders.find(a => a.slug === slug)?.ranking;
   const i = gerangschiktVoor(locale).findIndex(a => a.slug === slug);
   return i === -1 ? undefined : i + 1;
 }
@@ -90,9 +107,9 @@ export function aantalMetNationaleDekking(locale: Locale): number {
  * overschreven.
  */
 export function vergelijkingenVoor(locale: Locale): Vergelijking[] {
-  if (locale === 'nl') return vergelijkingen;
-  return vergelijkingen.map(v => {
-    const fr = vergelijkingenFr[v.slug];
+  if (locale === 'nl') return bron.vergelijkingen;
+  return bron.vergelijkingen.map(v => {
+    const fr = bron.vergelijkingenFr[v.slug];
     return fr ? { ...v, ...fr } : v;
   });
 }
@@ -103,10 +120,10 @@ export function vergelijkingVoor(slug: string, locale: Locale): Vergelijking | u
 
 /** Situatiepagina's in de gevraagde taal. */
 export function situatiesVoor(locale: Locale): Record<string, Situatie> {
-  if (locale === 'nl') return situaties;
+  if (locale === 'nl') return bron.situaties;
   return Object.fromEntries(
-    Object.entries(situaties).map(([sleutel, s]) => {
-      const fr = situatiesFr[sleutel];
+    Object.entries(bron.situaties).map(([sleutel, s]) => {
+      const fr = bron.situatiesFr[sleutel];
       return [sleutel, fr ? { ...s, ...fr } : s];
     })
   );
@@ -118,9 +135,9 @@ export function situatieVoor(sleutel: string, locale: Locale): Situatie | undefi
 
 /** Gidsen in de gevraagde taal. */
 export function gidsenVoor(locale: Locale): Gids[] {
-  if (locale === 'nl') return gidsen;
-  return gidsen.map(g => {
-    const fr = gidsenFr[g.slug];
+  if (locale === 'nl') return bron.gidsen;
+  return bron.gidsen.map(g => {
+    const fr = bron.gidsenFr[g.slug];
     return fr ? { ...g, ...fr } : g;
   });
 }
@@ -131,9 +148,9 @@ export function gidsVoor(slug: string, locale: Locale): Gids | undefined {
 
 /** Blogposts in de gevraagde taal. De sponsorvelden blijven uit blog.ts komen. */
 export function blogPostsVoor(locale: Locale): BlogPost[] {
-  if (locale === 'nl') return blogPosts;
-  return blogPosts.map(p => {
-    const fr = blogFr[p.slug];
+  if (locale === 'nl') return bron.blogPosts;
+  return bron.blogPosts.map(p => {
+    const fr = bron.blogFr[p.slug];
     return fr ? { ...p, ...fr } : p;
   });
 }

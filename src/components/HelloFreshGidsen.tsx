@@ -1,6 +1,13 @@
 import Link from '@/components/TaalLink';
 import { getActieveSponsoring, permanentUitgelichtKortingscodes } from '@/lib/sponsoring';
-import { acties } from '@/lib/acties';
+import { actieveActie } from '@/lib/acties';
+import { hfTekst } from '@/lib/hellofreshCampagne';
+
+// Linktekst naar het uitlegartikel van een lopende actie.
+const ACTIE_GIDS: Record<string, { nl: string; fr: string }> = {
+  'hellofresh-peugeot-2026': { nl: 'Alleen in november: zo krijg je de gratis Peugeot-molens', fr: 'Uniquement en novembre : les moulins Peugeot offerts' },
+  'hellofresh-kitchenaid-2027': { nl: 'Tot 14 februari: zo krijg je de gratis KitchenAid-chopper', fr: 'Jusqu’au 14 février : le mini-hachoir KitchenAid offert' },
+};
 
 // Links naar de drie gesponsorde HelloFresh-gidsen, op de pagina's waar
 // twijfelaars over HelloFresh al zitten (review, kortingscode, vergelijkingen).
@@ -17,15 +24,13 @@ export default function HelloFreshGidsen({ taal, metKortingscode = true, huidig 
   const zichtbaar = getActieveSponsoring()?.partnerSlug === 'hellofresh' || new Date() >= vanaf;
   if (!zichtbaar) return null;
   const fr = taal === 'fr';
-  // Tijdelijke actiegids (Peugeot, november 2026) tot het einde van de actie.
-  const peugeot = acties.find(a => a.id === 'hellofresh-peugeot-2026');
-  const peugeotEinde = peugeot ? new Date(`${peugeot.tot}T00:00:00`) : undefined;
-  if (peugeotEinde) peugeotEinde.setDate(peugeotEinde.getDate() + 1);
-  const lijst = peugeotEinde && new Date() < peugeotEinde
-    ? [{ href: '/blog/hellofresh-peugeot-molens-actie', nl: 'Alleen in november: zo krijg je de gratis Peugeot-molens', fr: 'Uniquement en novembre : les moulins Peugeot offerts' }, ...GIDSEN]
+  // Tijdelijke actiegids (Peugeot, KitchenAid, ...) zolang de actie loopt.
+  const actie = actieveActie('hellofresh');
+  const lijst = actie?.teksten.nl.blogSlug
+    ? [{ href: `/blog/${actie.teksten.nl.blogSlug}`, nl: ACTIE_GIDS[actie.id]?.nl ?? actie.teksten.nl.titel, fr: ACTIE_GIDS[actie.id]?.fr ?? actie.teksten.fr.titel }, ...GIDSEN]
     : GIDSEN;
   // Interne link naar de kortingscodepagina, behalve op die pagina zelf.
-  const kortingscode = { href: '/kortingscode/hellofresh', nl: 'HelloFresh-kortingscode: tot €70 korting op je eerste 3 boxen', fr: 'Code promo HelloFresh : jusqu’à 70 € sur vos 3 premières box' };
+  const kortingscode = { href: '/kortingscode/hellofresh', nl: hfTekst('HelloFresh-kortingscode: tot €70 korting op je eerste 3 boxen'), fr: hfTekst('Code promo HelloFresh : jusqu’à 70 € sur vos 3 premières box') };
   const items = (metKortingscode ? [kortingscode, ...lijst] : lijst).filter(g => g.href !== huidig);
   return (
     <div style={{ background: '#F0FDF4', border: '1px solid #BBF7D0', borderRadius: 12, padding: '18px 20px', margin: '0 0 28px' }}>

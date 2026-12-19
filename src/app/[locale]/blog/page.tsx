@@ -5,7 +5,7 @@ import type { Locale } from '@/i18n/routing';
 import { buildMetadata } from '@/lib/seo';
 import Link from '@/components/TaalLink';
 import { blogPostsVoor } from '@/lib/teksten';
-import { actieveActie } from '@/lib/acties';
+import { artikelZichtbaar } from '@/lib/acties';
 import GesponsordLabel from '@/components/GesponsordLabel';
 
 export async function generateMetadata(
@@ -44,7 +44,7 @@ export default async function BlogOverzicht({ params }: { params: Promise<{ loca
       {blogPostsVoor(taal).some(p => p.sponsor) && (
         <div style={{ marginBottom: 32 }}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 16 }}>
-            {blogPostsVoor(taal).filter(p => p.sponsor && (p.slug !== 'hellofresh-peugeot-molens-actie' || actieveActie('hellofresh'))).map(post => (
+            {blogPostsVoor(taal).filter(p => p.sponsor && artikelZichtbaar(p.slug)).map(post => (
               <Link key={post.slug} href={`/blog/${post.slug}`} style={{ textDecoration: 'none' }}>
                 <article style={{
                   border: '2px solid #FCD34D',

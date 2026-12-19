@@ -22,13 +22,13 @@ export default function SponsoredBanner({
   active,
   partner = 'factor',
   plaatsing,
-  actie = false,
+  actie,
 }: {
   active: boolean;
   partner?: string;
   plaatsing?: string;
-  /** Lopende tijdelijke actie van de partner (server-side bepaald). */
-  actie?: boolean;
+  /** Bannertekst van een lopende tijdelijke actie van de partner (server-side bepaald). */
+  actie?: { pitch: string; korting: string; rest: string };
 }) {
   const tb = useTranslations('banner');
   const [dismissed, setDismissed] = useState(false);
@@ -44,8 +44,8 @@ export default function SponsoredBanner({
     setDismissed(true);
   }
 
-  const tekst = partner === 'hellofresh' && actie
-    ? { pitch: tb('hellofreshActiePitch'), korting: tb('hellofreshActieKorting'), rest: tb('hellofreshActieRest') }
+  const tekst = actie
+    ? actie
     : partner === 'hellofresh'
     ? { pitch: tb('hellofreshPitch'), korting: tb('hellofreshKorting'), rest: tb('hellofreshRest') }
     : { pitch: tb('factorPitch'), korting: tb('factorKorting'), rest: tb('factorRest') };

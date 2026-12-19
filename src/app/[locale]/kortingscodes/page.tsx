@@ -1,4 +1,5 @@
 import Link from '@/components/TaalLink';
+import { hfTekst } from '@/lib/hellofreshCampagne';
 import type { Metadata } from 'next';
 import type { Locale } from '@/i18n/routing';
 import { getTranslations } from 'next-intl/server';
@@ -22,12 +23,12 @@ export async function generateMetadata(
   return buildMetadata({
     locale: locale as Locale,
     route: '/kortingscodes',
-    titel: frans
+    titel: hfTekst(frans
       ? `Codes promo box repas Belgique ${datum} — jusqu'à 70 € de réduction`
-      : `Kortingscodes maaltijdbox België ${datum} — bespaar tot €70 op je eerste box`,
+      : `Kortingscodes maaltijdbox België ${datum} — bespaar tot €70 op je eerste box`),
     beschrijving: frans
       ? `Toutes les offres de bienvenue actives pour les box repas en Belgique, avec la zone de livraison de chaque fournisseur. Mis à jour en ${datum}.`
-      : `Het actuele overzicht van geldige aanbiedingen voor HelloFresh, Foodbag, Marley Spoon en meer. Bespaar tot €70 op je eerste box. Bijgewerkt ${datum}.`,
+      : hfTekst(`Het actuele overzicht van geldige aanbiedingen voor HelloFresh, Foodbag, Marley Spoon en meer. Bespaar tot €70 op je eerste box. Bijgewerkt ${datum}.`),
     type: 'website',
   });
 }

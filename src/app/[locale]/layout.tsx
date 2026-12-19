@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import '../globals.css';
 import Navbar from '@/components/Navbar';
 import HelloFreshDealBanner from '@/components/HelloFreshDealBanner';
+import { hfTekst } from '@/lib/hellofreshCampagne';
 import SponsoredBanner from '@/components/SponsoredBanner';
 import Footer from '@/components/Footer';
 import CookieBanner from '@/components/CookieBanner';
@@ -106,8 +107,8 @@ export default async function RootLayout({
         <Navbar />
         {/* Gesponsorde banner (Factor, daarna HelloFresh) op de plaats van de
             gewone HelloFresh-banner; die laatste verdwijnt zolang er een sponsor loopt. */}
-        <SponsoredBanner active={bannerActief} partner={sponsoring?.partnerSlug} plaatsing={sponsoring?.tracking.banner} actie={!!sponsoring && !!actieveActie(sponsoring.partnerSlug)} />
-        {!bannerActief && <HelloFreshDealBanner />}
+        <SponsoredBanner active={bannerActief} partner={sponsoring?.partnerSlug} plaatsing={sponsoring?.tracking.banner} actie={sponsoring ? actieveActie(sponsoring.partnerSlug)?.teksten[taal === 'fr' ? 'fr' : 'nl'].banner : undefined} />
+        {!bannerActief && <HelloFreshDealBanner tekst={hfBannerTekst(taal)} />}
         <main>{children}</main>
         <Footer />
         <CookieBanner />
@@ -121,4 +122,16 @@ export default async function RootLayout({
       </body>
     </html>
   );
+}
+
+/** Tekst van de gewone HelloFresh-banner, aangepast aan een lopende actie. */
+function hfBannerTekst(taal: Locale): string | undefined {
+  const actie = actieveActie('hellofresh');
+  if (actie) {
+    const b = actie.teksten[taal === 'fr' ? 'fr' : 'nl'].banner;
+    return `🎁 ${b.pitch} ${b.korting} ${b.rest}`;
+  }
+  return hfTekst(taal === 'fr'
+    ? '🥗 Offre HelloFresh : jusqu’à 70 € de réduction sur vos 3 premières box, appliquée automatiquement via notre lien, sans code.'
+    : '🥗 HelloFresh-deal: tot €70 korting op je eerste 3 boxen — automatisch via onze link, geen code nodig.');
 }
