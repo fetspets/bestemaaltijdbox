@@ -120,8 +120,8 @@ const resultaten: Record<string, {
     slug: 'foodbag',
     tagline: 'Belgische kwaliteit met lokale ingrediënten en verse producten.',
     bullets: [
-      '100% Belgische keten, lokale leveranciers',
-      'Ideaal voor gezinnen van 2 tot 5 personen',
+      'Lokale en seizoensgebonden ingrediënten',
+      'Voor 1 tot 6 personen, met of zonder abonnement',
       'Recepten klaar in 20–40 minuten',
     ],
     runnerUp: { slug: 'hellofresh', naam: 'HelloFresh', vergelijkSlug: 'hellofresh-vs-foodbag' },
@@ -191,7 +191,7 @@ const resultatenFr: Record<string, { tagline: string; bullets: string[] }> = {
   },
   fb: {
     tagline: 'La qualité belge, avec des ingrédients locaux et des produits frais.',
-    bullets: ['Chaîne 100 % belge, fournisseurs locaux', 'Idéal pour les familles de 2 à 5 personnes', 'Recettes prêtes en 20 à 40 minutes, livre aussi en Wallonie'],
+    bullets: ['Ingrédients locaux et de saison', 'Pour 1 à 6 personnes, avec ou sans abonnement', 'Recettes prêtes en 20 à 40 minutes, livre aussi en Wallonie'],
   },
   ms: {
     tagline: 'Pour ceux qui cuisinent par plaisir : des recettes élaborées pour les gourmets.',

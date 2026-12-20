@@ -80,26 +80,26 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
   foodbag: {
     badge: { label: '🇧🇪 Choix belge', bg: '#DBEAFE', color: '#1E40AF' },
     kortingsCode: {
-      code: 'FOODBAGx60',
+      code: 'FOODBAGX60',
       bedrag: "60 € de réduction",
       bedragKort: "60 € au total",
       deal: "3 × 20 € de réduction sur vos 3 premières commandes",
       voorwaarden: "Réservé aux nouveaux clients · avec notre code promo · valable jusqu’au 31/12/2027 · 3 × 20 € sur les 3 premières commandes · livre en Wallonie",
       beschrijving: "Recevez 3 × 20 € de réduction répartis sur vos trois premières commandes Foodbag, soit 60 € d'économie. Utilisez notre code promo lors du paiement. Livraison gratuite dans tout le pays.",
     },
-    tagline: 'Ingrédients belges en circuit court — livre aussi en Wallonie',
+    tagline: 'Ingrédients locaux et de saison — livre aussi en Wallonie',
     beschrijving:
-      "Foodbag travaille avec des producteurs belges et livre dans tout le pays, Wallonie comprise. C'est le choix des lecteurs qui veulent manger local sans renoncer à la livraison à domicile. Plus cher que la moyenne, ce que la filière courte explique en partie.",
+      "Foodbag travaille autant que possible avec des ingrédients locaux et de saison et livre gratuitement dans tout le pays, Wallonie comprise. Vous composez vous-même votre box parmi 40 plats par semaine, en deux styles (Quick & Easy et Original) ou prêts à réchauffer, pour 1 à 6 personnes, avec ou sans abonnement. Plus cher que la moyenne.",
     opzegTermijn: 'aucun abonnement obligatoire',
     uitgebreideReview: {
       intro:
-        "Foodbag appartient au groupe Colruyt et mise sur une chaîne d'approvisionnement courte : les ingrédients viennent de fermes belges. Pour un lecteur wallon, c'est surtout l'un des rares acteurs vraiment locaux qui livrent au sud du pays.",
+        "Foodbag appartient au groupe Colruyt et travaille autant que possible avec des ingrédients locaux et de saison. Pour un lecteur wallon, c'est surtout l'un des rares acteurs vraiment locaux qui livrent au sud du pays.",
       testervaring:
-        "La fraîcheur est le point fort qui revient le plus souvent, en particulier sur les légumes et la viande. Les livreurs sont internes, ce qui se voit sur la régularité des créneaux. Comptez 25 à 35 minutes en cuisine. Le prix par portion est parmi les plus élevés du marché : c'est le compromis assumé.",
+        "La fraîcheur est le point fort qui revient le plus souvent, en particulier sur les légumes et la viande. Les livreurs sont internes, ce qui se voit sur la régularité des créneaux. Depuis janvier 2027, Foodbag propose deux styles : Quick & Easy, à table en 30 minutes, et Original, pour qui cherche de l'inspiration. Les plats végétariens se trouvent dans les deux styles, et il existe aussi des plats prêts à réchauffer. Le prix par portion est parmi les plus élevés du marché : c'est le compromis assumé.",
       voorWie:
-        "Pour qui veut manger belge et local, et accepte de payer davantage pour cela. Les cinq styles de cuisine, dont la ligne Sana, laissent de la marge si les goûts divergent dans le ménage. Moins indiqué si le budget est le critère principal.",
+        "Pour qui veut manger belge et local, et accepte de payer davantage pour cela. Entre Quick & Easy, Original et les plats prêts à réchauffer, chacun trouve son compte si les goûts divergent dans le ménage. Moins indiqué si le budget est le critère principal.",
       hoeWerktHet:
-        "Vous commandez sur foodbag.be sans abonnement obligatoire : vous passez commande quand cela vous arrange. La livraison est gratuite, du vendredi au lundi, partout en Belgique. Vous choisissez chaque semaine parmi les recettes disponibles.",
+        "Vous commandez sur foodbag.be ou dans l'application Foodbag (iOS et Android), avec ou sans abonnement. Vous composez entièrement votre box parmi 40 plats par semaine, pour 1 à 6 personnes par plat. La livraison est gratuite dans toute la Belgique, Wallonie comprise, du vendredi au mardi selon votre région. Vous pouvez aussi retirer votre box dans un point Collect&Go et payer en titres-repas Pluxee, Monizze ou Edenred.",
       vergelijking:
         "Foodbag est plus cher que HelloFresh mais nettement plus local. Face à Foodprepper, qui appartient au même groupe, la différence est le temps : Foodprepper vise 15 minutes, Foodbag une vraie séance de cuisine — mais Foodprepper ne livre pas en Wallonie, ce qui tranche la question pour beaucoup de lecteurs.",
       eindoordeel:
@@ -113,13 +113,13 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       ],
       prijsUitleg: "Par personne, cela revient à 5,10 € par repas dans vos trois premières box, puis 8,43 €. Après la période de bienvenue, vous payez à deux, avec 3 repas par semaine, 50,60 € par box, soit environ 202 € par mois. La livraison est toujours gratuite, rien ne s'ajoute donc, et vous n'êtes lié à aucun abonnement. Plus vous commandez de portions, plus le prix par portion baisse : à 4 personnes ou avec plus de plats, il passe sous les 8,43 €. Votre prix exact s'affiche dans votre panier sur foodbag.be, sans devoir commander.",
     },
-    kenmerken: ['🇧🇪 Ingrédients belges', '✓ Livraison gratuite', '✓ Sans abonnement', '✓ Livre en Wallonie'],
+    kenmerken: ['🇧🇪 Local et de saison', '✓ Livraison gratuite', '✓ Avec ou sans abonnement', '✓ Livre en Wallonie'],
     pros: [
-      'Ingrédients belges en circuit court',
-      'Livre dans toute la Belgique, Wallonie comprise',
-      'Aucun abonnement obligatoire',
-      'Livreurs internes, créneaux fiables',
-      'Cinq styles de cuisine',
+      'Ingrédients locaux et de saison',
+      'Livre gratuitement dans toute la Belgique, Wallonie comprise, ou retrait Collect&Go',
+      'Aucun abonnement obligatoire, paiement en titres-repas possible',
+      'Pour 1 à 6 personnes',
+      'Quick & Easy, Original et plats prêts à réchauffer',
     ],
     cons: ['Prix par portion élevé', 'Moins de recettes par semaine que HelloFresh'],
     besteVoor: 'manger belge et local avec livraison nationale',
@@ -423,7 +423,7 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       hoeWerktHet:
         "Commande sur ekomenu.be, livraison gratuite en Flandre et à Bruxelles, résiliable chaque semaine.",
       vergelijking:
-        "Aucun autre box de notre comparatif n'est entièrement bio. La vraie comparaison porte donc sur la zone de livraison : en Wallonie, il faut se rabattre sur les options végétariennes de HelloFresh ou la ligne veggie de Foodbag.",
+        "Aucun autre box de notre comparatif n'est entièrement bio. La vraie comparaison porte donc sur la zone de livraison : en Wallonie, il faut se rabattre sur les options végétariennes de HelloFresh ou les plats végétariens de Foodbag.",
       eindoordeel:
         "Le meilleur choix bio de notre comparatif, mais uniquement si vous habitez en Flandre ou à Bruxelles.",
     },

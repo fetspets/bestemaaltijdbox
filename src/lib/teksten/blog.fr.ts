@@ -754,7 +754,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
             badgeAchtergrond: '#DBEAFE',
             badgeTekst: '#1E40AF',
             tagline: 'Ingrédients belges · livraison gratuite · avec ou sans abonnement',
-            waarom: "Foodbag est l'alternative la plus proche de HelloFresh, mais belge : ingrédients de fournisseurs belges, cinq styles de cuisine et livraison dans tout le pays, Wallonie comprise. Comme la livraison est gratuite, vous payez souvent moins par semaine que chez HelloFresh pour 2 personnes et 3 repas. Et vous pouvez commander sans abonnement.",
+            waarom: "Foodbag est l'alternative la plus proche de HelloFresh, mais belge : ingrédients locaux et de saison, 40 plats par semaine et livraison gratuite dans tout le pays, Wallonie comprise. Comme la livraison est gratuite, vous payez souvent moins par semaine que chez HelloFresh pour 2 personnes et 3 repas. Et vous pouvez commander sans abonnement.",
             deal: '3 × 20 € de réduction sur vos 3 premières commandes, avec notre code promo',
           },
           {
@@ -1286,7 +1286,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
             badgeTekst: '#1E40AF',
             tagline: 'Ingrédients belges · livre dans tout le pays',
             waarom:
-              "Foodbag est le numéro deux du marché belge et appartient au groupe Colruyt. Ingrédients 100 % belges, cinq styles de cuisine dont la ligne Sana de Sandra Bekkari, et livraison gratuite dans les trois régions — Wallonie comprise. Aucun abonnement n'est nécessaire : vous commandez quand cela vous arrange. Via notre lien, vous recevez 3 × 20 € sur vos trois premières commandes, soit 60 € au total, avec notre code promo à saisir.",
+              "Foodbag est le numéro deux du marché belge et appartient au groupe Colruyt. Ingrédients locaux et de saison autant que possible, 40 plats par semaine (Quick & Easy, Original ou prêts à réchauffer) et livraison gratuite dans les trois régions — Wallonie comprise. Aucun abonnement n'est nécessaire : vous commandez quand cela vous arrange. Via notre lien, vous recevez 3 × 20 € sur vos trois premières commandes, soit 60 € au total, avec notre code promo à saisir.",
             deal: '3 × 20 € de réduction sur les 3 premières commandes',
           },
           {
@@ -1586,10 +1586,10 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'p',
         text: "Ekomenu propose un abonnement dont toutes les recettes sont végétales, avec des ingrédients intégralement certifiés biologiques. C'est le meilleur produit du comparatif pour qui mange végétal. Réserve importante : la livraison s'arrête à la Flandre et à Bruxelles. En Wallonie, il n'est pas disponible.",
       },
-      { type: 'h2', text: 'Foodbag : classiques belges, aussi en version veggie' },
+      { type: 'h2', text: 'Foodbag : des plats végétariens dans chaque style' },
       {
         type: 'p',
-        text: "Foodbag répartit ses recettes végétariennes sur ses cinq styles de cuisine. L'offre est plus restreinte que chez HelloFresh, mais la qualité des ingrédients belges se remarque. Et Foodbag livre dans tout le pays, ce qui en fait l'alternative la plus proche d'Ekomenu au sud du sillon.",
+        text: "Foodbag propose des plats végétariens dans ses deux styles, Quick & Easy et Original. L'offre est plus restreinte que chez HelloFresh, mais la qualité des ingrédients locaux se remarque. Et Foodbag livre dans tout le pays, ce qui en fait l'alternative la plus proche d'Ekomenu au sud du sillon.",
       },
       { type: 'h2', text: 'Notre conclusion' },
       {
@@ -1600,7 +1600,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
     faq: [
       {
         q: 'Existe-t-il un box entièrement végétal livré en Wallonie ?',
-        a: "Non. Aucun box de notre comparatif n'est entièrement végétal, et Ekomenu, qui offre le plus de plats végans, ne livre qu'en Flandre et à Bruxelles. En Wallonie, il faut composer avec les recettes végétariennes de HelloFresh ou la ligne veggie de Foodbag.",
+        a: "Non. Aucun box de notre comparatif n'est entièrement végétal, et Ekomenu, qui offre le plus de plats végans, ne livre qu'en Flandre et à Bruxelles. En Wallonie, il faut composer avec les recettes végétariennes de HelloFresh ou les plats végétariens de Foodbag.",
       },
       {
         q: 'Combien de recettes végétariennes par semaine chez HelloFresh ?',

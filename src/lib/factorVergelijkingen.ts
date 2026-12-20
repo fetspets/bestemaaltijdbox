@@ -74,7 +74,7 @@ export const factorVergelijkingen: FactorVergelijking[] = [
     kiesKookboxAls: [
       'Je bewust lokaal en Belgisch wil eten met verse ingrediënten',
       'Je de hoogste smaakscores en versheid belangrijk vindt',
-      'Je graag zelf kookt uit 5 kookstijlen (incl. de Sana-lijn van Sandra Bekkari)',
+      'Je graag zelf kookt: Quick & Easy (binnen 30 minuten) of Original, uit 40 gerechten per week',
       'Je gratis bezorging in heel België verkiest',
     ],
     verdictTekst: 'Er is geen absolute winnaar — het hangt af van of je wil koken. Foodbag scoort overall hoger en is de betere keuze voor wie bewust Belgisch en vers wil koken, met uitstekende smaak en lokale ingrediënten. Factor is de sterkere keuze voor wie níét wil koken: klaar in enkele minuten, met dieetstijlen en een lagere prijs per portie. Hou je van koken en lokale herkomst? Kies Foodbag. Wil je enkel opwarmen? Kies Factor.',

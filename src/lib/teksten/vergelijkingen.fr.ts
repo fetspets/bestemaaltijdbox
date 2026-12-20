@@ -19,7 +19,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
     h1: 'Foodprepper ou Foodbag : lequel pouvez-vous réellement commander ?',
     introParagrafen: [
       "Commençons par ce qui tranche la question pour beaucoup de lecteurs francophones : <strong>Foodprepper ne livre qu'en Flandre et à Bruxelles</strong>. Si vous habitez en Wallonie, la comparaison s'arrête là — Foodbag est le seul des deux qui vous livre.",
-      "À Bruxelles, en revanche, les deux sont disponibles et le choix devient intéressant. Les deux appartiennent au même groupe (Smartmat, Colruyt Group) mais visent des usages opposés : Foodbag est un box à cuisiner classique, Foodprepper livre des ingrédients déjà préparés que vous assemblez en un quart d'heure.",
+      "À Bruxelles, en revanche, les deux sont disponibles et le choix devient intéressant. Les deux appartiennent au groupe Colruyt mais visent des usages opposés : Foodbag est un box à cuisiner classique, Foodprepper livre des ingrédients déjà préparés que vous assemblez en un quart d'heure.",
       "Ci-dessous, la comparaison complète sur le temps, le menu, le prix et la livraison.",
     ],
     primaireCta: { slug: 'foodprepper', tekst: 'Voir Foodprepper →', campagne: 'cta' },
@@ -34,9 +34,10 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
           { kenmerk: 'Temps de préparation', waarden: ['~15 min', '~30 min'] },
           { kenmerk: 'Types de repas', waarden: ['Petit-déjeuner, midi, soir, en-cas', 'Surtout le soir'] },
           { kenmerk: 'Abonnement obligatoire', waarden: ['Non', 'Non'] },
-          { kenmerk: 'Livraison', waarden: ['Gratuite, dim/lun', 'Gratuite'] },
-          { kenmerk: 'Ingrédients belges', waarden: ['Oui', 'Oui'] },
-          { kenmerk: 'Maison mère', waarden: ['Smartmat / Colruyt Group', 'Smartmat / Colruyt Group'] },
+          { kenmerk: 'Livraison', waarden: ['Gratuite, dim/lun', 'Gratuite, ven au mar (selon région) ou Collect&Go'] },
+          { kenmerk: 'Personnes', waarden: ['1–4', '1–6'] },
+          { kenmerk: 'Ingrédients locaux', waarden: ['Oui', 'Oui, locaux et de saison'] },
+          { kenmerk: 'Groupe', waarden: ['Colruyt Group', 'Colruyt Group'] },
         ],
         voetnoot:
           'Les prix peuvent changer. Vérifiez les tarifs actuels sur le site du fournisseur.',
@@ -47,7 +48,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
         html: true,
         paragrafen: [
           "<strong>Foodprepper</strong> livre en Flandre et dans la Région de Bruxelles-Capitale. Pas en Wallonie. Ce n'est pas un détail administratif : si vous habitez à Liège, Namur ou Charleroi, vous ne pouvez tout simplement pas commander, quelle que soit la qualité du produit.",
-          "<strong>Foodbag</strong> livre dans tout le pays, gratuitement, du vendredi au lundi. C'est l'un des rares acteurs vraiment locaux — ingrédients de fermes belges — qui dessert aussi le sud. Pour un lecteur wallon qui veut manger belge, c'est de fait le choix par défaut.",
+          "<strong>Foodbag</strong> livre dans tout le pays, gratuitement, du vendredi au mardi selon la région, ou vous retirez votre box dans un point Collect&Go. C'est l'un des rares acteurs vraiment locaux — ingrédients locaux et de saison — qui dessert aussi le sud. Pour un lecteur wallon qui veut manger belge, c'est de fait le choix par défaut.",
         ],
       },
       {
@@ -56,7 +57,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
         html: true,
         paragrafen: [
           "<strong>Foodprepper</strong> supprime la barrière du temps : le chef a déjà fait la découpe, la marinade et les sauces. Vous cuisez, réchauffez ou mélangez — et après quinze minutes, c'est prêt. Pas de cuisine à nettoyer, pas de longue préparation.",
-          "<strong>Foodbag</strong> assume l'expérience classique : légumes belges frais, découpe et cuisson par vos soins, 25 à 35 minutes. Si cuisiner vous détend, vous y trouverez davantage. Si vous disposez de vingt minutes maximum en semaine, Foodbag peut sembler laborieux.",
+          "<strong>Foodbag</strong> assume l'expérience classique : légumes de saison, découpe et cuisson par vos soins. Avec Quick & Easy, vous êtes à table en 30 minutes ; Original demande un peu plus de temps. Si cuisiner vous détend, vous y trouverez davantage. Si vous disposez de vingt minutes maximum en semaine, Foodbag peut sembler laborieux.",
         ],
       },
       {
@@ -65,7 +66,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
         html: true,
         paragrafen: [
           "<strong>Foodprepper</strong> se distingue par une offre qui couvre toute la journée : petit-déjeuner, midi, soir et en-cas, avec un « marché frais » en ligne pour compléter. Le menu hebdomadaire tourne, mais reste plus restreint que chez Foodbag.",
-          "<strong>Foodbag</strong> propose 40 plats par semaine répartis sur 5 styles de cuisine, dont la ligne Sana de Sandra Bekkari, les plats rapides Quick&Easy et Kant&Klaar (prêt à réchauffer). Petit-déjeuner et déjeuner n'en font pas partie.",
+          "<strong>Foodbag</strong> propose 40 plats par semaine en deux styles : Quick & Easy (à table en 30 minutes) et Original (pour qui cherche de l'inspiration), avec des plats végétariens dans les deux, ainsi que des plats prêts à réchauffer. Petit-déjeuner et déjeuner n'en font pas partie.",
         ],
       },
       {
@@ -107,8 +108,8 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
           'Vous habitez en Wallonie — Foodbag y livre, Foodprepper non',
           'Vous aimez cuisiner et voyez cela comme un moment de détente',
           'Vous prenez volontiers trente minutes en soirée',
-          'Vous voulez plus de variété : 40 plats par semaine en 5 styles',
-          'Vous voulez la ligne Sana de Sandra Bekkari ou les plats rapides Quick&Easy',
+          'Vous voulez plus de variété : 40 plats par semaine pour composer votre box',
+          'Vous commandez pour 5 ou 6 personnes, ou voulez retirer votre box chez Collect&Go',
         ],
       },
       {
@@ -132,7 +133,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
       },
       {
         q: 'Foodprepper et Foodbag sont-ils la même entreprise ?',
-        a: "Ils appartiennent au même groupe : Smartmat NV, filiale du groupe Colruyt. Mais leur conception est totalement différente. Foodbag est un box à cuisiner classique, avec 25 à 35 minutes de préparation. Foodprepper livre des repas à moitié préparés que vous terminez en 15 minutes. Public, menu et expérience de commande sont distincts.",
+        a: "Ils appartiennent tous deux au groupe Colruyt. Mais leur conception est totalement différente. Foodbag est un box à cuisiner classique, avec Quick & Easy à table en 30 minutes. Foodprepper livre des repas à moitié préparés que vous terminez en 15 minutes. Public, menu et expérience de commande sont distincts.",
       },
       {
         q: 'Lequel est le moins cher ?',
@@ -373,11 +374,11 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
     seoDescription:
       "Ekomenu est 100 % bio et végétal mais ne livre qu'en Flandre et à Bruxelles. HelloFresh couvre tout le pays. Comparaison prix, choix et livraison.",
     verdictTekst:
-      "Ekomenu occupe une place à part dans notre comparatif : 100 % bio, avec une large offre végétarienne et végane. Mais sa zone de livraison s'arrête à la Flandre et à Bruxelles, ce qui l'exclut d'office pour une grande partie de nos lecteurs. HelloFresh l'emporte sur le prix, la variété et la couverture nationale, et propose des recettes végétariennes sans être un box végétal. Si vous habitez en Wallonie et cherchez du végétal, la ligne veggie de Foodbag est l'alternative la plus proche.",
+      "Ekomenu occupe une place à part dans notre comparatif : 100 % bio, avec une large offre végétarienne et végane. Mais sa zone de livraison s'arrête à la Flandre et à Bruxelles, ce qui l'exclut d'office pour une grande partie de nos lecteurs. HelloFresh l'emporte sur le prix, la variété et la couverture nationale, et propose des recettes végétariennes sans être un box végétal. Si vous habitez en Wallonie et cherchez du végétal, les plats végétariens de Foodbag est l'alternative la plus proche.",
     faq: [
       {
         q: 'Ekomenu livre-t-il en Wallonie ?',
-        a: "Non. Ekomenu livre actuellement uniquement en Flandre et à Bruxelles. HelloFresh couvre tout le pays, Wallonie comprise. Pour du végétal en Wallonie, regardez la ligne veggie de Foodbag.",
+        a: "Non. Ekomenu livre actuellement uniquement en Flandre et à Bruxelles. HelloFresh couvre tout le pays, Wallonie comprise. Pour du végétal en Wallonie, regardez les plats végétariens de Foodbag.",
       },
       {
         q: 'Les ingrédients Ekomenu sont-ils vraiment 100 % bio ?',

@@ -55,7 +55,7 @@ export const factorVergelijkingenFr: Record<string, Partial<FactorVergelijking>>
     kiesKookboxAls: [
       'Vous voulez manger local et belge, avec des ingrédients frais',
       'Le goût et la fraîcheur comptent avant tout pour vous',
-      'Vous aimez cuisiner et choisir parmi 5 styles de cuisine (dont la ligne Sana de Sandra Bekkari)',
+      'Vous aimez cuisiner : Quick & Easy (en 30 minutes) ou Original, parmi 40 plats par semaine',
       'Vous voulez la livraison gratuite dans toute la Belgique, Wallonie comprise',
     ],
     verdictTekst: "Il n'y a pas de gagnant absolu : tout dépend de votre envie de cuisiner. Foodbag obtient une meilleure note globale et convient mieux à ceux qui veulent cuisiner frais et belge, avec un excellent goût et des ingrédients locaux. Factor est le meilleur choix si vous ne voulez pas cuisiner : prêt en quelques minutes, avec des styles alimentaires et un prix par portion plus bas. Les deux livrent en Wallonie. Vous aimez cuisiner et le local ? Foodbag. Vous voulez juste réchauffer ? Factor.",

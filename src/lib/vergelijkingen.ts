@@ -39,8 +39,8 @@ export const vergelijkingen: Vergelijking[] = [
     aanbieder2Slug: 'foodbag',
     h1: 'Foodprepper vs Foodbag: welke maaltijdbox kies jij?',
     introParagrafen: [
-      'Foodprepper en Foodbag zijn van hetzelfde moederbedrijf — Smartmat NV, onderdeel van de Colruyt Group. Maar wie denkt dat ze uitwisselbaar zijn, vergist zich. Ze richten zich op totaal andere gebruikers met een totaal andere aanpak.',
-      'Foodbag is een klassieke kookbox: verse Belgische ingrediënten, zelf snijden en bereiden, klaar in 25–35 minuten. Foodprepper gaat verder: de chef doet het voorbereidende werk — groenten zijn voorgegaard, vlees gemarineerd, sauzen klaar. Jij werkt alles samen in 15 minuten. Het resultaat voelt als een echte maaltijd, maar kost twee keer minder tijd.',
+      'Foodprepper en Foodbag horen allebei bij de Colruyt Group. Maar wie denkt dat ze uitwisselbaar zijn, vergist zich. Ze richten zich op totaal andere gebruikers met een totaal andere aanpak.',
+      'Foodbag is een klassieke kookbox: verse, lokale en seizoensgebonden ingrediënten, zelf snijden en bereiden. Met Quick & Easy sta je binnen 30 minuten aan tafel, en er zijn ook kant-en-klare gerechten. Foodprepper gaat verder: de chef doet het voorbereidende werk — groenten zijn voorgegaard, vlees gemarineerd, sauzen klaar. Jij werkt alles samen in 15 minuten. Het resultaat voelt als een echte maaltijd, maar kost twee keer minder tijd.',
       'Of jij de juiste keuze maakt, hangt af van je avondroutine. Hieronder vergelijken we beide eerlijk op snelheid, menu, prijs, levering en meer.',
     ],
     primaireCta: { slug: 'foodprepper', tekst: 'Bekijk Foodprepper →', campagne: 'cta' },
@@ -53,10 +53,11 @@ export const vergelijkingen: Vergelijking[] = [
           { kenmerk: 'Kooktijd', waarden: ['~15 min', '~30 min'] },
           { kenmerk: 'Maaltijdtypes', waarden: ['Ontbijt, lunch, diner, snacks', 'Vooral avondmalen'] },
           { kenmerk: 'Abonnement verplicht', waarden: ['Nee', 'Nee'] },
-          { kenmerk: 'Levergebied', waarden: ['Vlaanderen & Brussel', 'Vlaanderen & Brussel'] },
-          { kenmerk: 'Levering', waarden: ['Gratis, zon/maa', 'Gratis'] },
-          { kenmerk: 'Belgische ingrediënten', waarden: ['Ja', 'Ja'] },
-          { kenmerk: 'Moederbedrijf', waarden: ['Smartmat / Colruyt Group', 'Smartmat / Colruyt Group'] },
+          { kenmerk: 'Levergebied', waarden: ['Vlaanderen & Brussel', 'Heel België'] },
+          { kenmerk: 'Levering', waarden: ['Gratis, zon/maa', 'Gratis, vrij t.e.m. din (per regio) of Collect&Go'] },
+          { kenmerk: 'Personen', waarden: ['1–4', '1–6'] },
+          { kenmerk: 'Lokale ingrediënten', waarden: ['Ja', 'Ja, lokaal en seizoensgebonden'] },
+          { kenmerk: 'Groep', waarden: ['Colruyt Group', 'Colruyt Group'] },
         ],
         voetnoot: 'Prijzen kunnen wijzigen. Controleer de actuele tarieven op de website van de aanbieder.',
       },
@@ -66,7 +67,7 @@ export const vergelijkingen: Vergelijking[] = [
         html: true,
         paragrafen: [
           'Foodprepper en Foodbag zitten in hetzelfde ecosysteem, maar spelen op een ander snaartje. <strong>Foodprepper</strong> sloopt de tijdsbarrière: de chef heeft het snijwerk, de marinade en de sauzen al klaar. Jij bakt, warmt op of mengt — en na 15 minuten staat het eten op tafel. Geen keuken vol afval, geen lange voorbereiding.',
-          '<strong>Foodbag</strong> kiest bewust voor de klassieke kookervaring: verse Belgische groenten, zelf snijden, zelf bereiden. De bereidingstijd ligt op 25–35 minuten. Wie koken als ontspanning ervaart, vindt hier meer beleving. Wie elke avond maximaal 20 minuten heeft, vindt Foodbag misschien te bewerkelijk.',
+          '<strong>Foodbag</strong> kiest bewust voor de klassieke kookervaring: verse seizoensgroenten, zelf snijden, zelf bereiden. Met Quick & Easy sta je binnen 30 minuten aan tafel; Original vraagt iets meer tijd. Wie koken als ontspanning ervaart, vindt hier meer beleving. Wie elke avond maximaal 20 minuten heeft, vindt Foodbag misschien te bewerkelijk.',
         ],
       },
       {
@@ -75,7 +76,7 @@ export const vergelijkingen: Vergelijking[] = [
         html: true,
         paragrafen: [
           '<strong>Foodprepper</strong> onderscheidt zich met een volledig dagmenu: ontbijt, lunch, diner én snacks. Via de versmarkt — een soort online buurtsupermarkt — kan je ook soepen, bijgerechten en snacks bijbestellen. Het weekmenu wisselt, maar is kleiner dan bij Foodbag.',
-          '<strong>Foodbag</strong> biedt 40 gerechten per week verdeeld over 5 kookstijlen, waaronder de populaire Sana-lijn van Sandra Bekkari, de snelle Quick&Easy-gerechten en Kant&Klaar. Wie afwisseling wil in avondmaaltijden, vindt hier een breed aanbod. Ontbijt en lunch zitten er niet bij.',
+          '<strong>Foodbag</strong> biedt 40 gerechten per week in twee kookstijlen: Quick & Easy (binnen 30 minuten aan tafel) en Original (voor wie inspiratie zoekt), met vegetarische gerechten in beide. Daarnaast zijn er kant-en-klare gerechten. Wie afwisseling wil in avondmaaltijden, vindt hier een breed aanbod. Ontbijt en lunch zitten er niet bij.',
         ],
       },
       {
@@ -114,9 +115,9 @@ export const vergelijkingen: Vergelijking[] = [
         items: [
           'Je van koken houdt en het als een ontspannend moment ziet',
           'Je de avond als rusttijd ervaart en er 30 minuten voor neemt',
-          'Je veel receptvariatie wil: 40 gerechten per week uit 5 kookstijlen',
-          'Je bewust lokaal en Belgisch wil eten met kortere keten',
-          'Je de Sandra Bekkari Sana-lijn of de snelle Quick&Easy-gerechten wil',
+          'Je veel receptvariatie wil: 40 gerechten per week om je box zelf samen te stellen',
+          'Je bewust lokaal en seizoensgebonden wil eten',
+          'Je voor 5 of 6 personen bestelt, of je box wil afhalen bij Collect&Go',
         ],
       },
       {
@@ -131,11 +132,11 @@ export const vergelijkingen: Vergelijking[] = [
     ],
     verdictKop: 'Foodprepper of Foodbag — het hangt af van jou',
     verdictSlug: 'foodprepper',
-    verdictTekst: 'Er is geen absolute winnaar in deze vergelijking — de beste keuze hangt af van je levensstijl. Als je op doordeweekse avonden maximaal 20 minuten wil koken en ook ontbijt of lunch wil regelen, is Foodprepper de sterkste optie. Als je van koken houdt, de avond als rustmoment ervaart en veel receptvariatie wil, is Foodbag de juiste keuze. Beide zijn van hetzelfde moederbedrijf en gebruiken Belgische ingrediënten — het verschil zit hem in het concept.',
+    verdictTekst: 'Er is geen absolute winnaar in deze vergelijking — de beste keuze hangt af van je levensstijl. Als je op doordeweekse avonden maximaal 20 minuten wil koken en ook ontbijt of lunch wil regelen, is Foodprepper de sterkste optie. Als je van koken houdt, de avond als rustmoment ervaart en veel receptvariatie wil, is Foodbag de juiste keuze. Beide horen bij de Colruyt Group en werken met lokale ingrediënten — het verschil zit hem in het concept.',
     faq: [
-      { q: 'Zijn Foodprepper en Foodbag hetzelfde bedrijf?', a: 'Ze zijn van hetzelfde moederbedrijf: Smartmat NV, onderdeel van de Colruyt Group. Maar ze zijn compleet anders opgezet. Foodbag is een klassieke kookbox waarbij je zelf kookt in 25–35 minuten. Foodprepper levert half-voorbereide maaltijden die je in 15 minuten afwerkt. Doelgroep, menu en bestelervaring zijn apart.' },
+      { q: 'Zijn Foodprepper en Foodbag hetzelfde bedrijf?', a: 'Ze horen allebei bij de Colruyt Group. Maar ze zijn compleet anders opgezet. Foodbag is een klassieke kookbox waarbij je zelf kookt, met Quick & Easy binnen 30 minuten. Foodprepper levert half-voorbereide maaltijden die je in 15 minuten afwerkt. Doelgroep, menu en bestelervaring zijn apart.' },
       { q: 'Welke is goedkoper: Foodprepper of Foodbag?', a: 'Foodbag kost gemiddeld meer per portie dan Foodprepper. Maar de exacte prijs hangt sterk af van welke maaltijden je kiest en voor hoeveel personen. Controleer de actuele prijzen op foodprepper.be en foodbag.be — prijzen kunnen wijzigen. Nieuwe Foodprepper-klanten krijgen drie keer €15 korting op hun eerste drie bestellingen, met onze kortingscode bij het afrekenen.' },
-      { q: 'Kan ik beide uitproberen?', a: 'Ja. Zowel Foodprepper als Foodbag vereisen geen verplicht abonnement — je kan eenmalig bestellen en zelf vergelijken. Foodprepper heeft een welkomstkorting van 3× €15 op je eerste 3 bestellingen, met onze kortingscode. Foodbag heeft een eigen welkomstaanbieding voor nieuwe klanten.' },
+      { q: 'Kan ik beide uitproberen?', a: 'Ja. Zowel Foodprepper als Foodbag vereisen geen verplicht abonnement — je kan eenmalig bestellen en zelf vergelijken. Foodprepper heeft een welkomstkorting van 3× €15 op je eerste 3 bestellingen, met onze kortingscode. Foodbag geeft nieuwe klanten 3× €20 korting op hun eerste 3 bestellingen, ook met onze kortingscode.' },
       { q: 'Welke is het beste voor een gezin met kinderen?', a: 'Foodprepper heeft een praktisch voordeel voor gezinnen met jonge kinderen: klaar in 15 minuten, minder stress op drukke avonden. Foodbag biedt meer kookkeuze en receptvariatie. Als snelheid in de avondroutine telt, is Foodprepper sterker. Als je van samen koken houdt, is Foodbag interessanter.' },
     ],
   },

@@ -91,7 +91,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
             badgeTekst: '#1E40AF',
             tagline: 'Ingrédients belges · livre aussi en Wallonie',
             waarom:
-              "Les couples qui veulent manger belge choisissent Foodbag. Les ingrédients viennent de fermes locales via une filière courte, ce qui se remarque à la fraîcheur. Cinq styles de cuisine, dont la ligne Sana de Sandra Bekkari, laissent de la marge si vos goûts divergent. Livraison gratuite dans tout le pays.",
+              "Les couples qui veulent manger belge choisissent Foodbag. Foodbag travaille autant que possible avec des ingrédients locaux et de saison, ce qui se remarque à la fraîcheur. Avec 40 plats par semaine en Quick & Easy, Original ou prêts à réchauffer, vous avez de la marge si vos goûts divergent. Livraison gratuite dans tout le pays.",
             deal: '3 × 20 € de réduction — avec notre code promo lors du paiement',
           },
           {
@@ -204,7 +204,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
     intro:
       "L'alimentation végétale progresse en Belgique. Mais aucun box de notre comparatif n'est 100 % végétal, et celui qui offre le plus de choix ne livre pas partout.",
     uitleg:
-      "Il faut être direct : aucun box de notre comparatif n'est entièrement végétal. Ekomenu offre le plus de plats végans (avec un filtre), est 100 % bio, mais ne livre qu'en Flandre et à Bruxelles. Marley Spoon permet de choisir « végan » comme préférence, également en Flandre et à Bruxelles uniquement. Il reste les options végétariennes de HelloFresh et la ligne veggie de Foodbag, qui livrent tous deux dans tout le pays — mais ce ne sont pas des box végétaux. Nous expliquons ci-dessous ce que cela signifie concrètement.",
+      "Il faut être direct : aucun box de notre comparatif n'est entièrement végétal. Ekomenu offre le plus de plats végans (avec un filtre), est 100 % bio, mais ne livre qu'en Flandre et à Bruxelles. Marley Spoon permet de choisir « végan » comme préférence, également en Flandre et à Bruxelles uniquement. Il reste les options végétariennes de HelloFresh et les plats végétariens de Foodbag, qui livrent tous deux dans tout le pays — mais ce ne sont pas des box végétaux. Nous expliquons ci-dessous ce que cela signifie concrètement.",
     seoTitel: 'Box repas végétal en Belgique 2026 — livraison en Wallonie ?',
     seoDesc:
       "Aucun box de notre comparatif n'est 100 % végétal. Où trouver le plus de plats végans, et quelles options livrent en Wallonie ? Comparatif honnête.",
@@ -212,7 +212,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
     faq: [
       {
         q: 'Existe-t-il un box 100 % végétal qui livre en Wallonie ?',
-        a: "Non, pas parmi les box que nous comparons. Ekomenu, qui offre le plus de plats végans et est 100 % bio, ne livre qu'en Flandre et à Bruxelles. En Wallonie, il faut composer avec les recettes végétariennes de HelloFresh ou la ligne veggie de Foodbag.",
+        a: "Non, pas parmi les box que nous comparons. Ekomenu, qui offre le plus de plats végans et est 100 % bio, ne livre qu'en Flandre et à Bruxelles. En Wallonie, il faut composer avec les recettes végétariennes de HelloFresh ou les plats végétariens de Foodbag.",
       },
       {
         q: 'Quelle est la différence entre végétal et végétarien ?',
@@ -237,7 +237,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
           },
           {
             label: 'En Wallonie :',
-            tekst: "Ekomenu ne livre pas chez vous, et aucun fournisseur n'est entièrement végétal. Il vous reste les recettes végétariennes de HelloFresh et la ligne veggie de Foodbag, qui livrent partout — mais ce ne sont pas des box végétaux et une sélection hebdomadaire reste nécessaire.",
+            tekst: "Ekomenu ne livre pas chez vous, et aucun fournisseur n'est entièrement végétal. Il vous reste les recettes végétariennes de HelloFresh et les plats végétariens de Foodbag, qui livrent partout — mais ce ne sont pas des box végétaux et une sélection hebdomadaire reste nécessaire.",
           },
         ],
       },
@@ -261,9 +261,9 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
             badge: '🇧🇪 Belge',
             badgeAchtergrond: '#FEF9C3',
             badgeTekst: '#854D0E',
-            tagline: 'Ligne veggie · ingrédients belges · livre en Wallonie',
+            tagline: 'Plats végétariens · ingrédients locaux · livre en Wallonie',
             waarom:
-              "Foodbag propose cinq styles de cuisine, dont une ligne veggie composée de plats végétariens et végétaux, avec des ingrédients de fermes belges. Livraison gratuite dans tout le pays. Là encore, ce n'est pas un box végétal : les autres lignes contiennent viande et poisson.",
+              "Foodbag propose des plats végétariens dans ses deux styles de cuisine, Quick & Easy et Original, avec autant que possible des ingrédients locaux et de saison. Livraison gratuite dans tout le pays. Là encore, ce n'est pas un box végétal : beaucoup de plats contiennent viande, poisson ou produits laitiers.",
             deal: '3 × 20 € de réduction — avec notre code promo lors du paiement',
             waarschuwing: '⚠️ Pas 100 % végétal',
           },
@@ -312,7 +312,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
             soort: 'tekst',
             waarden: {
               hellofresh: 'Recettes végétariennes',
-              foodbag: 'Ligne veggie',
+              foodbag: 'Plats végétariens',
               ekomenu: 'Filtre végan · 100 % bio',
               'marley-spoon': 'Préférence végane',
             },
@@ -342,7 +342,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
             aanbeveling: 'HelloFresh ou Foodbag',
             slug: 'hellofresh',
             uitleg:
-              "Aucun box entièrement végétal ne livre en Wallonie, et Ekomenu non plus. HelloFresh propose une sélection végétarienne chaque semaine, Foodbag une ligne veggie avec des ingrédients belges. Les deux livrent au sud du pays (gratuitement chez Foodbag ; chez HelloFresh, la première livraison est offerte).",
+              "Aucun box entièrement végétal ne livre en Wallonie, et Ekomenu non plus. HelloFresh propose une sélection végétarienne chaque semaine, Foodbag des plats végétariens dans ses deux styles. Les deux livrent au sud du pays (gratuitement chez Foodbag ; chez HelloFresh, la première livraison est offerte).",
             achtergrond: '#DBEAFE',
             rand: '#BFDBFE',
           },
@@ -377,7 +377,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
     uitleg: '',
     uitlegParagraphs: [
       "Un mardi soir chargé : les enfants ont faim, les devoirs ne sont pas finis et personne n'a envie de réfléchir au contenu du frigo. C'est exactement le problème qu'un box repas résout — mais pour une famille, d'autres critères comptent que pour un couple.",
-      "Regardez d'abord le nombre de personnes. HelloFresh et Marley Spoon vont jusqu'à 6, Foodbag jusqu'à 5 ; Foodprepper, Factor et Ekomenu s'arrêtent à 4. Ensuite, la cuisine : HelloFresh et Marley Spoon proposent chacun une préférence de menu familiale, qui place les recettes adaptées aux enfants en tête de votre menu. Foodbag cuisine avec des ingrédients belges et a une ligne rapide Quick&Easy.",
+      "Regardez d'abord le nombre de personnes. HelloFresh, Marley Spoon et Foodbag vont jusqu'à 6 ; Foodprepper, Factor et Ekomenu s'arrêtent à 4. Ensuite, la cuisine : HelloFresh et Marley Spoon proposent chacun une préférence de menu familiale, qui place les recettes adaptées aux enfants en tête de votre menu. Foodbag cuisine avec des ingrédients belges et a une ligne rapide Quick&Easy.",
       "Et surtout, vérifiez où vous habitez : Marley Spoon, Foodprepper et Ekomenu ne livrent qu'en Flandre et à Bruxelles. En Wallonie, le choix se fait entre HelloFresh, Foodbag et Factor. Consultez notre <a href=\"/fr/comparatif/hellofresh-vs-foodbag\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">comparatif HelloFresh ou Foodbag</a> pour départager les deux.",
     ],
     seoTitel: 'Box repas pour famille en Belgique 2026 — jusqu’à 6 personnes',
@@ -387,7 +387,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
     faq: [
       {
         q: 'Pour combien de personnes peut-on commander ?',
-        a: "HelloFresh et Marley Spoon vont jusqu'à 6 personnes ; chez HelloFresh, une famille plus grande peut commander un box supplémentaire. Foodbag va jusqu'à 5 personnes et vous choisissez le nombre par plat. Foodprepper, Factor et Ekomenu livrent jusqu'à 4 personnes.",
+        a: "HelloFresh, Marley Spoon et Foodbag vont jusqu'à 6 personnes ; chez HelloFresh, une famille plus grande peut commander un box supplémentaire. Chez Foodbag, vous choisissez le nombre par plat. Foodprepper, Factor et Ekomenu livrent jusqu'à 4 personnes.",
       },
       {
         q: 'Quels box livrent en Wallonie pour une famille ?',
@@ -417,7 +417,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
         kop: 'Ce qui compte pour une famille',
         items: [
           { icon: '📍', titel: 'La zone de livraison', tekst: "HelloFresh, Foodbag et Factor livrent dans toute la Belgique. Marley Spoon, Foodprepper et Ekomenu s'arrêtent à la Flandre et à Bruxelles." },
-          { icon: '👨‍👩‍👧‍👦', titel: 'Le nombre de personnes', tekst: "HelloFresh et Marley Spoon vont jusqu'à 6, Foodbag jusqu'à 5. Foodprepper, Factor et Ekomenu s'arrêtent à 4." },
+          { icon: '👨‍👩‍👧‍👦', titel: 'Le nombre de personnes', tekst: "HelloFresh, Marley Spoon et Foodbag vont jusqu'à 6. Foodprepper, Factor et Ekomenu s'arrêtent à 4." },
           { icon: '🧒', titel: 'Des recettes pour les enfants', tekst: "HelloFresh et Marley Spoon ont une préférence de menu familiale qui place les plats simples et classiques en tête du menu." },
           { icon: '⏱️', titel: 'Le temps un soir d’école', tekst: "Foodprepper est prêt en 15 minutes. Foodbag a une ligne Quick&Easy, HelloFresh signale ses recettes les plus rapides. Factor se réchauffe simplement." },
         ],
@@ -443,7 +443,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
             badgeTekst: '#1E40AF',
             tagline: 'Ingrédients belges · livraison gratuite · avec ou sans abonnement',
             waarom:
-              "Foodbag cuisine avec des ingrédients de fournisseurs belges et propose cinq styles, dont la ligne rapide Quick&Easy et Kant&Klaar pour les soirs vraiment chargés. Vous choisissez le nombre de personnes par plat, pouvez payer en chèques-repas, et la livraison est toujours gratuite, Wallonie comprise.",
+              "Foodbag travaille autant que possible avec des ingrédients locaux et de saison, et propose les plats rapides Quick & Easy (à table en 30 minutes) et des plats prêts à réchauffer pour les soirs vraiment chargés. Vous choisissez le nombre de personnes par plat, pouvez payer en chèques-repas, et la livraison est toujours gratuite, Wallonie comprise.",
             deal: '3 × 20 € de réduction — avec notre code promo lors du paiement',
           },
           {
@@ -474,7 +474,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
         portiesPerWeek: 12,
         kolommen: [
           { kop: 'Livre en Wallonie', soort: 'tekst', waarden: { hellofresh: 'Oui', foodbag: 'Oui', factor: 'Oui', 'marley-spoon': 'Non', foodprepper: 'Non', ekomenu: 'Non' } },
-          { kop: 'Max. personnes', soort: 'tekst', waarden: { hellofresh: '6', foodbag: '5', factor: '4', 'marley-spoon': '6', foodprepper: '4', ekomenu: '4' } },
+          { kop: 'Max. personnes', soort: 'tekst', waarden: { hellofresh: '6', foodbag: '6', factor: '4', 'marley-spoon': '6', foodprepper: '4', ekomenu: '4' } },
           { kop: '€/portion', soort: 'portie' },
           { kop: 'Recettes/semaine', soort: 'recepten' },
           { kop: 'Réduction', soort: 'korting' },
@@ -535,7 +535,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
     intro:
       "Manger végétarien sans y consacrer votre soirée ? Nous avons comparé les fournisseurs sur leur offre végétarienne, leur prix et leur zone de livraison.",
     uitleg:
-      "Presque tous les box proposent des recettes végétariennes, mais l'offre varie fortement. HelloFresh en propose chaque semaine dans un catalogue de plus de quatre-vingts recettes et livre dans tout le pays. Foodbag a une ligne veggie complète et couvre également la Wallonie. Ekomenu a la plus large offre végétarienne et est 100 % bio, mais s'arrête à la Flandre et à Bruxelles — ce qui l'exclut pour une partie de nos lecteurs.",
+      "Presque tous les box proposent des recettes végétariennes, mais l'offre varie fortement. HelloFresh en propose chaque semaine dans un catalogue de plus de quatre-vingts recettes et livre dans tout le pays. Foodbag propose des plats végétariens dans ses deux styles et couvre également la Wallonie. Ekomenu a la plus large offre végétarienne et est 100 % bio, mais s'arrête à la Flandre et à Bruxelles — ce qui l'exclut pour une partie de nos lecteurs.",
     seoTitel: 'Box repas végétarien en Belgique 2026 — comparatif honnête',
     seoDesc:
       "Quel box repas végétarien choisir en Belgique ? Offre, prix et livraison comparés, y compris pour la Wallonie.",
@@ -547,7 +547,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
       },
       {
         q: 'Combien de recettes végétariennes par semaine ?',
-        a: "Chez HelloFresh, comptez plusieurs recettes végétariennes chaque semaine dans un catalogue de plus de quatre-vingts. Foodbag propose une ligne veggie dédiée. Ekomenu propose plus de 35 plats par semaine, dont une grande partie végétarienne.",
+        a: "Chez HelloFresh, comptez plusieurs recettes végétariennes chaque semaine dans un catalogue de plus de quatre-vingts. Foodbag propose des plats végétariens dans ses deux styles de cuisine. Ekomenu propose plus de 35 plats par semaine, dont une grande partie végétarienne.",
       },
       {
         q: 'Un box végétarien est-il moins cher ?',
