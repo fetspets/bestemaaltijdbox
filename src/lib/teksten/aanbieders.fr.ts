@@ -105,13 +105,13 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       eindoordeel:
         "Le meilleur compromis pour qui veut du belge et du frais avec une livraison nationale. Le prix reste le principal frein.",
       prijsTabel: [
-        { box: 'Box 1', normaal: '50,60 €', korting: '20 €', betaal: '30,60 €', besparing: '20,00 €' },
-        { box: 'Box 2', normaal: '50,60 €', korting: '20 €', betaal: '30,60 €', besparing: '20,00 €' },
-        { box: 'Box 3', normaal: '50,60 €', korting: '20 €', betaal: '30,60 €', besparing: '20,00 €' },
-        { box: 'Box 4', normaal: '50,60 €', korting: '—', betaal: '50,60 €', besparing: '—' },
-        { box: 'Total', normaal: '202,40 €', korting: '—', betaal: '142,40 €', besparing: '60,00 €' },
+        { box: 'Box 1', normaal: '62,27 €', korting: '20 €', betaal: '42,27 €', besparing: '20,00 €' },
+        { box: 'Box 2', normaal: '62,27 €', korting: '20 €', betaal: '42,27 €', besparing: '20,00 €' },
+        { box: 'Box 3', normaal: '62,27 €', korting: '20 €', betaal: '42,27 €', besparing: '20,00 €' },
+        { box: 'Box 4', normaal: '62,27 €', korting: '—', betaal: '62,27 €', besparing: '—' },
+        { box: 'Total', normaal: '249,08 €', korting: '—', betaal: '189,08 €', besparing: '60,00 €' },
       ],
-      prijsUitleg: "Par personne, cela revient à 5,10 € par repas dans vos trois premières box, puis 8,43 €. Après la période de bienvenue, vous payez à deux, avec 3 repas par semaine, 50,60 € par box, soit environ 202 € par mois. La livraison est toujours gratuite, rien ne s'ajoute donc, et vous n'êtes lié à aucun abonnement. Plus vous commandez de portions, plus le prix par portion baisse : à 4 personnes ou avec plus de plats, il passe sous les 8,43 €. Votre prix exact s'affiche dans votre panier sur foodbag.be, sans devoir commander.",
+      prijsUitleg: "Par personne, cela revient à 7,05 € par repas dans vos trois premières box, puis 10,38 €. Après la période de bienvenue, vous payez à deux, avec 3 plats par semaine, 62,27 € par box, soit environ 249 € par mois. La livraison est toujours gratuite, rien ne s'ajoute donc, et vous n'êtes lié à aucun abonnement. Plus vous commandez de portions, plus le prix par portion baisse : à 4 personnes ou avec plus de plats, il passe sous les 10,38 €. Le prix de départ de 50,60 € vaut pour 3 plats pour 1 personne. Votre prix exact s'affiche dans votre panier sur foodbag.be, sans devoir commander.",
     },
     kenmerken: ['🇧🇪 Local et de saison', '✓ Livraison gratuite', '✓ Avec ou sans abonnement', '✓ Livre en Wallonie'],
     pros: [

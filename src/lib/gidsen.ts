@@ -164,7 +164,7 @@ export const gidsen: Gids[] = [
     faq: [
       {
         q: 'Wat kost een maaltijdbox gemiddeld per maand in België?',
-        a: 'Voor een koppel met 3 maaltijden per week betaal je gemiddeld €130–145/maand bij HelloFresh of Marley Spoon (reguliere prijs). HelloFresh heeft een welkomstdeal met tot €70 korting op je eerste 3 boxen, waardoor de eerste weken fors goedkoper uitvallen. Foodbag is duurder: €228/maand aan reguliere prijs.',
+        a: 'Voor een koppel met 3 maaltijden per week betaal je gemiddeld €130–145/maand bij HelloFresh of Marley Spoon (reguliere prijs). HelloFresh heeft een welkomstdeal met tot €70 korting op je eerste 3 boxen, waardoor de eerste weken fors goedkoper uitvallen. Foodbag is duurder: zo\'n €249/maand aan reguliere prijs.',
       },
       {
         q: 'Is Factor echt de goedkoopste maaltijdbox in België?',

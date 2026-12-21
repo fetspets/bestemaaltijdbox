@@ -56,7 +56,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
           {
             icon: '💶',
             titel: 'Le prix pour deux',
-            tekst: "Comptez six portions par semaine (2 personnes × 3 repas). Cela monte vite : de 28,50 € chez Foodprepper à 50,60 € chez Foodbag, hors frais de livraison éventuels.",
+            tekst: "Comptez six portions par semaine (2 personnes × 3 repas). Cela monte vite : de 28,50 € chez Foodprepper à 62,27 € chez Foodbag, hors frais de livraison éventuels.",
           },
           {
             icon: '🍽️',

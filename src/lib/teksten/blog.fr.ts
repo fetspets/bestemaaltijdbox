@@ -340,7 +340,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       { type: 'h2', text: 'BONI Freshbox : le kit repas de Colruyt' },
       { type: 'p', text: "La BONI Freshbox est le kit de la marque maison de Colruyt, pour 3 à 4 personnes. Par exemple : moussaka (5,52 €), curry indien (4,99 €), risotto aux légumes (5,49 €) et un gratin poireau-curry (5,59 €). Il existe aussi des soupes, comme la butternut, la tomate ou la carotte (de 4,27 € à 4,66 €). Ce sont les prix d'un magasin Colruyt le 2 novembre 2026 ; ils peuvent varier selon le magasin. Comme pour les kits de Delhaize, la viande n'est pas incluse." },
       { type: 'h2', text: 'Foodbag : le box repas de Colruyt Group' },
-      { type: 'p', text: "Foodbag est un vrai box repas : tous les ingrédients de vos plats, dosés par personne. Colruyt Group a pris une participation dans Smartmat, la société derrière Foodbag, en février 2022, et en est propriétaire à 100 % depuis avril 2025. Vous choisissez chaque semaine parmi 40 plats aux ingrédients belges, avec ou sans abonnement. Une commande coûte à partir de 50,60 € pour au moins 3 plats, la livraison est gratuite, Wallonie comprise, et vous pouvez payer en titres-repas. Vous pouvez aussi retirer votre Foodbag dans l'un des plus de 100 points Collect&Go." },
+      { type: 'p', text: "Foodbag est un vrai box repas : tous les ingrédients de vos plats, dosés par personne. Colruyt Group a pris une participation dans Smartmat, la société derrière Foodbag, en février 2022, et en est propriétaire à 100 % depuis avril 2025. Vous choisissez chaque semaine parmi 40 plats aux ingrédients belges, avec ou sans abonnement. Une commande coûte à partir de 50,60 € pour au moins 3 plats pour 1 personne, la livraison est gratuite, Wallonie comprise, et vous pouvez payer en titres-repas. Vous pouvez aussi retirer votre Foodbag dans l'un des plus de 100 points Collect&Go." },
       { type: 'h2', text: 'Retirer Foodbag chez Colruyt : comment ça marche' },
       { type: 'p', text: "Si vous faites vos courses via Collect&Go, vous pouvez retirer votre Foodbag au même point de retrait. Faites d'abord votre réservation Collect&Go, puis commandez votre Foodbag. Le box peut être retiré du lundi 16 h au mardi 19 h, seul ou avec vos courses. Tous les points Collect&Go ne participent pas : vérifiez lors de la commande quel point proche de chez vous propose Foodbag. Les jours d'affluence, les créneaux peuvent être complets." },
       { type: 'p', text: "Si vous ne combinez pas avec des courses, la livraison à domicile est souvent plus pratique : elle est gratuite chez Foodbag, dans toute la Belgique. La réduction de bienvenue de 3 × 20 € s'applique aussi si vous commandez via notre lien et saisissez notre code promo lors du paiement." },
@@ -755,7 +755,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
             badgeAchtergrond: '#DBEAFE',
             badgeTekst: '#1E40AF',
             tagline: 'Ingrédients belges · livraison gratuite · avec ou sans abonnement',
-            waarom: "Foodbag est l'alternative la plus proche de HelloFresh, mais belge : ingrédients locaux et de saison, 40 plats par semaine et livraison gratuite dans tout le pays, Wallonie comprise. Comme la livraison est gratuite, vous payez souvent moins par semaine que chez HelloFresh pour 2 personnes et 3 repas. Et vous pouvez commander sans abonnement.",
+            waarom: "Foodbag est l'alternative la plus proche de HelloFresh, mais belge : ingrédients locaux et de saison, 40 plats par semaine et livraison gratuite dans tout le pays, Wallonie comprise. La livraison est gratuite, mais pour 2 personnes et 3 plats, vous payez un peu plus par semaine que chez HelloFresh. Et vous pouvez commander sans abonnement.",
             deal: '3 × 20 € de réduction sur vos 3 premières commandes, avec notre code promo',
           },
           {
@@ -828,8 +828,8 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       },
     ],
     faq: [
-      { q: "Quelle est l'alternative la moins chère à HelloFresh ?", a: "Foodprepper a le prix par portion le plus bas et livre gratuitement, mais seulement en Flandre et à Bruxelles. En Wallonie, Foodbag est l'alternative la plus avantageuse : aucun frais de livraison dans tout le pays." },
-      { q: 'Foodbag est-il moins cher que HelloFresh ?', a: "Par portion, Foodbag est un peu plus cher, mais il livre gratuitement alors que HelloFresh facture 5,99 € par livraison. Pour 2 personnes et 3 repas par semaine, Foodbag revient donc généralement moins cher." },
+      { q: "Quelle est l'alternative la moins chère à HelloFresh ?", a: "Foodprepper a le prix par portion le plus bas et livre gratuitement, mais seulement en Flandre et à Bruxelles. En Wallonie, Foodbag est une bonne alternative : aucun frais de livraison dans tout le pays." },
+      { q: 'Foodbag est-il moins cher que HelloFresh ?', a: "Non. Pour 2 personnes et 3 plats, vous payez environ 62,27 € par semaine chez Foodbag (10,38 € la portion, livraison gratuite), contre environ 53,50 € chez HelloFresh, livraison de 5,99 € comprise. Foodbag est plus cher, mais travaille avec des ingrédients locaux et de saison et se commande aussi sans abonnement." },
       { q: 'Quel box ressemble le plus à HelloFresh ?', a: "Marley Spoon fonctionne presque de la même façon : plus de 80 recettes au choix chaque semaine et un abonnement que l'on peut mettre en pause. Les recettes sont plus élaborées, et Marley Spoon ne livre qu'en Flandre et à Bruxelles." },
       { q: 'Factor appartient-il à HelloFresh ?', a: "Oui, Factor fait partie du même groupe que HelloFresh. La grande différence : Factor livre des plats prêts à réchauffer, HelloFresh des ingrédients à cuisiner." },
       { q: 'Puis-je mettre HelloFresh en pause plutôt que résilier ?', a: "Oui. Vous pouvez sauter des livraisons ou mettre en pause chaque semaine depuis votre compte, avant la date limite de votre prochaine livraison." },
@@ -881,7 +881,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         ],
       },
       { type: 'h2', text: 'Moins cher que HelloFresh ?' },
-      { type: 'p', html: true, text: "Si HelloFresh vous semble trop cher après la réduction, il existe des box moins chers. Foodbag livre gratuitement dans toute la Belgique, Wallonie comprise, même sans abonnement. À Bruxelles et en Flandre, Foodprepper a le prix par portion le plus bas. Toutes les options sont dans notre <a href=\"/fr/blog/hellofresh-alternatieven-belgie\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">comparatif des alternatives à HelloFresh</a>. Pour cuisiner au plus bas prix avec une recette, les <a href=\"/fr/blog/maaltijdbox-supermarkt-belgie\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">kits repas du supermarché</a> sont une option." },
+      { type: 'p', html: true, text: "Si HelloFresh vous semble trop cher après la réduction, À Bruxelles et en Flandre, Foodprepper a le prix par portion le plus bas. Foodbag est plus cher, mais livre gratuitement dans toute la Belgique, Wallonie comprise, même sans abonnement. Toutes les options sont dans notre <a href=\"/fr/blog/hellofresh-alternatieven-belgie\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">comparatif des alternatives à HelloFresh</a>. Pour cuisiner au plus bas prix avec une recette, les <a href=\"/fr/blog/maaltijdbox-supermarkt-belgie\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">kits repas du supermarché</a> sont une option." },
       {
         type: 'slotCta',
         kop: 'Testez-le vous-même, sans risque',
@@ -1123,7 +1123,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
           {
             label: 'Ce que cela change concrètement :',
             tekst:
-              "une commande Foodbag moyenne pour deux personnes (trois repas) coûte à partir de 50,60 € — avec vos titres-repas, une grande partie ne sort donc pas de votre poche.",
+              "une commande Foodbag pour deux personnes (trois plats) coûte environ 62,27 € — avec vos titres-repas, une grande partie ne sort donc pas de votre poche.",
           },
         ],
       },
@@ -1362,7 +1362,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       },
       {
         q: 'Quel est le box sans abonnement le moins cher ?',
-        a: "Foodprepper, à partir de 4,75 € la portion avec livraison gratuite — mais uniquement en Flandre et à Bruxelles. En Wallonie, Foodbag est l'option la plus accessible à 8,43 € la portion, avec 60 € de réduction via notre lien.",
+        a: "Foodprepper, à partir de 4,75 € la portion avec livraison gratuite — mais uniquement en Flandre et à Bruxelles. En Wallonie, Foodbag livre aussi sans abonnement, à 10,38 € la portion (2 personnes), avec 60 € de réduction via notre lien.",
       },
     ],
   },
@@ -1394,7 +1394,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'ul',
         items: [
           'HelloFresh : à partir de 7,92 € la portion, livraison 5,99 € (première box offerte), livre dans tout le pays',
-          'Foodbag : à partir de 8,43 €, ingrédients belges en filière courte, livre aussi en Wallonie',
+          'Foodbag : 10,38 € la portion (2 personnes), ingrédients belges en filière courte, livre aussi en Wallonie',
           'Ekomenu : à partir de 6,42 €, entièrement bio — mais pas de livraison en Wallonie',
           'Foodprepper : à partir de 4,75 €, le prix le plus bas — Flandre et Bruxelles uniquement',
           'Factor : dès 8,79 € (première box dès 5,27 €), plats prêts, + 5,99 € de livraison, couvre tout le pays',

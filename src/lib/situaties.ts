@@ -49,7 +49,7 @@ export const situaties: Record<string, Situatie> = {
         type: 'infokaarten',
         kop: 'Wat telt voor koppels?',
         items: [
-          { icon: '💶', titel: 'Prijs voor 2', tekst: 'Reken met 6 porties per week (2 personen × 3 maaltijden). Dat loopt snel op: van €28,50 bij Foodprepper tot €50,60 bij Foodbag, exclusief eventuele bezorgkosten.' },
+          { icon: '💶', titel: 'Prijs voor 2', tekst: 'Reken met 6 porties per week (2 personen × 3 maaltijden). Dat loopt snel op: van €28,50 bij Foodprepper tot €62,27 bij Foodbag, exclusief eventuele bezorgkosten.' },
           { icon: '📦', titel: 'Minimumafname', tekst: 'De meeste aanbieders vereisen minimum 2 maaltijden per week. Foodbag en Foodprepper zijn flexibeler — geen verplicht abonnement.' },
           { icon: '🍽️', titel: 'Receptvariatie', tekst: 'Koppels vervelen sneller dan singles. Kies een aanbieder met een groot weekmenu: HelloFresh en Marley Spoon hebben er 80+, Foodbag 40.' },
           { icon: '🔀', titel: 'Flexibiliteit', tekst: 'Kunnen jullie makkelijk een week overslaan? Bij HelloFresh kan dat tot enkele dagen voor de levering, bij Marley Spoon minstens een week op voorhand. Foodbag en Foodprepper kan je zonder abonnement bestellen.' },
@@ -162,7 +162,7 @@ export const situaties: Record<string, Situatie> = {
     faq: [
       { q: 'Wat is het verschil tussen een vegan maaltijdbox en een vegetarische maaltijdbox?', a: 'Een vegan maaltijdbox bevat geen enkele dierlijke producten — geen vlees, vis, eieren of zuivel. Een vegetarische maaltijdbox sluit vlees en vis uit, maar kan nog wel eieren, kaas of melk bevatten. Geen enkele aanbieder in onze vergelijking is uitsluitend vegan. Bij Ekomenu kan je filteren op vegan, en bij Marley Spoon stel je vegan in als eetvoorkeur.' },
       { q: 'Bestaat er een 100% vegan maaltijdbox in België?', a: 'Niet bij de aanbieders die wij vergelijken. Ekomenu komt het dichtst in de buurt: alle ingrediënten zijn biologisch en je kan op vegan filteren, maar het menu bevat ook vis- en vleesgerechten. Marley Spoon laat je "vegan" kiezen als eetvoorkeur. Bij HelloFresh en Foodbag kies je zelf de vegetarische recepten, waarvan een deel vegan is.' },
-      { q: 'Is een vegan maaltijdbox duurder dan een gewone maaltijdbox?', a: 'Nee. Ekomenu kost vanaf €6,42 per portie — goedkoper dan HelloFresh (€7,92) of Marley Spoon (€7,79). Het hogere tarief bij die aanbieders weerspiegelt hun bredere receptaanbod. Foodbag is met €8,43 per portie de duurste optie. Als je vegan wil eten via een andere aanbieder zoals HelloFresh, betaal je de reguliere prijs maar heb je een beperktere keuze aan vegan-geschikte recepten.' },
+      { q: 'Is een vegan maaltijdbox duurder dan een gewone maaltijdbox?', a: 'Nee. Ekomenu kost vanaf €6,42 per portie — goedkoper dan HelloFresh (€7,92) of Marley Spoon (€7,79). Het hogere tarief bij die aanbieders weerspiegelt hun bredere receptaanbod. Foodbag is met €10,38 per portie de duurste optie. Als je vegan wil eten via een andere aanbieder zoals HelloFresh, betaal je de reguliere prijs maar heb je een beperktere keuze aan vegan-geschikte recepten.' },
     ],
     nietGeschiktAls: [],
     blokken: [
@@ -267,7 +267,7 @@ export const situaties: Record<string, Situatie> = {
             scenario: 'Je wil Belgisch én veggie, en je budget is ruimer',
             aanbeveling: 'Foodbag',
             slug: 'foodbag',
-            uitleg: 'Foodbag heeft vegetarische gerechten in beide kookstijlen, met zoveel mogelijk lokale en seizoensgebonden ingrediënten. De prijs is hoger (vanaf €8,43/portie), maar de versheid en lokale herkomst zijn merkbaar. Via onze link krijg je €60 korting op je eerste bestellingen — met onze kortingscode.',
+            uitleg: 'Foodbag heeft vegetarische gerechten in beide kookstijlen, met zoveel mogelijk lokale en seizoensgebonden ingrediënten. De prijs is hoger (€10,38/portie voor 2 personen), maar de versheid en lokale herkomst zijn merkbaar. Via onze link krijg je €60 korting op je eerste bestellingen — met onze kortingscode.',
             achtergrond: '#FEF3C7',
             rand: '#FCD34D',
           },
@@ -622,7 +622,7 @@ export const situaties: Record<string, Situatie> = {
     ],
     nietGeschiktAls: [
       'Je in Wallonië woont en 100% biologisch wil — Ekomenu bezorgt daar momenteel niet, kies dan Foodbag.',
-      'Je een heel strak budget hebt — Foodbag (€8,43/portie) is duurder, al valt Ekomenu (€6,42/portie) mee.',
+      'Je een heel strak budget hebt — Foodbag (€10,38/portie) is duurder, al valt Ekomenu (€6,42/portie) mee.',
     ],
   },
 };

@@ -126,7 +126,7 @@ export const gidsenFr: Record<string, Partial<Gids>> = {
       },
       {
         q: 'Combien coûte un box repas par mois en Belgique ?',
-        a: "Pour un couple avec trois repas par semaine, comptez en moyenne 130 à 145 € par mois chez HelloFresh ou Marley Spoon au tarif standard. La réduction de bienvenue HelloFresh, jusqu'à 70 € sur les trois premières box, allège nettement les premières semaines. Foodbag est plus cher : environ 228 € par mois au tarif normal.",
+        a: "Pour un couple avec trois repas par semaine, comptez en moyenne 130 à 145 € par mois chez HelloFresh ou Marley Spoon au tarif standard. La réduction de bienvenue HelloFresh, jusqu'à 70 € sur les trois premières box, allège nettement les premières semaines. Foodbag est plus cher : environ 249 € par mois au tarif normal.",
       },
       {
         q: 'Quand un box repas devient-il moins cher que les courses ?',

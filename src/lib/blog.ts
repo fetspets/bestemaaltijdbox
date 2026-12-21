@@ -389,7 +389,7 @@ export const blogPosts: BlogPost[] = [
       { type: 'h2', text: 'BONI Freshbox: het verspakket van Colruyt' },
       { type: 'p', text: 'De BONI Freshbox is het huismerk-verspakket van Colruyt, voor 3 à 4 personen. Voorbeelden zijn moussaka (€5,52), Indiase curry (€4,99), groentenrisotto (€5,49) en een ovenschotel prei-curry (€5,59). Er zijn ook soepen, zoals butternut-, tomaten- en wortelsoep (€4,27 tot €4,66). Dit zijn de prijzen van een Colruyt-winkel op 2 november 2026; ze kunnen per winkel verschillen. Net als bij de supermarktpakketten van Delhaize zit er geen vlees in.' },
       { type: 'h2', text: 'Foodbag: de maaltijdbox van Colruyt Group' },
-      { type: 'p', text: 'Foodbag is een echte maaltijdbox: alle ingrediënten voor je gerechten, afgemeten per persoon. Colruyt Group nam in februari 2022 een belang in Smartmat, het bedrijf achter Foodbag, en is sinds april 2025 volledig eigenaar. Je kiest elke week uit 40 gerechten met Belgische ingrediënten, met of zonder abonnement. Een bestelling kost vanaf €50,60 voor minstens 3 gerechten, de levering is gratis en je kan betalen met maaltijdcheques. Shop je bij Colruyt, dan kan je je Foodbag ook afhalen in een van de meer dan 100 Collect&Go-punten.' },
+      { type: 'p', text: 'Foodbag is een echte maaltijdbox: alle ingrediënten voor je gerechten, afgemeten per persoon. Colruyt Group nam in februari 2022 een belang in Smartmat, het bedrijf achter Foodbag, en is sinds april 2025 volledig eigenaar. Je kiest elke week uit 40 gerechten met Belgische ingrediënten, met of zonder abonnement. Een bestelling kost vanaf €50,60 voor minstens 3 gerechten voor 1 persoon, de levering is gratis en je kan betalen met maaltijdcheques. Shop je bij Colruyt, dan kan je je Foodbag ook afhalen in een van de meer dan 100 Collect&Go-punten.' },
       { type: 'h2', text: 'Foodbag afhalen bij Colruyt: zo werkt het' },
       { type: 'p', text: 'Doe je je boodschappen via Collect&Go, dan kan je je Foodbag in hetzelfde afhaalpunt ophalen. Je maakt eerst je Collect&Go-reservatie en bestelt daarna je Foodbag. Je kan de box afhalen van maandag 16 uur tot dinsdag 19 uur, alleen of samen met je boodschappen. Niet elk Collect&Go-punt doet mee, dus kijk bij het bestellen welk punt in de buurt Foodbag aanbiedt. Op drukke dagen raken de afhaalmomenten soms vol.' },
       { type: 'p', text: 'Combineer je niets met boodschappen, dan is thuislevering meestal handiger: die is bij Foodbag gratis, in heel België. De welkomstkorting van 3× €20 krijg je ook als je via onze link bestelt en onze kortingscode invult bij het afrekenen.' },
@@ -864,7 +864,7 @@ export const blogPosts: BlogPost[] = [
             badgeAchtergrond: '#DBEAFE',
             badgeTekst: '#1E40AF',
             tagline: 'Belgische ingrediënten · gratis levering · met of zonder abonnement',
-            waarom: 'Foodbag is het alternatief dat het dichtst bij HelloFresh ligt, maar Belgisch: lokale en seizoensgebonden ingrediënten, 40 gerechten per week en gratis levering in heel België. Omdat de levering gratis is, betaal je per week voor 2 personen en 3 maaltijden vaak minder dan bij HelloFresh. En je kan bestellen zonder abonnement.',
+            waarom: 'Foodbag is het alternatief dat het dichtst bij HelloFresh ligt, maar Belgisch: lokale en seizoensgebonden ingrediënten, 40 gerechten per week en gratis levering in heel België. De levering is gratis, maar per week betaal je voor 2 personen en 3 gerechten wel wat meer dan bij HelloFresh. En je kan bestellen zonder abonnement.',
             deal: '3× €20 korting op je eerste 3 bestellingen, met onze kortingscode',
           },
           {
@@ -938,8 +938,8 @@ export const blogPosts: BlogPost[] = [
     ],
     faqKop: 'Veelgestelde vragen over alternatieven voor HelloFresh',
     faq: [
-      { q: 'Wat is het goedkoopste alternatief voor HelloFresh?', a: 'Foodprepper heeft de laagste prijs per portie en levert gratis, maar enkel in Vlaanderen en Brussel. Woon je in Wallonië, dan is Foodbag het voordeligste alternatief: geen bezorgkosten in heel België.' },
-      { q: 'Is Foodbag goedkoper dan HelloFresh?', a: 'Per portie is Foodbag iets duurder, maar Foodbag levert gratis en HelloFresh rekent €5,99 per levering. Voor 2 personen en 3 maaltijden per week kom je bij Foodbag daardoor meestal goedkoper uit.' },
+      { q: 'Wat is het goedkoopste alternatief voor HelloFresh?', a: 'Foodprepper heeft de laagste prijs per portie en levert gratis, maar enkel in Vlaanderen en Brussel. Woon je in Wallonië, dan is Foodbag een sterk alternatief: geen bezorgkosten in heel België.' },
+      { q: 'Is Foodbag goedkoper dan HelloFresh?', a: 'Nee. Voor 2 personen en 3 gerechten betaal je bij Foodbag zo\'n €62,27 per week (€10,38 per portie, gratis levering). Bij HelloFresh is dat ongeveer €53,50, inclusief €5,99 bezorging. Foodbag is duurder, maar werkt met lokale, seizoensgebonden ingrediënten en kan ook zonder abonnement.' },
       { q: 'Welke maaltijdbox lijkt het meest op HelloFresh?', a: 'Marley Spoon werkt bijna hetzelfde: elke week kiezen uit 80+ recepten, met een abonnement dat je kan pauzeren. De recepten zijn wel uitgebreider, en Marley Spoon levert enkel in Vlaanderen en Brussel.' },
       { q: 'Is Factor van HelloFresh?', a: 'Ja, Factor hoort bij dezelfde groep als HelloFresh. Het grote verschil: Factor levert kant-en-klare maaltijden die je enkel opwarmt, HelloFresh levert ingrediënten om zelf te koken.' },
       { q: 'Kan ik HelloFresh pauzeren in plaats van opzeggen?', a: 'Ja. Je kan wekelijks leveringen overslaan of pauzeren in je account, voor de deadline van je volgende levering.' },
@@ -1219,7 +1219,7 @@ export const blogPosts: BlogPost[] = [
     faq: [
       { q: 'Welke maaltijdbox heeft geen abonnement?', a: 'Foodprepper en Foodmaker werken volledig zonder verplicht abonnement — je bestelt wanneer het jou uitkomt, zonder wekelijkse verplichting of opzegtermijn. Foodbag laat je ook los bestellen: je kiest zelf wanneer je een box plaatst, zonder je vast in te schrijven op een wekelijks schema.' },
       { q: 'Kan ik een maaltijdbox eenmalig bestellen?', a: 'Ja. Bij Foodprepper en Foodmaker is een eenmalige bestelling standaard mogelijk — geen abonnement, geen opzegtermijn. Ook bij Foodbag kun je los bestellen zonder vast contract. Zo probeer je een maaltijdbox risicovrij, zonder langetermijnverplichting.' },
-      { q: 'Wat is de goedkoopste maaltijdbox zonder abonnement?', a: 'Foodprepper is de goedkoopste kookbox zonder abonnement: vanaf €4,75/portie, gratis bezorging in Vlaanderen en Brussel. Nieuwe klanten besparen tot €45 (3× €15 op de eerste 3 bestellingen), met onze kortingscode bij het afrekenen. Foodbag kost €8,43/portie maar biedt €60 korting met onze kortingscode en bezorgt in heel België inclusief Wallonië.' },
+      { q: 'Wat is de goedkoopste maaltijdbox zonder abonnement?', a: 'Foodprepper is de goedkoopste kookbox zonder abonnement: vanaf €4,75/portie, gratis bezorging in Vlaanderen en Brussel. Nieuwe klanten besparen tot €45 (3× €15 op de eerste 3 bestellingen), met onze kortingscode bij het afrekenen. Foodbag kost €10,38/portie maar biedt €60 korting met onze kortingscode en bezorgt in heel België inclusief Wallonië.' },
     ],
     relatedSlugs: ['maaltijdbox-maaltijdcheques-belgie', 'maaltijdbox-starten-beginners'],
   },
@@ -1321,7 +1321,7 @@ export const blogPosts: BlogPost[] = [
         rand: '#FCD34D',
         regels: [
           { label: 'Maximum per cheque:', tekst: 'sinds 1 januari 2026 mag een maaltijdcheque maximaal €10 waard zijn (was €8). Dat gebeurt niet automatisch: je werkgever of sector moet de verhoging afspreken. Vraag het na bij je werkgever.' },
-          { label: 'Wat dat concreet scheelt:', tekst: 'een gemiddelde Foodbag-bestelling voor 2 personen (3 maaltijden) kost vanaf €50,60 — met je maaltijdcheques betaal je een groot deel niet uit eigen zak.' },
+          { label: 'Wat dat concreet scheelt:', tekst: 'een Foodbag-bestelling voor 2 personen (3 gerechten) kost zo\'n €62,27 — met je maaltijdcheques betaal je een groot deel niet uit eigen zak.' },
         ],
       },
       { type: 'h2', text: 'Wat kan je kopen met maaltijdcheques?' },
@@ -1399,7 +1399,7 @@ export const blogPosts: BlogPost[] = [
       { type: 'h2', text: 'Wat kost een maaltijdbox per portie in België?' },
       { type: 'ul', items: [
         'HelloFresh: van €6,17 (4 personen) tot €14,17 (1 persoon) per portie, €7,92 voor 2 personen',
-        'Foodbag: vanaf €8,43 per portie, met Belgische ingrediënten en gratis levering',
+        'Foodbag: €10,38 per portie (2 personen), met Belgische ingrediënten en gratis levering',
         'Marley Spoon: vanaf €7,79 per portie, plus €6,99 bezorgkosten',
         'Ekomenu: vanaf €6,42 per portie, en toch 100% biologisch',
       ]},
