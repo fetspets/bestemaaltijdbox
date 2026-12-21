@@ -484,6 +484,7 @@ export const blogPosts: BlogPost[] = [
     faqKop: 'Veelgestelde vragen over de HelloFresh KitchenAid-actie',
     content: [
       { type: 'p', text: "Van 28 december 2026 tot en met 14 februari 2027 krijgen nieuwe HelloFresh-klanten een KitchenAid Mini Chopper cadeau, met een waarde van €99. Daarbovenop krijg je tot €65 korting op je eerste 3 boxen. Een stevig cadeau voor wie in het nieuwe jaar meer zelf wil koken, maar er zit een voorwaarde aan die je beter vooraf kent: de chopper krijg je pas na je 4e box. We zetten op een rij hoe de actie werkt, wat je in totaal betaalt en voor wie ze de moeite is." },
+      { type: 'afbeelding', src: '/acties/hellofresh-kitchenaid-banner.jpg', alt: 'HelloFresh-actie: gratis KitchenAid Chopper t.w.v. €99 én tot €65 korting', link: true },
       {
         type: 'notitie',
         kop: 'De actie in het kort',

@@ -194,8 +194,9 @@ const KITCHENAID: Record<'nl' | 'fr', Partial<Tekst>> = {
       'Kortingsverdeling over je eerste 3 boxen: €51,50 + €7,50 + €6 (samen €65)',
       'Eerste bezorging gratis, daarna worden bezorgkosten aangerekend',
       'Korting vervalt 49 dagen na bestelling van je 1e box',
-      'Chopper: inschrijven tussen 28/12/2026 en 14/02/2027, 4e box binnen 8 weken, code inwisselen op kitchenaid.be tot 25/04/2027',
+      'Chopper: inschrijven tussen 28/12/2026 en 14/02/2027, 4e box binnen 8 weken, code inwisselen op kitchenaid.be/nl_BE/hellofresh tot 25/04/2027',
       'Geen chopper als je opzegt vóór je 4e box geleverd is · kleur (Almond Cream of Onyx Black) niet gegarandeerd · levering tot 4 weken · zolang de voorraad strekt',
+      'Korting enkel op de prijs van de box (geen extra producten of kosten) · vervalt meteen als je opzegt',
       'Wekelijks opzegbaar + 14 dagen herroepingsrecht · niet te combineren met andere acties',
     ],
     greenpan: [
@@ -238,8 +239,9 @@ const KITCHENAID: Record<'nl' | 'fr', Partial<Tekst>> = {
       'Répartition sur vos 3 premières box : 51,50 € + 7,50 € + 6 € (65 € au total)',
       'Première livraison gratuite, ensuite des frais de livraison sont facturés',
       'La réduction expire 49 jours après la commande de votre 1re box',
-      'Hachoir : inscription entre le 28/12/2026 et le 14/02/2027, 4e box dans les 8 semaines, code à utiliser sur kitchenaid.be avant le 25/04/2027',
+      'Hachoir : inscription entre le 28/12/2026 et le 14/02/2027, 4e box dans les 8 semaines, code à utiliser sur kitchenaid.be/fr_BE/hellofresh avant le 25/04/2027',
       'Pas de hachoir si vous résiliez avant la livraison de la 4e box · couleur (Almond Cream ou Onyx Black) non garantie · livraison jusqu’à 4 semaines · dans la limite des stocks',
+      'Réduction uniquement sur le prix de la box (frais et produits supplémentaires non inclus) · prend fin immédiatement en cas de résiliation',
       'Résiliable chaque semaine + droit de rétractation de 14 jours · non cumulable avec d’autres offres',
     ],
     greenpan: [

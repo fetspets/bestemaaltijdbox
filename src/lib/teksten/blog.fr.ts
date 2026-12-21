@@ -427,6 +427,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
     faqKop: 'Questions fréquentes sur l’offre HelloFresh KitchenAid',
     content: [
       { type: 'p', text: "Du 28 décembre 2026 au 14 février 2027, les nouveaux clients HelloFresh reçoivent un mini-hachoir KitchenAid d'une valeur de 99 €, en plus de jusqu'à 65 € de réduction sur leurs 3 premières box. HelloFresh livre dans toute la Belgique, Wallonie comprise. Une condition est à connaître d'avance : le hachoir n'est offert qu'après votre 4e box. Voici comment fonctionne l'offre, ce que vous payez au total et pour qui elle vaut la peine." },
+      { type: 'afbeelding', src: '/acties/hellofresh-kitchenaid-banner-fr.jpg', alt: 'Offre HelloFresh : hachoir KitchenAid offert d’une valeur de 99 € et jusqu’à 65 € de réduction', link: true },
       {
         type: 'notitie',
         kop: 'L’offre en bref',
@@ -437,7 +438,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
           { label: 'Quand ?', tekst: 'Vous vous inscrivez entre le 28 décembre 2026 et le 14 février 2027.' },
           { label: 'Code :', tekst: 'BESTEMAALTIJDBOXHF65. Via notre lien, l’offre est normalement déjà prête.' },
           { label: 'Condition :', tekst: 'Votre 4e box doit être commandée dans les 8 semaines suivant l’inscription.' },
-          { label: 'Livraison :', tekst: 'Dans les 14 jours après réception et paiement de la 4e box, vous recevez un code par e-mail, à utiliser sur le site de KitchenAid avant le 25 avril 2027. Le hachoir arrive dans les 4 semaines.' },
+          { label: 'Livraison :', tekst: 'Dans les 14 jours après réception et paiement de la 4e box, vous recevez un code par e-mail, à utiliser sur kitchenaid.be (page HelloFresh) avant le 25 avril 2027. Le hachoir arrive dans les 4 semaines.' },
           { label: 'En plus :', tekst: 'Jusqu’à 65 € de réduction : jusqu’à 51,50 € sur la box 1, 7,50 € sur la box 2 et 6 € sur la box 3. La première livraison est gratuite.' },
         ],
       },
