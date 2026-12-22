@@ -169,6 +169,15 @@ export default async function AanbiederPage({ params }: { params: Promise<{ slug
                 ? <><span className="hide-mobile">·</span><span>{t('ranking')} <strong style={{ color: '#1B4332' }}>#{rangVoor(a.slug, taal) ?? a.ranking} {t('rankingVan')} {actieveAanbiedersVoor(taal).length}</strong></span></>
                 : <><span className="hide-mobile">·</span><span><strong style={{ color: '#B45309' }}>{t('stopgezet')}</strong></span></>}
             </div>
+            {/* Knop bovenaan: op gsm stond de eerste link naar de aanbieder pas ±5 schermen lager. */}
+            {a.status === 'active' && (
+              <div style={{ marginTop: 16 }}>
+                <Link data-plaatsing="review-boven" href={`/ga/${a.slug}`} rel="noopener sponsored nofollow" style={{ display: 'inline-block', background: accentColor, color: 'white', padding: '13px 22px', borderRadius: 10, fontWeight: 700, fontSize: 15, textDecoration: 'none' }}>
+                  {fr ? `Voir l'offre actuelle de ${a.naam} →` : `Bekijk het huidige aanbod van ${a.naam} →`}
+                </Link>
+                {a.ctaSubtekst && <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 6 }}>{a.ctaSubtekst}</div>}
+              </div>
+            )}
           </div>
 
           {/* Stopgezet / tijdelijk-onbeschikbaar banner (status-gedreven) */}

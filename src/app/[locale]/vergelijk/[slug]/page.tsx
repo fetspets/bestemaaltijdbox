@@ -186,6 +186,9 @@ export default async function VergelijkingPagina({ params }: { params: Promise<{
               <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 12 }}>{fr ? '/10 note globale' : '/10 totaalscore'}</div>
               <div style={{ fontSize: 14, fontWeight: 700, color: accentColors[a.slug] }}>{fr ? `${a.prijsPerPortie.toFixed(2).replace('.', ',')} €/portion` : `€${a.prijsPerPortie.toFixed(2).replace('.', ',')}/portie`}</div>
               <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>{a.tagline}</div>
+              <Link data-plaatsing="vergelijk-boven" href={`/ga/${a.slug}`} rel="noopener sponsored nofollow" style={{ display: 'block', background: accentColors[a.slug], color: 'white', padding: '11px 14px', borderRadius: 10, fontWeight: 700, fontSize: 13, textDecoration: 'none', marginTop: 14 }}>
+                {fr ? `Voir ${a.naam} →` : `Bekijk ${a.naam} →`}
+              </Link>
             </div>
           ))}
         </div>

@@ -988,6 +988,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       "Trois box repas acceptent les titres-repas électroniques Monizze, Pluxee (Sodexo) et Edenred : Foodbag, HelloFresh et Foodprepper. Mais l'un des trois ne livre pas en Wallonie.",
     faqKop: 'Questions fréquentes sur les titres-repas',
     content: [
+      { type: 'p', html: true, text: "Parmi les 8 box repas de notre comparatif, 3 se paient en titres-repas : <strong>Foodbag, HelloFresh et Foodprepper</strong>. Chez Foodbag et Foodprepper, vous payez une commande ponctuelle avec votre carte ; chez HelloFresh, l'abonnement est possible aussi. Comptez 6 à 7 titres de 10 € pour une semaine à deux (3 repas). Foodprepper ne livre pas en Wallonie." },
       {
         type: 'tabel',
         kop: 'Quel box repas accepte les titres-repas ?',
@@ -1076,7 +1077,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       { type: 'h2', text: 'Payer HelloFresh avec des titres-repas' },
       {
         type: 'p',
-        text: "HelloFresh travaille avec Monizze et Edenred, mais demande une étape supplémentaire : activez la carte Monizze Virtual Visa dans l'application Monizze, puis ajoutez-la comme moyen de paiement dans votre compte HelloFresh. Via Edenred, vous utilisez les données figurant au dos de votre carte. Une fois configuré, votre abonnement HelloFresh est débité chaque semaine sur votre solde. HelloFresh livre également dans tout le pays.",
+        text: "HelloFresh travaille avec Monizze et Edenred, mais demande une étape supplémentaire : activez la carte Monizze Virtual Visa dans l'application Monizze, puis ajoutez-la comme moyen de paiement dans votre compte HelloFresh. Via Edenred, vous utilisez les données figurant au dos de votre carte. Selon Monizze, l'activation peut prendre jusqu'à 60 minutes. Ensuite, votre box HelloFresh est débitée chaque semaine sur votre solde. S'il est insuffisant, changez de moyen de paiement dans votre compte avant la livraison. HelloFresh livre également dans tout le pays.",
       },
       { type: 'cta', tekst: 'Voir HelloFresh', slug: 'hellofresh' },
       { type: 'h2', text: 'Payer Foodprepper avec des titres-repas' },
@@ -1093,7 +1094,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
             icon: '1️⃣',
             titel: 'Choisissez un fournisseur qui les accepte et qui livre chez vous',
             tekst:
-              "Foodbag, HelloFresh et Foodprepper sont les seuls box repas belges à accepter les titres-repas électroniques. Des trois, seuls Foodbag et HelloFresh livrent en Wallonie.",
+              "Parmi les 8 box de notre comparatif, ce sont Foodbag, HelloFresh et Foodprepper. Des trois, seuls Foodbag et HelloFresh livrent en Wallonie.",
           },
           {
             icon: '2️⃣',
@@ -1127,10 +1128,10 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
           },
         ],
       },
-      { type: 'h2', text: 'Que peut-on acheter avec des titres-repas ?' },
+      { type: 'h2', text: 'Que peut-on acheter avec des titres-repas, et où ?' },
       { type: 'p', text: "Les titres-repas sont destinés à l'alimentation. Vous pouvez les utiliser pour :" },
       { type: 'ul', items: [
-        'Les courses au supermarché : légumes, fruits, pain, viande, poisson, plats préparés et boissons non alcoolisées.',
+        'Les courses au supermarché (Colruyt, Delhaize, Carrefour, Albert Heijn, Aldi, Lidl…) : légumes, fruits, pain, viande, poisson, plats préparés et boissons non alcoolisées.',
         'Le boulanger, le boucher, le traiteur et le marché, s’ils acceptent les titres-repas électroniques.',
         'Les restaurants, les sandwicheries et la livraison de repas.',
         'Les box repas : Foodbag, HelloFresh et Foodprepper.',
@@ -1159,7 +1160,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       },
       { type: 'h2', text: 'Combien de temps un titre-repas est-il valable ?' },
       { type: 'p', text: "Un titre-repas électronique est valable 12 mois à partir du jour où il est crédité sur votre compte. Les titres les plus anciens sont utilisés en premier. Des titres expirés peuvent dans certains cas être réactivés ; un titre réactivé reste alors valable 3 mois. Votre solde et vos dates d'expiration figurent dans l'application de votre émetteur (Monizze, Pluxee ou Edenred)." },
-      { type: 'p', html: true, text: 'Vérifié le 10 novembre 2026. Sources : <a href="https://werk.belgie.be/nl/themas/verloning/maaltijdcheques" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">SPF Emploi</a>, <a href="https://www.monizze.be/en/employees/spend-meal-vouchers/" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">Monizze</a> et les <a href="https://gdpr.colruytgroup.com/gdpr/tc/X_TC_COLLECTGO_NL.pdf" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">conditions générales de Collect&amp;Go</a>.' },
+      { type: 'p', html: true, text: 'Vérifié le 22 décembre 2026. Sources : <a href="https://werk.belgie.be/nl/themas/verloning/maaltijdcheques" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">SPF Emploi</a>, <a href="https://www.monizze.be/en/employees/spend-meal-vouchers/" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">Monizze</a> et les <a href="https://gdpr.colruytgroup.com/gdpr/tc/X_TC_COLLECTGO_NL.pdf" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">conditions générales de Collect&amp;Go</a>.' },
       {
         type: 'slotCta',
         kop: 'Prêt à commander ?',
@@ -1181,7 +1182,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       },
       {
         q: 'Quels box repas acceptent les titres-repas ?',
-        a: "En Belgique, Foodbag, HelloFresh et Foodprepper sont les seuls box repas à accepter les titres-repas électroniques.",
+        a: "Parmi les 8 box de notre comparatif, Foodbag, HelloFresh et Foodprepper acceptent les titres-repas électroniques. Selon Monizze, de plus petits acteurs comme eFarmz les acceptent aussi.",
       },
       {
         q: 'Lesquels acceptent les titres-repas ET livrent en Wallonie ?',
@@ -1433,6 +1434,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'p',
         text: "Si vous faites vos courses avec rigueur et économie, cuisiner soi-même reste moins cher. Pour la plupart des ménages belges pressés qui gaspillent régulièrement, l'écart réel est bien plus faible qu'il n'y paraît — et parfois inexistant. Vérifiez surtout, avant de comparer les prix, que le fournisseur livre chez vous : trois d'entre eux ne desservent pas la Wallonie.",
       },
+      { type: 'cta', tekst: "Voir le prix d'une première box HelloFresh", slug: 'hellofresh' },
     ],
     faq: [
       {
@@ -1597,6 +1599,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'p',
         text: "Pour manger végétal, c'est chez Ekomenu que vous trouverez le plus de plats végétariens et végans (avec un filtre, et 100 % bio) — à condition d'habiter en Flandre ou à Bruxelles. Si vous voulez rester flexible (parfois viande, parfois non), HelloFresh l'emporte grâce à l'ampleur du choix et à sa couverture nationale. En Wallonie et pour du végétal de qualité, Foodbag est l'option la plus solide.",
       },
+      { type: 'cta', tekst: "Voir les recettes végétariennes de HelloFresh", slug: 'hellofresh' },
     ],
     faq: [
       {
@@ -1662,6 +1665,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'p',
         text: "Si l'idée d'un abonnement vous freine, Foodbag et Foodmaker permettent de commander ponctuellement et livrent dans tout le pays. Vous testez ainsi sans aucun engagement ni délai à surveiller.",
       },
+      { type: 'cta', tekst: "Voir l'offre de bienvenue HelloFresh", slug: 'hellofresh' },
     ],
     faq: [
       {
@@ -1730,6 +1734,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'p',
         text: "Factor est un choix solide dans le segment du prêt-à-réchauffer : beaucoup de choix, des styles diététiques lisibles et une livraison dans toute la Belgique. Les frais de livraison et l'absence d'expérience culinaire sont les principaux bémols. Pour qui veut manger équilibré sans y consacrer de temps, cela reste l'une des options les plus accessibles au sud du pays.",
       },
+      { type: 'cta', tekst: "Voir les plats de Factor", slug: 'factor' },
     ],
     faq: [
       {
@@ -1789,6 +1794,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'p',
         text: "Vous cherchez le plus grand choix et des styles diététiques marqués (high-protein, calories contrôlées) ? Factor est le plus solide, et il livre partout. Vous voulez du belge avec de grosses portions ? Crowd Cooks, à condition que votre code postal soit couvert. Vous cherchez le prix le plus bas, sans abonnement ? Foodmaker.",
       },
+      { type: 'cta', tekst: "Voir l'offre de Factor", slug: 'factor' },
     ],
     faq: [
       {
@@ -1859,6 +1865,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'p',
         text: "Manger équilibré avec un agenda chargé devient nettement plus réaliste avec des repas dont la valeur nutritionnelle est connue à l'avance. Factor est un choix solide grâce à ses styles high-protein et contrôlés en calories, et parce qu'il livre partout en Belgique — y compris là où plusieurs concurrents s'arrêtent.",
       },
+      { type: 'cta', tekst: "Voir les plats de Factor", slug: 'factor' },
     ],
     faq: [
       {

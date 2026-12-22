@@ -133,6 +133,9 @@ export default function FactorVergelijkingPagina({ data, taal = 'nl' }: { data: 
               <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 12 }}>{L.totaalscore}</div>
               <div style={{ fontSize: 14, fontWeight: 700, color: ac }}>{L.geld(a.prijsPerPortie)}/{L.portie}</div>
               <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>{a.tagline}</div>
+              <Link data-plaatsing="vergelijk-boven" href={`/ga/${a.slug}`} rel="noopener sponsored nofollow" style={{ display: 'block', background: ac, color: 'white', padding: '11px 14px', borderRadius: 10, fontWeight: 700, fontSize: 13, textDecoration: 'none', marginTop: 14 }}>
+                {taal === 'fr' ? `Voir ${a.naam} →` : `Bekijk ${a.naam} →`}
+              </Link>
             </div>
           ))}
         </div>

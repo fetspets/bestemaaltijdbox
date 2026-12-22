@@ -1232,6 +1232,7 @@ export const blogPosts: BlogPost[] = [
     datumISO: '2026-06-02',
     excerpt: 'Drie maaltijdboxen accepteren elektronische maaltijdcheques van Monizze, Pluxee (Sodexo) en Edenred: Foodbag, HelloFresh en Foodprepper. De andere aanbieders doen dit (nog) niet.',
     content: [
+      { type: 'p', html: true, text: 'Van de 8 maaltijdboxen in onze vergelijking kan je er 3 met maaltijdcheques betalen: <strong>Foodbag, HelloFresh en Foodprepper</strong>. Bij Foodbag en Foodprepper reken je eenmalig af met je kaart, bij HelloFresh kan het ook met een abonnement. Reken op 6 à 7 cheques van €10 voor een week eten voor 2 personen (3 maaltijden).' },
       {
         type: 'tabel',
         kop: 'Welke maaltijdbox accepteert maaltijdcheques?',
@@ -1300,7 +1301,7 @@ export const blogPosts: BlogPost[] = [
       { type: 'p', text: 'Foodbag is de eenvoudigste keuze: je betaalt gewoon met je Monizze-, Pluxee- of Edenred-kaart bij het afrekenen. Let op: dit werkt alleen bij een eenmalige bestelling. Sla je je bestelling op als abonnement, dan kan je de cheques niet koppelen. Ideaal als je af en toe wil bestellen zonder vast te zitten aan een terugkerend plan.' },
       { type: 'cta', tekst: 'Bestel Foodbag met maaltijdcheques', slug: 'foodbag' },
       { type: 'h2', text: 'HelloFresh betalen met maaltijdcheques' },
-      { type: 'p', text: 'HelloFresh werkt samen met Monizze en Edenred, maar vereist een extra stap: activeer de Monizze Virtual Visa-kaart in de Monizze-app en voeg die toe als betaalmethode in je HelloFresh-account. Via Edenred gebruik je de kaartgegevens op de achterkant van je kaart. Eenmaal ingesteld wordt je HelloFresh-abonnement wekelijks afgeschreven van je cheque-saldo.' },
+      { type: 'p', text: 'HelloFresh werkt samen met Monizze en Edenred, maar vereist een extra stap: activeer de Monizze Virtual Visa-kaart in de Monizze-app en voeg die toe als betaalmethode in je HelloFresh-account. Via Edenred gebruik je de kaartgegevens op de achterkant van je kaart. Volgens Monizze kan het activeren tot 60 minuten duren. Daarna wordt je HelloFresh-box elke week van je cheque-saldo afgehouden. Staat er te weinig op, wissel dan vóór die levering van betaalmethode in je account.' },
       { type: 'cta', tekst: 'Bekijk HelloFresh', slug: 'hellofresh' },
       { type: 'h2', text: 'Foodprepper betalen met maaltijdcheques' },
       { type: 'p', text: 'Foodprepper accepteert Monizze, Pluxee en Edenred-cheques. Net als bij Foodbag geldt: alleen bij eenmalige bestellingen, niet bij een terugkerend abonnement. Foodprepper levert enkel in Vlaanderen en Brussel en zet een verse maaltijd in 15 minuten op tafel.' },
@@ -1309,7 +1310,7 @@ export const blogPosts: BlogPost[] = [
         type: 'infokaarten',
         kop: 'Hoe betaal je met maaltijdcheques — 3 stappen',
         items: [
-          { icon: '1️⃣', titel: 'Kies een aanbieder die maaltijdcheques accepteert', tekst: 'Foodbag, HelloFresh of Foodprepper zijn de enige maaltijdboxen in België die elektronische maaltijdcheques aanvaarden.' },
+          { icon: '1️⃣', titel: 'Kies een aanbieder die maaltijdcheques accepteert', tekst: 'Van de 8 boxen in onze vergelijking zijn dat Foodbag, HelloFresh en Foodprepper.' },
           { icon: '2️⃣', titel: 'Kies voor een eenmalige bestelling', tekst: 'Bij Foodbag en Foodprepper werkt de betaling met maaltijdcheques uitsluitend bij eenmalige bestellingen. Bij HelloFresh kan je ook met abonnement betalen via de Monizze Virtual Visa-kaart of Edenred.' },
           { icon: '3️⃣', titel: 'Kies je betaalmethode bij het afrekenen', tekst: 'Selecteer je Monizze-, Pluxee- of Edenred-kaart als betaalmethode op de afrekenpagina. Bij HelloFresh via Monizze: voeg eerst de Virtual Visa-kaart toe in je accountinstellingen.' },
         ],
@@ -1324,10 +1325,10 @@ export const blogPosts: BlogPost[] = [
           { label: 'Wat dat concreet scheelt:', tekst: 'een Foodbag-bestelling voor 2 personen (3 gerechten) kost zo\'n €62,27 — met je maaltijdcheques betaal je een groot deel niet uit eigen zak.' },
         ],
       },
-      { type: 'h2', text: 'Wat kan je kopen met maaltijdcheques?' },
+      { type: 'h2', text: 'Wat kan je kopen met maaltijdcheques, en waar?' },
       { type: 'p', text: 'Maaltijdcheques zijn bedoeld voor voeding. Je mag ze gebruiken voor:' },
       { type: 'ul', items: [
-        'Boodschappen in de supermarkt: groenten, fruit, brood, vlees, vis, kant-en-klare maaltijden en niet-alcoholische dranken.',
+        'Boodschappen in de supermarkt (o.a. Colruyt, Delhaize, Carrefour, Albert Heijn, Aldi en Lidl): groenten, fruit, brood, vlees, vis, kant-en-klare maaltijden en niet-alcoholische dranken.',
         'De bakker, de slager, de traiteur en de markt, als die elektronische maaltijdcheques aanvaarden.',
         'Restaurants, broodjeszaken en maaltijdbezorging.',
         'Maaltijdboxen: Foodbag, HelloFresh en Foodprepper.',
@@ -1356,7 +1357,7 @@ export const blogPosts: BlogPost[] = [
       },
       { type: 'h2', text: 'Hoelang is een maaltijdcheque geldig?' },
       { type: 'p', text: 'Een elektronische maaltijdcheque is 12 maanden geldig vanaf de dag dat hij op je rekening komt. Je oudste cheques worden eerst gebruikt. Vervallen cheques kunnen in sommige gevallen opnieuw geactiveerd worden; zo\'n heractiveerde cheque is daarna nog 3 maanden geldig. Je saldo en vervaldata zie je in de app van je uitgever (Monizze, Pluxee of Edenred).' },
-      { type: 'p', html: true, text: 'Gecontroleerd op 10 november 2026. Bronnen: <a href="https://werk.belgie.be/nl/themas/verloning/maaltijdcheques" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">FOD Werkgelegenheid</a>, <a href="https://www.monizze.be/en/employees/spend-meal-vouchers/" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">Monizze</a> en de <a href="https://gdpr.colruytgroup.com/gdpr/tc/X_TC_COLLECTGO_NL.pdf" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">algemene voorwaarden van Collect&amp;Go</a>.' },
+      { type: 'p', html: true, text: 'Gecontroleerd op 22 december 2026. Bronnen: <a href="https://werk.belgie.be/nl/themas/verloning/maaltijdcheques" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">FOD Werkgelegenheid</a>, <a href="https://www.monizze.be/en/employees/spend-meal-vouchers/" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">Monizze</a> (ook over <a href="https://www.monizze.be/en/resources/blog/order-your-hellofresh-boxes-with-your-monizze-meal-vouchers/" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">HelloFresh</a>) en de <a href="https://gdpr.colruytgroup.com/gdpr/tc/X_TC_COLLECTGO_NL.pdf" rel="noopener" target="_blank" style="color:#1B4332;text-decoration:underline">algemene voorwaarden van Collect&amp;Go</a>.' },
       {
         type: 'slotCta',
         kop: 'Klaar om te bestellen?',
@@ -1370,7 +1371,7 @@ export const blogPosts: BlogPost[] = [
     faq: [
       { q: 'Kan ik mijn HelloFresh abonnement betalen met maaltijdcheques?', a: 'Ja, maar niet rechtstreeks. Je moet de Monizze Virtual Visa-kaart activeren in de Monizze-app en toevoegen als betaalmethode bij HelloFresh. Via Edenred gebruik je de kaartgegevens van je Edenred-kaart.' },
       { q: 'Kan ik Foodbag betalen met maaltijdcheques?', a: 'Ja. Foodbag accepteert Monizze, Pluxee (Sodexo) en Edenred. Let op: dit werkt alleen bij eenmalige bestellingen, niet bij een abonnement.' },
-      { q: 'Welke maaltijdbox accepteert maaltijdcheques?', a: 'In België zijn Foodbag, HelloFresh en Foodprepper de enige maaltijdboxen die elektronische maaltijdcheques accepteren.' },
+      { q: 'Welke maaltijdbox accepteert maaltijdcheques?', a: 'Van de 8 boxen in onze vergelijking accepteren Foodbag, HelloFresh en Foodprepper elektronische maaltijdcheques. Volgens Monizze kan je er ook terecht bij kleinere spelers zoals eFarmz.' },
       { q: 'Kan ik mijn abonnement betalen met maaltijdcheques?', a: 'Alleen bij HelloFresh via de Monizze Virtual Visa-kaart of Edenred. Bij Foodbag en Foodprepper werken maaltijdcheques enkel bij eenmalige bestellingen.' },
       { q: 'Welke maaltijdcheques worden aanvaard?', a: 'Monizze, Pluxee (vroeger Sodexo) en Edenred (Ticket Restaurant).' },
       { q: 'Hoeveel is een maaltijdcheque waard?', a: 'Sinds 1 januari 2026 mag een maaltijdcheque maximaal €10 waard zijn, per gewerkte dag. De verhoging van €8 naar €10 is niet automatisch: je werkgever of je sector moet ze afspreken.' },
@@ -1422,6 +1423,7 @@ export const blogPosts: BlogPost[] = [
       ]},
       { type: 'h2', text: 'Conclusie' },
       { type: 'p', text: 'Wie disciplineerd en zuinig boodschappen doet, kan goedkoper uitkomen met zelf koken. Voor de meeste Belgen die druk zijn en regelmatig verspillen, is het verschil in de praktijk kleiner dan gedacht — en soms is de maaltijdbox zelfs goedkoper als je alles meerekent.' },
+      { type: 'cta', tekst: 'Bekijk wat een eerste box bij HelloFresh kost', slug: 'hellofresh' },
     ],
     relatedSlugs: ['hellofresh', 'foodbag', 'marley-spoon'],
     relatedLinks: [
@@ -1514,6 +1516,7 @@ export const blogPosts: BlogPost[] = [
       { type: 'p', text: 'Foodbag heeft vegetarische gerechten in beide kookstijlen, Quick & Easy en Original. Het aanbod is kleiner dan bij HelloFresh, maar de kwaliteit van de lokale ingrediënten is merkbaar. Denk aan gegratineerde groenten, streekkaas en seizoensgroenten van lokale boeren.' },
       { type: 'h2', text: 'Onze conclusie' },
       { type: 'p', text: 'Voor volledig vegetarisch eten is Ekomenu de beste keuze in België. Wie flexibel wil zijn (soms vlees, soms niet) kiest het best voor HelloFresh vanwege de grote keuze. Foodbag is interessant als lokale herkomst voor jou primeert.' },
+      { type: 'cta', tekst: 'Bekijk de vegetarische recepten van HelloFresh', slug: 'hellofresh' },
     ],
     relatedSlugs: ['hellofresh', 'ekomenu', 'foodbag'],
     relatedLinks: [
@@ -1560,6 +1563,7 @@ export const blogPosts: BlogPost[] = [
         'Bewaar de receptkaartjes — veel mensen koken die nadien ook zonder box na',
         'Bekijk de welkomstkorting voor nieuwe klanten: meestal gespreid over meerdere boxen',
       ]},
+      { type: 'cta', tekst: 'Bekijk het welkomstaanbod van HelloFresh', slug: 'hellofresh' },
     ],
     relatedSlugs: ['hellofresh', 'foodbag', 'marley-spoon'],
     relatedLinks: [
