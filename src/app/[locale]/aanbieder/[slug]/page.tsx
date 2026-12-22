@@ -214,7 +214,7 @@ export default async function AanbiederPage({ params }: { params: Promise<{ slug
           {/* Specs grid */}
           <div className="specs-grid">
             {[
-              { icon: '💰', label: t('prijsPerPortie'), val: a.prijsPerPortieLabel ?? `${t('vanaf')} €${a.prijsPerPortie.toFixed(2).replace('.', ',')}` },
+              { icon: '💰', label: t('prijsPerPortie'), val: a.prijsPerPortieLabel ?? (fr ? `${a.prijsPerPortie.toFixed(2).replace('.', ',')} €` : `€${a.prijsPerPortie.toFixed(2).replace('.', ',')}`) },
               { icon: '📋', label: t('receptenPerWeek'), val: `${a.receptenPerWeek}+` },
               { icon: '🚚', label: t('bezorging'), val: a.gratisBezorging ? '✓ Gratis' : `€${a.bezorgkosten}` },
               { icon: '👥', label: t('personen'), val: `${a.minPersonen}–${a.maxPersonen}` },
@@ -424,7 +424,7 @@ export default async function AanbiederPage({ params }: { params: Promise<{ slug
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 16 }}>
                 {[
                   { slug: 'foodprepper', naam: 'Foodprepper', sub: fr ? 'Prêt en 15 min · sans abonnement · Flandre et Bruxelles' : 'Klaar in 15 min · geen abonnement · Monizze/Pluxee/Edenred' },
-                  { slug: 'foodmaker', naam: 'Foodmaker', sub: fr ? 'Qualité chef · sans abonnement · dès 10 €/portion' : 'Chef-kwaliteit · geen abonnement · v.a. €10/portie' },
+                  { slug: 'foodmaker', naam: 'Foodmaker', sub: fr ? 'Qualité chef · sans abonnement · le plus souvent 7,90 €/portion' : 'Chef-kwaliteit · geen abonnement · meestal €7,90/portie' },
                   { slug: 'foodbag', naam: 'Foodbag', sub: fr ? 'Ingrédients belges · commande ponctuelle possible' : 'Belgische ingrediënten · eenmalig bestellen mogelijk' },
                 ].map(alt => (
                   <Link data-plaatsing="review-alternatief" key={alt.slug} href={`/ga/${alt.slug}`} style={{ display: 'block', background: 'var(--cream)', border: '1px solid var(--rule)', borderRadius: 10, padding: '16px', textDecoration: 'none', color: 'var(--ink)' }}>
@@ -455,8 +455,8 @@ export default async function AanbiederPage({ params }: { params: Promise<{ slug
 
             <div style={{ marginBottom: 16 }}>
               {[
-                [fr ? 'Prix/portion' : 'Prijs/portie', a.prijsPerPortieLabel ?? `${t('vanaf')} ${eur(a.prijsPerPortie)}`],
-                [fr ? 'Box populaire' : 'Populaire box', fr ? `${eur(a.prijsPopulaireBox)}/semaine` : `€${a.prijsPopulaireBox.toFixed(2)}/week`],
+                [fr ? 'Prix/portion' : 'Prijs/portie', a.prijsPerPortieLabel ?? eur(a.prijsPerPortie)],
+                [fr ? '2 personnes × 3 repas' : '2 personen × 3 maaltijden', `${eur(a.prijsPopulaireBox)}/${fr ? 'semaine' : 'week'}`],
                 [fr ? 'Recettes/semaine' : 'Recepten/week', `${a.receptenPerWeek}+`],
                 [t('personen'), `${a.minPersonen}–${a.maxPersonen}`],
                 [t('opzegbaar'), a.opzegTermijn],

@@ -39,7 +39,7 @@ export const situaties: Record<string, Situatie> = {
     faqKop: 'Veelgestelde vragen voor koppels',
     faq: [
       { q: 'Hoeveel maaltijden per week is realistisch als koppel?', a: 'De meeste koppels starten met 3 maaltijden per week — dat dekt de drukke doordeweekse avonden en laat ruimte voor een restaurantje of zelf iets klaarmaken in het weekend. Je kan altijd aanpassen of een week pauzeren.' },
-      { q: 'Welke maaltijdbox is het goedkoopst voor 2 personen?', a: 'HelloFresh met tot €70 welkomstkorting is de goedkoopste optie voor koppels in de eerste weken. Foodprepper (€45 korting, geen abonnement) is een goede keuze als je flexibel wil blijven.' },
+      { q: 'Welke maaltijdbox is het goedkoopst voor 2 personen?', a: 'HelloFresh met tot €70 welkomstkorting is de goedkoopste optie voor koppels in de eerste weken. Aan de normale prijs betaal je bij HelloFresh, Ekomenu en Marley Spoon ongeveer evenveel: €53 à €54 per week voor 3 maaltijden, bezorging inbegrepen. Foodprepper (€58,00, zonder abonnement) is een goede keuze als je flexibel wil blijven.' },
       { q: 'Kunnen we als koppel wekelijks pauzeren of opzeggen?', a: 'Ja. HelloFresh, Foodbag en Marley Spoon laten je wekelijks pauzeren of opzeggen. Foodbag en Foodprepper hebben zelfs geen verplicht abonnement — je bestelt wanneer je wil.' },
       { q: 'Is een maaltijdbox duurder dan gewone boodschappen?', a: 'Per portie betaal je iets meer, maar je verspilt nauwelijks voedsel omdat alles exact afgemeten wordt geleverd. Koppels die regelmatig restjes weggooien of impulsaankopen doen, betalen in de praktijk niet veel meer.' },
     ],
@@ -49,7 +49,7 @@ export const situaties: Record<string, Situatie> = {
         type: 'infokaarten',
         kop: 'Wat telt voor koppels?',
         items: [
-          { icon: '💶', titel: 'Prijs voor 2', tekst: 'Reken met 6 porties per week (2 personen × 3 maaltijden). Dat loopt snel op: van €28,50 bij Foodprepper tot €62,27 bij Foodbag, exclusief eventuele bezorgkosten.' },
+          { icon: '💶', titel: 'Prijs voor 2', tekst: 'Reken met 6 porties per week (2 personen × 3 maaltijden). Dat loopt snel op: van €53,49 bij HelloFresh tot €62,27 bij Foodbag, inclusief bezorging.' },
           { icon: '📦', titel: 'Minimumafname', tekst: 'De meeste aanbieders vereisen minimum 2 maaltijden per week. Foodbag en Foodprepper zijn flexibeler — geen verplicht abonnement.' },
           { icon: '🍽️', titel: 'Receptvariatie', tekst: 'Koppels vervelen sneller dan singles. Kies een aanbieder met een groot weekmenu: HelloFresh en Marley Spoon hebben er 80+, Foodbag 40.' },
           { icon: '🔀', titel: 'Flexibiliteit', tekst: 'Kunnen jullie makkelijk een week overslaan? Bij HelloFresh kan dat tot enkele dagen voor de levering, bij Marley Spoon minstens een week op voorhand. Foodbag en Foodprepper kan je zonder abonnement bestellen.' },
@@ -94,7 +94,7 @@ export const situaties: Record<string, Situatie> = {
         items: [
           { slug: 'factor', omschrijving: 'Kant-en-klare chef-maaltijden die je enkel opwarmt — geen koken vereist. Handig voor drukke avonden, maar je mist het kookplezier van een klassieke maaltijdbox.' },
           { slug: 'ekomenu', omschrijving: '100% biologische maaltijdbox met veel vegetarische keuze — ideaal voor koppels met een milieubewuste leefstijl. Enkel bezorging in Vlaanderen en Brussel, geen actieve kortingscode.' },
-          { slug: 'foodprepper', omschrijving: 'De snelste optie — verse maaltijd in 15 minuten dankzij voorbereide ingrediënten. Geen verplicht abonnement en de laagste prijs per portie met gratis bezorging. Enkel levering in Vlaanderen en Brussel.' },
+          { slug: 'foodprepper', omschrijving: 'De snelste optie — verse maaltijd in 15 minuten dankzij voorbereide ingrediënten. Geen verplicht abonnement en gratis bezorging. Enkel levering in Vlaanderen en Brussel.' },
         ],
       },
       {
@@ -162,7 +162,7 @@ export const situaties: Record<string, Situatie> = {
     faq: [
       { q: 'Wat is het verschil tussen een vegan maaltijdbox en een vegetarische maaltijdbox?', a: 'Een vegan maaltijdbox bevat geen enkele dierlijke producten — geen vlees, vis, eieren of zuivel. Een vegetarische maaltijdbox sluit vlees en vis uit, maar kan nog wel eieren, kaas of melk bevatten. Geen enkele aanbieder in onze vergelijking is uitsluitend vegan. Bij Ekomenu kan je filteren op vegan, en bij Marley Spoon stel je vegan in als eetvoorkeur.' },
       { q: 'Bestaat er een 100% vegan maaltijdbox in België?', a: 'Niet bij de aanbieders die wij vergelijken. Ekomenu komt het dichtst in de buurt: alle ingrediënten zijn biologisch en je kan op vegan filteren, maar het menu bevat ook vis- en vleesgerechten. Marley Spoon laat je "vegan" kiezen als eetvoorkeur. Bij HelloFresh en Foodbag kies je zelf de vegetarische recepten, waarvan een deel vegan is.' },
-      { q: 'Is een vegan maaltijdbox duurder dan een gewone maaltijdbox?', a: 'Nee. Ekomenu kost vanaf €6,42 per portie — goedkoper dan HelloFresh (€7,92) of Marley Spoon (€7,79). Het hogere tarief bij die aanbieders weerspiegelt hun bredere receptaanbod. Foodbag is met €10,38 per portie de duurste optie. Als je vegan wil eten via een andere aanbieder zoals HelloFresh, betaal je de reguliere prijs maar heb je een beperktere keuze aan vegan-geschikte recepten.' },
+      { q: 'Is een vegan maaltijdbox duurder dan een gewone maaltijdbox?', a: 'Niet noodzakelijk. Voor 2 personen en 3 maaltijden kost Ekomenu €53,50 per week, ongeveer evenveel als HelloFresh (€53,49) en Marley Spoon (€53,73), bezorging inbegrepen. Foodbag is met €62,27 de duurste van de vier. Als je vegan wil eten via een andere aanbieder zoals HelloFresh, betaal je de reguliere prijs maar heb je een beperktere keuze aan vegan-geschikte recepten.' },
     ],
     nietGeschiktAls: [],
     blokken: [
@@ -357,7 +357,7 @@ export const situaties: Record<string, Situatie> = {
         type: 'overigeAanbieders',
         kop: 'Overige aanbieders voor gezinnen',
         items: [
-          { slug: 'foodprepper', omschrijving: 'De snelste kookbox: de ingrediënten zijn voorbereid, dus je staat maar een kwartier in de keuken. Geen verplicht abonnement en de laagste prijs per portie, maar maximaal 4 personen en enkel levering in Vlaanderen en Brussel.' },
+          { slug: 'foodprepper', omschrijving: 'De snelste kookbox: de ingrediënten zijn voorbereid, dus je staat maar een kwartier in de keuken. Geen verplicht abonnement, maar maximaal 4 personen en enkel levering in Vlaanderen en Brussel.' },
           { slug: 'factor', omschrijving: 'Kant-en-klaar: opwarmen en aan tafel. Handig voor de avonden waarop niemand wil koken, maar maximaal 4 personen en je betaalt bezorgkosten.' },
           { slug: 'ekomenu', omschrijving: '100% biologisch en tot 4 personen. Een optie voor gezinnen die bewust bio willen eten, met enkel levering in Vlaanderen en Brussel.' },
         ],
@@ -374,7 +374,7 @@ export const situaties: Record<string, Situatie> = {
           { kop: 'Recepten/week', soort: 'recepten' },
           { kop: 'Korting', soort: 'korting' },
         ],
-        voetnoot: 'De prijs per portie is de richtprijs voor 2 personen; voor 4 personen ligt die bij de meeste aanbieders lager. Factor, HelloFresh en Marley Spoon rekenen bezorgkosten aan, de andere leveren gratis. Controleer de actuele tarieven op de site van de aanbieder.',
+        voetnoot: 'De prijs per portie is de richtprijs voor 2 personen; voor 4 personen ligt die bij de meeste aanbieders lager. Factor, Foodmaker, HelloFresh, Marley Spoon en Crowd Cooks rekenen bezorgkosten aan, Foodbag en Foodprepper leveren gratis. Controleer de actuele tarieven op de site van de aanbieder.',
       },
       {
         type: 'scenarios',
@@ -448,15 +448,15 @@ export const situaties: Record<string, Situatie> = {
     intro: 'Welke maaltijdbox is écht het voordeligst in België? We zetten de prijs per portie, bezorgkosten en welkomstvoordelen naast elkaar — zodat je kan kiezen op basis van wat je écht betaalt, niet op de prijs die op de homepage staat.',
     uitleg: '',
     uitlegParagraphs: [
-      'De goedkoopste maaltijdbox is niet altijd de beste deal. <a href="/aanbieder/factor" style="color:#1B4332;font-weight:600;text-decoration:underline">Factor</a> lokt met €5,27 per portie in je eerste box, maar daarna betaal je v.a. €8,79 per portie plus €5,99 bezorgkosten — voor 2 personen zo\'n €59 per week. <a href="/aanbieder/hellofresh" style="color:#1B4332;font-weight:600;text-decoration:underline">HelloFresh</a> lijkt op het eerste zicht duurder (€7,92/portie), maar met de welkomstkorting van tot €70 en een gratis eerste levering is het de eerste weken vaak de voordeligste keuze. Daarna betaal je ook bij HelloFresh €5,99 bezorgkosten per box. <a href="/aanbieder/foodprepper" style="color:#1B4332;font-weight:600;text-decoration:underline">Foodprepper</a> is de slimste tussenoptie als je géén abonnement wil: €45 welkomstkorting, los te bestellen, geen verplichting.',
+      'De goedkoopste maaltijdbox is niet altijd de beste deal. <a href="/aanbieder/factor" style="color:#1B4332;font-weight:600;text-decoration:underline">Factor</a> lokt met €5,27 per portie in je eerste box, maar daarna betaal je voor 6 maaltijden €9,99 per portie plus €5,99 bezorgkosten: voor 2 personen zo\'n €66 per week. <a href="/aanbieder/hellofresh" style="color:#1B4332;font-weight:600;text-decoration:underline">HelloFresh</a> kost aan de normale prijs €53,49 per week (6 porties van €7,92 plus €5,99 bezorging). Dat is de laagste weekprijs van de kookboxen, al liggen Ekomenu (€53,50) en Marley Spoon (€53,73) er vlak naast. Met de welkomstkorting van tot €70 en een gratis eerste levering is HelloFresh de eerste weken de voordeligste keuze. <a href="/aanbieder/foodprepper" style="color:#1B4332;font-weight:600;text-decoration:underline">Foodprepper</a> is de slimste tussenoptie als je géén abonnement wil: €45 welkomstkorting, los te bestellen, geen verplichting.',
       'Reken altijd het werkelijke wekelijks bedrag uit: portieprijs × aantal porties + bezorgkost − welkomstkorting. Een lage portieprijs met dure bezorging kan duurder uitvallen dan een "duurdere" kookbox met gratis levering en €60 welkomstkorting. In onze <a href="/gids/goedkoopste-maaltijdbox-belgie" style="color:#1B4332;font-weight:600;text-decoration:underline">uitgebreide goedkoopste-gids</a> staat de volledige berekening per aanbieder.',
     ],
     icon: '💰',
     seoTitel: 'Goedkoopste maaltijdbox in België 2026 — prijs per portie inclusief bezorgkost',
     seoDesc: 'Wat kost een maaltijdbox écht per portie? Alle Belgische aanbieders vergeleken inclusief bezorgkosten. Bespaar tot €70 op je eerste box.',
     faq: [
-      { q: 'Wat is de goedkoopste maaltijdbox per portie in België?', a: 'Foodprepper, v.a. €4,75 per portie met gratis bezorging. Factor lijkt goedkoper met €5,27, maar dat geldt alleen voor je eerste box; daarna betaal je v.a. €8,79 plus €5,99 bezorgkosten. HelloFresh kost €7,92 per portie (plus €5,99 bezorgkosten vanaf de tweede box), maar is met de welkomstkorting (tot €70) de eerste weken vaak voordeliger. Foodprepper biedt een tussenoptie met €45 korting en geen verplicht abonnement.' },
-      { q: 'Welke maaltijdbox heeft geen bezorgkosten?', a: 'Foodbag, Marley Spoon, Ekomenu en Foodmaker bieden gratis bezorging. Bij HelloFresh is enkel je eerste levering gratis, daarna betaal je €5,99 per box. Factor rekent €5,99 bezorgkosten per levering — tel die altijd mee in je werkelijke prijs per maaltijd.' },
+      { q: 'Wat is de goedkoopste maaltijdbox per portie in België?', a: 'Zonder bezorging is dat Marley Spoon (€7,79), dan Foodmaker (€7,90) en HelloFresh (€7,92). Tel je de bezorging mee voor 2 personen en 3 maaltijden, dan is HelloFresh de goedkoopste kookbox: €53,49 per week, vlak voor Ekomenu (€53,50) en Marley Spoon (€53,73). Factor lijkt goedkoper met €5,27, maar dat geldt alleen voor je eerste box. Foodprepper kost ongeveer €9,67 per portie, met gratis levering en zonder verplicht abonnement.' },
+      { q: 'Welke maaltijdbox heeft geen bezorgkosten?', a: 'Foodbag en Foodprepper leveren gratis. Bij Ekomenu komt er €1,00 bestelkost bij. Bij HelloFresh is enkel je eerste levering gratis, daarna betaal je €5,99 per box. Factor en Foodmaker rekenen €5,99 per levering, Crowd Cooks €4,90 en Marley Spoon €6,99. Tel die altijd mee in je werkelijke prijs per maaltijd.' },
       { q: 'Welke goedkope maaltijdbox kan ik proberen zonder me vast te leggen?', a: 'Foodprepper en Foodbag werken zonder verplicht abonnement — je bestelt wanneer je wil. Foodprepper geeft daarbij €45 welkomstkorting verspreid over je eerste 3 bestellingen, dus je kan het concept écht testen voor je beslist of je wil verderdoen.' },
       { q: 'Is een maaltijdbox goedkoper dan zelf boodschappen doen?', a: 'Niet altijd. Per portie betaal je meer dan bij de supermarkt, maar je verspilt nauwelijks voedsel omdat alles exact afgemeten wordt geleverd. Reken je weggegooide ingrediënten en impulsaankopen mee, dan valt het werkelijke prijsverschil kleiner uit dan je denkt.' },
       { q: 'Kan ik de welkomstaanbieding meerdere keren gebruiken?', a: 'Nee, welkomstkortingen zijn éénmalig voor nieuwe klanten. Na de proefperiode stijgt de prijs naar het normale tarief. Wil je opnieuw profiteren van een aanbieding? Kijk dan naar een andere aanbieder.' },
@@ -541,8 +541,8 @@ export const situaties: Record<string, Situatie> = {
         kop: 'Overige aanbieders voor singles',
         items: [
           { slug: 'foodbag', omschrijving: 'Belgische ingrediënten en altijd gratis levering. Je kiest per gerecht voor hoeveel personen je kookt en bestelt minimaal 3 gerechten, met of zonder abonnement. Levert in heel België.' },
-          { slug: 'foodprepper', omschrijving: 'In 15 minuten klaar dankzij voorbereide ingrediënten, zonder abonnement en met de laagste prijs per portie. Enkel levering in Vlaanderen en Brussel.' },
-          { slug: 'foodmaker', omschrijving: 'Kant-en-klare Belgische gerechten, zonder abonnement en met gratis levering in heel België. Een alternatief voor Factor als je liever niet vastzit.' },
+          { slug: 'foodprepper', omschrijving: 'In 15 minuten klaar dankzij voorbereide ingrediënten, zonder abonnement en met gratis levering. Enkel levering in Vlaanderen en Brussel.' },
+          { slug: 'foodmaker', omschrijving: 'Kant-en-klare Belgische gerechten vanaf €7,90, zonder abonnement en met levering in heel België (€5,99). Een alternatief voor Factor als je liever niet vastzit.' },
         ],
       },
       {
@@ -575,7 +575,7 @@ export const situaties: Record<string, Situatie> = {
             scenario: 'Je wil niet koken',
             aanbeveling: 'Factor of Foodmaker',
             slug: 'factor',
-            uitleg: 'Kant-en-klare porties die je enkel opwarmt. Factor heeft de grootste welkomstkorting; Foodmaker werkt zonder abonnement en levert gratis.',
+            uitleg: 'Kant-en-klare porties die je enkel opwarmt. Factor heeft de grootste welkomstkorting; Foodmaker werkt zonder abonnement en is per portie goedkoper.',
             achtergrond: '#FEF3C7',
             rand: '#FDE68A',
           },
@@ -605,7 +605,7 @@ export const situaties: Record<string, Situatie> = {
     intro: 'Welke maaltijdbox is écht biologisch gecertificeerd — en welke doet alleen alsof? Wij vergeleken alle duurzame opties in België op bio-certificering, verpakking, bezorgzone en de echte prijs per portie.',
     uitleg: '',
     uitlegParagraphs: [
-      'Voor wie echt biologisch wil eten, is <a href="/aanbieder/ekomenu" style="color:#1B4332;font-weight:600;text-decoration:underline">Ekomenu</a> de sterkste keuze in onze vergelijking. Het is de enige box die volledig met biologische ingrediënten werkt, en bij elke bestelling zie je je persoonlijke CO2-footprint. Met meer dan 35 gerechten per week, waarvan een groot deel vegetarisch, en ook vis- en vleesgerechten, is het een volwaardige weekbox. Verrassend detail: Ekomenu kost vanaf €6,42 per portie — dat is goedkoper dan HelloFresh (€7,92) of Marley Spoon (€7,79). Biologisch eten hoeft dus niet per se duurder te zijn.',
+      'Voor wie echt biologisch wil eten, is <a href="/aanbieder/ekomenu" style="color:#1B4332;font-weight:600;text-decoration:underline">Ekomenu</a> de sterkste keuze in onze vergelijking. Het is de enige box die volledig met biologische ingrediënten werkt, en bij elke bestelling zie je je persoonlijke CO2-footprint. Met meer dan 35 gerechten per week, waarvan een groot deel vegetarisch, en ook vis- en vleesgerechten, is het een volwaardige weekbox. Verrassend detail: voor 2 personen en 3 maaltijden kwam ons winkelmandje bij Ekomenu op €53,50 per week, evenveel als bij HelloFresh aan de normale prijs (€53,49, bezorging inbegrepen). Biologisch eten hoeft dus niet per se duurder te zijn.',
       '<a href="/aanbieder/foodbag" style="color:#1B4332;font-weight:600;text-decoration:underline">Foodbag</a> is het beste alternatief als je ook vlees wil eten of in Wallonië woont. Foodbag is niet bio gecertificeerd, maar werkt met lokale Belgische boerderijen en eigen bezorgers — dat betekent een aantoonbaar kortere keten en verse ingrediënten. Voor wie bewust wil eten zonder strikt biologisch te gaan, is Foodbag een sterk compromis. Bekijk het verschil in detail in onze <a href="/vergelijk/hellofresh-vs-ekomenu" style="color:#1B4332;font-weight:600;text-decoration:underline">Ekomenu vergelijking</a>.',
       'Naast de boxen in onze vergelijking zijn er nog kleinere Belgische spelers met een bio-aanbod. eFarmz werkt met biologische en Belgische producten, levert in heel België en Luxemburg, en je bestelt met of zonder abonnement. Little Green Box is een coöperatie met biologische en lokale producten.',
     ],
@@ -614,7 +614,7 @@ export const situaties: Record<string, Situatie> = {
     seoDesc: 'Lokaal is niet hetzelfde als bio. Welke maaltijdbox in België werkt écht met biologische ingrediënten, wat kost dat per portie en wie levert in Wallonië?',
     faq: [
       { q: 'Welke maaltijdbox is 100% biologisch in België?', a: 'In onze vergelijking is Ekomenu de enige maaltijdbox met 100% biologische ingrediënten. Daarnaast bestaan er kleinere Belgische spelers met een bio-aanbod, zoals eFarmz en Little Green Box. Foodbag werkt met lokale Belgische ingrediënten maar is niet biologisch.' },
-      { q: 'Is een biologische maaltijdbox duurder?', a: 'Minder dan je denkt. Ekomenu kost vanaf €6,42 per portie — goedkoper dan HelloFresh (€7,92) of Marley Spoon (€7,79). Voor een koppel met 3 maaltijden per week betaal je €38,52/week bij Ekomenu, tegenover €53,49 bij HelloFresh (incl. bezorging). Biologisch eten hoeft dus niet meer te kosten dan een mainstream kookbox.' },
+      { q: 'Is een biologische maaltijdbox duurder?', a: 'Minder dan je denkt. Voor een koppel met 3 maaltijden per week betaal je bij Ekomenu €53,50, tegenover €53,49 bij HelloFresh en €53,73 bij Marley Spoon (aan de normale prijs, incl. bezorging). HelloFresh en Marley Spoon geven wel een grotere welkomstkorting. Biologisch eten hoeft dus niet meer te kosten dan een mainstream kookbox.' },
       { q: 'Wat is het verschil tussen biologisch en lokaal bij maaltijdboxen?', a: 'Biologisch (bio) betekent dat ingrediënten geteeld zijn zonder synthetische pesticiden of kunstmest en gecertificeerd zijn door een erkend controleorgaan. Lokaal slaat op de herkomst — korte aanvoerroute en streekeigen producten. Ekomenu combineert beide: biologisch én met lokale producenten. Foodbag kiest voor lokale Belgische ingrediënten maar heeft geen bio-certificering.' },
       { q: 'Bezorgt Ekomenu ook in Wallonië of op zaterdag?', a: 'Nee. Ekomenu bezorgt momenteel alleen in Vlaanderen en Brussel, op maandag en vrijdag. Als je in Wallonië woont of een andere bezorgdag nodig hebt, is Foodbag het beste alternatief — dat bezorgt in heel België.' },
       { q: 'Kan ik biologisch eten als ik ook vlees wil?', a: 'Ja. Ekomenu werkt met 100% biologische ingrediënten en heeft naast veel vegetarische gerechten ook vis en vlees op het menu. Woon je in Wallonië, dan is Foodbag het alternatief: niet biologisch, wel lokale Belgische ingrediënten en een korte keten.' },
@@ -622,7 +622,7 @@ export const situaties: Record<string, Situatie> = {
     ],
     nietGeschiktAls: [
       'Je in Wallonië woont en 100% biologisch wil — Ekomenu bezorgt daar momenteel niet, kies dan Foodbag.',
-      'Je een heel strak budget hebt — Foodbag (€10,38/portie) is duurder, al valt Ekomenu (€6,42/portie) mee.',
+      'Je een heel strak budget hebt — Foodbag (€62,27/week voor 2 personen) is duurder, en Ekomenu (€53,50) geeft geen grote welkomstkorting.',
     ],
   },
 };

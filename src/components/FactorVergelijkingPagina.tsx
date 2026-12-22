@@ -18,7 +18,7 @@ const LABELS = {
     home: 'Home', vergelijk: 'Vergelijk', badge: '✓ Onafhankelijk vergeleken · 2026',
     h1: (n: string) => `Factor vs ${n}: opwarmen of zelf koken?`,
     sponsor: (n: string) => `Deze pagina kwam tot stand in samenwerking met Factor. Onze scores en rangschikking blijven onafhankelijk — ${n} scoort in onze test hoger dan Factor.`,
-    totaalscore: '/10 totaalscore', va: 'v.a.', portie: 'portie',
+    totaalscore: '/10 totaalscore', portie: 'portie',
     overzicht: 'Snel overzicht', kenmerk: 'Kenmerk',
     rijen: ['Bereidingswijze', 'Kooktijd', 'Prijs per portie', 'Bezorging', 'Recepten per week', 'Levergebied', 'Onze score'],
     kantEnKlaar: 'Kant-en-klaar (opwarmen)', zelfKoken: 'Zelf koken', gratis: 'Gratis', heelBelgie: 'Heel België',
@@ -33,7 +33,7 @@ const LABELS = {
     home: 'Accueil', vergelijk: 'Comparatif', badge: '✓ Comparaison indépendante · 2026',
     h1: (n: string) => `Factor ou ${n} : réchauffer ou cuisiner ?`,
     sponsor: (n: string) => `Cette page a été réalisée en collaboration avec Factor. Nos notes et notre classement restent indépendants : ${n} obtient une meilleure note que Factor dans notre test.`,
-    totaalscore: '/10 note globale', va: 'dès', portie: 'portion',
+    totaalscore: '/10 note globale', portie: 'portion',
     overzicht: 'Aperçu rapide', kenmerk: 'Critère',
     rijen: ['Préparation', 'Temps de cuisine', 'Prix par portion', 'Livraison', 'Recettes par semaine', 'Zone de livraison', 'Notre note'],
     kantEnKlaar: 'Plat préparé (à réchauffer)', zelfKoken: 'À cuisiner', gratis: 'Gratuite', heelBelgie: 'Toute la Belgique',
@@ -77,7 +77,7 @@ export default function FactorVergelijkingPagina({ data, taal = 'nl' }: { data: 
   const tabel: Array<[string, string, string]> = [
     [rBereiding, L.kantEnKlaar, L.zelfKoken],
     [rKooktijd, '2–3 min', data.kookboxKooktijd],
-    [rPrijs, `${L.va} ${L.geld(factor.prijsPerPortie)}`, `${L.va} ${L.geld(kookbox.prijsPerPortie)}`],
+    [rPrijs, L.geld(factor.prijsPerPortie), L.geld(kookbox.prijsPerPortie)],
     [rBezorging, factor.gratisBezorging ? L.gratis : L.geld(factor.bezorgkosten ?? 0), kookbox.gratisBezorging ? L.gratis : L.geld(kookbox.bezorgkosten ?? 0)],
     [rRecepten, `${factor.receptenPerWeek}`, `${kookbox.receptenPerWeek}+`],
     [rGebied, L.heelBelgie, data.kookboxLevergebied],
@@ -131,7 +131,7 @@ export default function FactorVergelijkingPagina({ data, taal = 'nl' }: { data: 
               <div style={{ fontFamily: 'Fraunces, serif', fontSize: 22, fontWeight: 900, marginBottom: 4 }}>{a.naam}</div>
               <div style={{ fontFamily: 'Fraunces, serif', fontSize: 40, fontWeight: 900, color: ac, lineHeight: 1 }}>{a.score.totaal.toFixed(1)}</div>
               <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 12 }}>{L.totaalscore}</div>
-              <div style={{ fontSize: 14, fontWeight: 700, color: ac }}>{L.va} {L.geld(a.prijsPerPortie)}/{L.portie}</div>
+              <div style={{ fontSize: 14, fontWeight: 700, color: ac }}>{L.geld(a.prijsPerPortie)}/{L.portie}</div>
               <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>{a.tagline}</div>
             </div>
           ))}

@@ -35,7 +35,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
       },
       {
         q: 'Quel est le moins cher pour deux personnes ?',
-        a: "HelloFresh avec sa réduction de bienvenue est l'option la moins chère les premières semaines, et il livre partout. Si vous êtes à Bruxelles ou en Flandre, Foodprepper descend plus bas encore sur le prix par portion.",
+        a: "HelloFresh avec sa réduction de bienvenue est l'option la moins chère les premières semaines, et il livre partout. Au tarif normal, HelloFresh, Ekomenu et Marley Spoon reviennent presque au même : 53 à 54 € par semaine pour trois repas, livraison comprise. Ekomenu et Marley Spoon ne livrent toutefois qu'en Flandre et à Bruxelles.",
       },
       {
         q: 'Peut-on mettre en pause ou résilier chaque semaine ?',
@@ -56,7 +56,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
           {
             icon: '💶',
             titel: 'Le prix pour deux',
-            tekst: "Comptez six portions par semaine (2 personnes × 3 repas). Cela monte vite : de 28,50 € chez Foodprepper à 62,27 € chez Foodbag, hors frais de livraison éventuels.",
+            tekst: "Comptez six portions par semaine (2 personnes × 3 repas). Cela monte vite : de 53,49 € chez HelloFresh à 62,27 € chez Foodbag, livraison comprise.",
           },
           {
             icon: '🍽️',
@@ -101,7 +101,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
             badgeTekst: '#92400E',
             tagline: 'Plats belges prêts · livraison gratuite nationale',
             waarom:
-              "Pour les couples qui n'ont pas envie de cuisiner tous les soirs. Foodmaker prépare ses plats à Anvers, avec une collaboration signée Jeroen Meus, et livre gratuitement dans tout le pays sans abonnement. Une trentaine de plats par semaine, dont une gamme entièrement végane.",
+              "Pour les couples qui n'ont pas envie de cuisiner tous les soirs. Foodmaker prépare ses plats à Anvers, avec une collaboration signée Jeroen Meus, et livre dans tout le pays (5,99 €) sans abonnement. Une trentaine de plats par semaine, dont une gamme entièrement végane.",
             deal: 'Aucun code permanent — consultez leur offre de bienvenue actuelle',
           },
         ],
@@ -220,7 +220,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
       },
       {
         q: 'Un box végétal coûte-t-il plus cher ?',
-        a: "Non, plutôt l'inverse. Ekomenu coûte moins par portion que HelloFresh ou Marley Spoon. Le tarif plus élevé de ces derniers s'explique par leur offre plus large, pas par la présence de viande.",
+        a: "Pas forcément. Pour deux personnes et trois repas, Ekomenu coûte 53,50 € par semaine, presque autant que HelloFresh (53,49 €) ou Marley Spoon (53,73 €), livraison comprise.",
       },
     ],
     nietGeschiktAls: [],
@@ -463,7 +463,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
         kop: 'Les autres options pour une famille',
         items: [
           { slug: 'marley-spoon', omschrijving: "Plus de 80 recettes, des box pour 2, 3, 4 ou 6 personnes et une préférence de menu familiale. Mais la livraison s'arrête à la Flandre et à Bruxelles, et les modifications se font au moins une semaine à l'avance." },
-          { slug: 'foodprepper', omschrijving: "Le box à cuisiner le plus rapide : ingrédients préparés, un quart d'heure en cuisine, sans abonnement et au prix par portion le plus bas. Jusqu'à 4 personnes, en Flandre et à Bruxelles uniquement." },
+          { slug: 'foodprepper', omschrijving: "Le box à cuisiner le plus rapide : ingrédients préparés, un quart d'heure en cuisine, sans abonnement, livraison gratuite. Jusqu'à 4 personnes, en Flandre et à Bruxelles uniquement." },
           { slug: 'ekomenu', omschrijving: "100 % bio et jusqu'à 4 personnes. Une option pour les familles qui veulent manger bio, avec livraison en Flandre et à Bruxelles uniquement." },
         ],
       },
@@ -551,7 +551,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
       },
       {
         q: 'Un box végétarien est-il moins cher ?',
-        a: "Pas nécessairement. Le prix par portion dépend surtout du fournisseur et non de la présence de viande. Ekomenu, 100 % bio, est moins cher par portion que plusieurs box classiques.",
+        a: "Pas nécessairement. Le prix par portion dépend surtout du fournisseur et non de la présence de viande. Ekomenu, 100 % bio, coûte à peu près autant que HelloFresh au tarif normal.",
       },
     ],
     nietGeschiktAls: [
@@ -562,7 +562,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
 
   budget: {
     uitlegParagraphs: [
-      "Le box repas le moins cher n'est pas toujours la meilleure affaire. <a href=\"/fr/fournisseur/factor\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">Factor</a> attire avec 5,27 € la portion dans votre première box, mais ensuite vous payez dès 8,79 € la portion plus 5,99 € de livraison : pour deux personnes, environ 59 € par semaine. <a href=\"/fr/fournisseur/hellofresh\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">HelloFresh</a> semble plus cher à première vue (7,92 €/portion), mais avec jusqu'à 70 € de réduction de bienvenue et la première livraison offerte, c'est souvent le choix le plus avantageux les premières semaines. Ensuite, HelloFresh facture aussi 5,99 € de livraison par box. Les deux livrent en Wallonie. <a href=\"/fr/fournisseur/foodprepper\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">Foodprepper</a> est une option intermédiaire sans abonnement (45 € de réduction de bienvenue), mais uniquement en Flandre et à Bruxelles.",
+      "Le box repas le moins cher n'est pas toujours la meilleure affaire. <a href=\"/fr/fournisseur/factor\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">Factor</a> attire avec 5,27 € la portion dans votre première box, mais ensuite, pour 6 repas, vous payez 9,99 € la portion plus 5,99 € de livraison : pour deux personnes, environ 66 € par semaine. <a href=\"/fr/fournisseur/hellofresh\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">HelloFresh</a> coûte 53,49 € par semaine au tarif normal (6 portions à 7,92 € plus 5,99 € de livraison) : c'est le box à cuisiner le moins cher qui livre en Wallonie. Avec jusqu'à 70 € de réduction de bienvenue et la première livraison offerte, c'est aussi le choix le plus avantageux les premières semaines. Les deux livrent en Wallonie. <a href=\"/fr/fournisseur/foodprepper\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">Foodprepper</a> est une option intermédiaire sans abonnement (58,00 € par semaine, 45 € de réduction de bienvenue), mais uniquement en Flandre et à Bruxelles.",
       "Calculez toujours le vrai montant par semaine : prix par portion × nombre de portions + livraison − réduction de bienvenue. Un prix par portion bas avec une livraison chère peut revenir plus cher qu'un box « plus cher » avec livraison gratuite et une belle réduction de bienvenue. Notre <a href=\"/fr/guide/goedkoopste-maaltijdbox-belgie\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">guide du box repas le moins cher</a> détaille le calcul par fournisseur.",
     ],
     titel: 'Petit budget',
@@ -570,7 +570,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
     intro:
       "Le prix par portion est trompeur. Ce qui compte, c'est le total par semaine, frais de livraison compris — et le fait que le fournisseur livre bien chez vous.",
     uitleg:
-      "Un box qui affiche le prix par portion le plus bas n'est pas forcément le moins cher : les frais de livraison changent le calcul, et certains fournisseurs imposent un minimum de commande. Nous comparons le coût réel par semaine pour deux personnes et trois repas. Attention : le fournisseur le moins cher au prix par portion, Foodprepper, ne livre pas en Wallonie.",
+      "Un box qui affiche le prix par portion le plus bas n'est pas forcément le moins cher : les frais de livraison changent le calcul, et certains fournisseurs imposent un minimum de commande. Nous comparons le coût réel par semaine pour deux personnes et trois repas. Attention : Ekomenu, Marley Spoon et Foodprepper ne livrent pas en Wallonie.",
     seoTitel: 'Box repas pas cher en Belgique 2026 — prix réel par semaine',
     seoDesc:
       "Quel est le box repas le moins cher en Belgique ? Prix par semaine réel, frais de livraison inclus, et qui livre en Wallonie.",
@@ -578,11 +578,11 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
     faq: [
       {
         q: 'Quel est le box le moins cher qui livre en Wallonie ?',
-        a: "HelloFresh, surtout avec la réduction de bienvenue sur les trois premières box et la première livraison offerte. Factor a un prix par portion plus bas mais facture 5,99 € de livraison, ce qui rapproche les deux.",
+        a: "HelloFresh, surtout avec la réduction de bienvenue sur les trois premières box et la première livraison offerte. Au tarif normal, vous payez 53,49 € par semaine pour deux personnes et trois repas, livraison comprise, contre 62,27 € chez Foodbag et 65,93 € chez Factor. Si vous ne voulez pas cuisiner, Foodmaker (environ 53,39 €) est le moins cher.",
       },
       {
         q: 'Faut-il compter les frais de livraison ?',
-        a: "Oui, toujours. Factor facture 5,99 € par livraison, Marley Spoon 6,99 €, Crowd Cooks 4,90 € et HelloFresh 5,99 € à partir de la deuxième box. Sur une commande hebdomadaire, cela représente plus de 250 € par an. Foodbag, Foodmaker et Foodprepper livrent gratuitement.",
+        a: "Oui, toujours. Factor et Foodmaker facturent 5,99 € par livraison, Marley Spoon 6,99 €, Crowd Cooks 4,90 € et HelloFresh 5,99 € à partir de la deuxième box. Sur une commande hebdomadaire, cela représente plus de 250 € par an. Foodbag et Foodprepper livrent gratuitement.",
       },
       {
         q: 'Un box repas est-il moins cher que les courses ?',
@@ -684,9 +684,9 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
         type: 'overigeAanbieders',
         kop: 'Les autres options pour une personne',
         items: [
-          { slug: 'foodmaker', omschrijving: "Plats belges prêts, sans abonnement et livrés gratuitement dans tout le pays. Une alternative à Factor si vous ne voulez pas vous engager." },
+          { slug: 'foodmaker', omschrijving: "Plats belges prêts, le plus souvent à 7,90 €, sans abonnement et livrés dans tout le pays (5,99 €). Une alternative à Factor si vous ne voulez pas vous engager." },
           { slug: 'marley-spoon', omschrijving: "Une formule séparée pour une personne, avec des recettes très rapides et des options prêtes. Livraison en Flandre et à Bruxelles uniquement ; les modifications se font au moins une semaine à l'avance." },
-          { slug: 'foodprepper', omschrijving: "Prêt en 15 minutes grâce aux ingrédients préparés, sans abonnement et au prix par portion le plus bas. Flandre et Bruxelles uniquement." },
+          { slug: 'foodprepper', omschrijving: "Prêt en 15 minutes grâce aux ingrédients préparés, sans abonnement et livrés gratuitement. Flandre et Bruxelles uniquement." },
         ],
       },
       {
@@ -720,7 +720,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
             scenario: 'Vous ne voulez pas cuisiner',
             aanbeveling: 'Factor ou Foodmaker',
             slug: 'factor',
-            uitleg: "Des portions prêtes à réchauffer, livrées partout. Factor a la plus grosse réduction de bienvenue ; Foodmaker fonctionne sans abonnement et livre gratuitement.",
+            uitleg: "Des portions prêtes à réchauffer, livrées partout. Factor a la plus grosse réduction de bienvenue ; Foodmaker fonctionne sans abonnement et coûte moins cher par portion.",
             achtergrond: '#FEF3C7',
             rand: '#FDE68A',
           },
@@ -748,7 +748,7 @@ export const situatiesFr: Record<string, Partial<Situatie>> = {
 
   bio: {
     uitlegParagraphs: [
-      "Pour manger vraiment bio, <a href=\"/fr/fournisseur/ekomenu\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">Ekomenu</a> est le meilleur choix de notre comparatif : c'est le seul box qui travaille uniquement avec des ingrédients biologiques, et chaque commande affiche votre empreinte CO2. Avec plus de 35 plats par semaine, dont une grande partie végétarienne, mais aussi du poisson et de la viande, c'est un box complet. Détail étonnant : Ekomenu coûte à partir de 6,42 € par portion, moins que HelloFresh (7,92 €) ou Marley Spoon (7,79 €). Attention : Ekomenu ne livre pas en Wallonie.",
+      "Pour manger vraiment bio, <a href=\"/fr/fournisseur/ekomenu\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">Ekomenu</a> est le meilleur choix de notre comparatif : c'est le seul box qui travaille uniquement avec des ingrédients biologiques, et chaque commande affiche votre empreinte CO2. Avec plus de 35 plats par semaine, dont une grande partie végétarienne, mais aussi du poisson et de la viande, c'est un box complet. Détail étonnant : pour deux personnes et trois repas, Ekomenu revient à 53,50 € par semaine, autant que chez HelloFresh au tarif normal (53,49 €, livraison comprise). Attention : Ekomenu ne livre pas en Wallonie.",
       "<a href=\"/fr/fournisseur/foodbag\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">Foodbag</a> est la meilleure alternative si vous mangez aussi de la viande ou si vous habitez en Wallonie. Foodbag n'est pas certifié bio, mais travaille avec des fermes belges et ses propres livreurs : une chaîne plus courte et des ingrédients frais. Pour manger de façon consciente sans aller jusqu'au bio strict, c'est un bon compromis. Voir la différence en détail dans notre <a href=\"/fr/comparatif/hellofresh-vs-ekomenu\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">comparatif avec Ekomenu</a>.",
       "D'autres acteurs belges, plus petits, proposent aussi du bio. eFarmz travaille avec des produits bio et belges, livre dans toute la Belgique et au Luxembourg — donc aussi en Wallonie — avec ou sans abonnement. Little Green Box est une coopérative aux produits bio et locaux.",
     ],

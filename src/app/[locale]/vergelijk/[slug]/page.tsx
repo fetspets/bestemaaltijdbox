@@ -68,7 +68,7 @@ const categorieValueMap = (slug: string, cat: string, taal: Locale) => {
   const a = aanbiederVoor(slug, taal);
   if (!a) return '—';
   switch (cat) {
-    case 'prijs': return taal === 'fr' ? `dès ${a.prijsPerPortie.toFixed(2).replace('.', ',')} €/portion` : `v.a. €${a.prijsPerPortie.toFixed(2)}/portie`;
+    case 'prijs': return taal === 'fr' ? `${a.prijsPerPortie.toFixed(2).replace('.', ',')} €/portion` : `€${a.prijsPerPortie.toFixed(2).replace('.', ',')}/portie`;
     case 'smaak': return `${a.score.smaak}/10`;
     case 'variatie': return taal === 'fr' ? `${a.receptenPerWeek}+ recettes/semaine` : `${a.receptenPerWeek}+ recepten/week`;
     case 'flexibiliteit': return `${a.score.flexibiliteit}/10`;
@@ -184,7 +184,7 @@ export default async function VergelijkingPagina({ params }: { params: Promise<{
               <div style={{ fontFamily: 'Fraunces, serif', fontSize: 22, fontWeight: 900, marginBottom: 4 }}>{a.naam}</div>
               <div style={{ fontFamily: 'Fraunces, serif', fontSize: 40, fontWeight: 900, color: accentColors[a.slug], lineHeight: 1 }}>{a.score.totaal.toFixed(1)}</div>
               <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 12 }}>{fr ? '/10 note globale' : '/10 totaalscore'}</div>
-              <div style={{ fontSize: 14, fontWeight: 700, color: accentColors[a.slug] }}>{fr ? `dès ${a.prijsPerPortie.toFixed(2).replace('.', ',')} €/portion` : `v.a. €${a.prijsPerPortie.toFixed(2)}/portie`}</div>
+              <div style={{ fontSize: 14, fontWeight: 700, color: accentColors[a.slug] }}>{fr ? `${a.prijsPerPortie.toFixed(2).replace('.', ',')} €/portion` : `€${a.prijsPerPortie.toFixed(2).replace('.', ',')}/portie`}</div>
               <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>{a.tagline}</div>
             </div>
           ))}

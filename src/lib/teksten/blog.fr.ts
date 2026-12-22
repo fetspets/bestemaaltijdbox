@@ -27,7 +27,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         rand: '#86EFAC',
         regels: [
           { label: 'Factor :', tekst: "plats prêts à réchauffer 2 à 3 minutes. De 11,49 € par repas pour 4 repas par semaine à 8,79 € dès 12 repas, plus 5,99 € de livraison. Livre dans toute la Belgique. Les nouveaux clients reçoivent via notre lien jusqu'à 40 % de réduction sur la première box." },
-          { label: 'Foodprepper :', tekst: "ingrédients préparés, prêt en 15 minutes maximum. À partir de 4,75 € la portion, livraison gratuite, sans abonnement, commande minimum 55 €. Uniquement en Flandre et à Bruxelles." },
+          { label: 'Foodprepper :', tekst: "ingrédients préparés, prêt en 15 minutes maximum. Environ 9,67 € la portion, livraison gratuite, sans abonnement, commande minimum 55 €. Uniquement en Flandre et à Bruxelles." },
           { label: 'HelloFresh :', tekst: "plus de 80 recettes par semaine, aussi pour 1 personne. Livre dans toute la Belgique. Les nouveaux clients reçoivent via notre lien jusqu'à 70 € de réduction, répartis sur les 3 premières box." },
         ],
       },
@@ -39,7 +39,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       { type: 'p', text: "Factor livre dans toute la Belgique, Wallonie comprise, et devient moins cher par repas quand vous en prenez plus. Pour 4 repas par semaine, vous payez 45,96 € plus 5,99 € de livraison. Il vous faut par contre un frigo avec de la place pour une semaine de repas." },
       { type: 'cta', tekst: 'Voir les plats de Factor', slug: 'factor' },
       { type: 'h2', text: 'Approche 2 : cuisiner en 15 minutes avec Foodprepper' },
-      { type: 'p', text: "Vous voulez cuisiner frais, mais sans couper ni peser ? Chez Foodprepper, les ingrédients sont déjà préparés et votre repas est prêt en 15 minutes maximum. C'est la box la moins chère par portion de notre comparatif, à partir de 4,75 €, avec livraison gratuite." },
+      { type: 'p', text: "Vous voulez cuisiner frais, mais sans couper ni peser ? Chez Foodprepper, les ingrédients sont déjà préparés et votre repas est prêt en 15 minutes maximum. Pour 3 dîners pour 2 personnes, comptez 58,00 €, soit environ 9,67 € la portion, livraison gratuite." },
       { type: 'p', text: "Pas d'abonnement : vous commandez quand vous voulez. Attention à la commande minimum de 55 € : seul, vous ne l'atteignez pas chaque semaine, alors commandez avec vos colocataires. Les nouveaux clients reçoivent 45 € de réduction, répartis sur les 3 premières commandes. Attention : Foodprepper livre uniquement en Flandre et à Bruxelles, pas en Wallonie." },
       { type: 'cta', tekst: 'Voir le menu Foodprepper', slug: 'foodprepper' },
       { type: 'h2', text: 'Approche 3 : cuisiner normalement avec HelloFresh' },
@@ -64,7 +64,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
     ],
     faqKop: 'Questions fréquentes sur les box repas pour étudiants',
     faq: [
-      { q: 'Quelle est la box repas la moins chère pour un étudiant ?', a: "Par portion, Foodprepper est le moins cher, à partir de 4,75 € avec livraison gratuite, mais avec une commande minimum de 55 € et uniquement en Flandre et à Bruxelles. En Wallonie, regardez HelloFresh pour cuisiner ou Factor pour réchauffer, avec leurs réductions de bienvenue." },
+      { q: 'Quelle est la box repas la moins chère pour un étudiant ?', a: "Avec la réduction de bienvenue, c'est HelloFresh, surtout si vous partagez une box pour 2 avec un colocataire : au tarif normal, la portion revient alors à 7,92 €, contre 14,17 € si vous commandez seul. Pour ne pas cuisiner, Factor coûte 11,49 € par repas pour 4 repas. Les deux livrent aussi en Wallonie." },
       { q: 'Puis-je me faire livrer une box repas au kot ?', a: "Oui, indiquez simplement l'adresse de votre kot. Veillez à ce que quelqu'un puisse réceptionner la box ou qu'il y ait un endroit sûr, car le sac isotherme ne garde les ingrédients au frais que pendant un temps limité." },
       { q: 'Puis-je arrêter juste après les examens ?', a: "Oui. Factor et HelloFresh se mettent en pause ou se résilient chaque semaine via votre compte, avant la date limite de la livraison suivante. Foodprepper n'a pas d'abonnement, il n'y a donc rien à résilier." },
       { q: 'Quelle box repas demande le moins de temps ?', a: "Factor, car vous réchauffez les plats 2 à 3 minutes. Si vous voulez cuisiner, Foodprepper est le plus rapide : prêt en 15 minutes maximum, mais uniquement en Flandre et à Bruxelles." },
@@ -723,7 +723,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
               foodbag: 'Ingrédients belges, livraison gratuite, même sans abonnement',
               factor: 'Ne pas cuisiner : plats prêts à réchauffer',
               'marley-spoon': 'Recettes de chef plus élaborées',
-              foodprepper: 'Prix par portion le plus bas, prêt en 15 minutes',
+              foodprepper: 'Prêt en 15 minutes, sans abonnement',
               ekomenu: '100 % bio',
             },
           },
@@ -782,8 +782,8 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'overigeAanbieders',
         kop: 'Deux autres alternatives',
         items: [
-          { slug: 'foodprepper', omschrijving: "L'alternative la moins chère : le prix par portion le plus bas, la livraison gratuite et aucun abonnement obligatoire. Grâce aux ingrédients préparés, un quart d'heure en cuisine suffit. Flandre et Bruxelles uniquement." },
-          { slug: 'ekomenu', omschrijving: "Pour manger bio : Ekomenu est 100 % bio et livre gratuitement. Le menu propose aussi du poisson et de la viande. Flandre et Bruxelles uniquement." },
+          { slug: 'foodprepper', omschrijving: "L'alternative la plus rapide, avec livraison gratuite et sans abonnement obligatoire. Grâce aux ingrédients préparés, un quart d'heure en cuisine suffit. Flandre et Bruxelles uniquement." },
+          { slug: 'ekomenu', omschrijving: "Pour manger bio : Ekomenu est 100 % bio et coûte autant que HelloFresh au tarif normal. Le menu propose aussi du poisson et de la viande. Flandre et Bruxelles uniquement." },
         ],
       },
       {
@@ -800,9 +800,9 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
           },
           {
             scenario: 'HelloFresh est trop cher après la réduction',
-            aanbeveling: 'Foodbag ou Foodprepper',
+            aanbeveling: 'Foodbag ou Marley Spoon',
             slug: 'foodbag',
-            uitleg: "Foodbag livre gratuitement dans tout le pays. À Bruxelles et en Flandre, Foodprepper a le prix par portion le plus bas.",
+            uitleg: "Foodbag coûte plus cher au tarif normal, mais offre 60 € aux nouveaux clients et livre gratuitement dans tout le pays. À Bruxelles et en Flandre, Marley Spoon offre jusqu'à 100 € aux nouveaux clients, répartis sur 12 box.",
             achtergrond: '#DBEAFE',
             rand: '#BFDBFE',
           },
@@ -828,7 +828,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       },
     ],
     faq: [
-      { q: "Quelle est l'alternative la moins chère à HelloFresh ?", a: "Foodprepper a le prix par portion le plus bas et livre gratuitement, mais seulement en Flandre et à Bruxelles. En Wallonie, Foodbag est une bonne alternative : aucun frais de livraison dans tout le pays." },
+      { q: "Quelle est l'alternative la moins chère à HelloFresh ?", a: "Nous n'avons trouvé aucun box à cuisiner nettement moins cher que HelloFresh au tarif normal (53,49 € par semaine pour 2 personnes et 3 repas). Ekomenu (53,50 €) et Marley Spoon (53,73 €) coûtent presque autant, mais ne livrent qu'en Flandre et à Bruxelles. En Wallonie, Foodbag revient à 62,27 €. Pour payer moins, profitez de la réduction de bienvenue d'un autre fournisseur." },
       { q: 'Foodbag est-il moins cher que HelloFresh ?', a: "Non. Pour 2 personnes et 3 plats, vous payez environ 62,27 € par semaine chez Foodbag (10,38 € la portion, livraison gratuite), contre environ 53,50 € chez HelloFresh, livraison de 5,99 € comprise. Foodbag est plus cher, mais travaille avec des ingrédients locaux et de saison et se commande aussi sans abonnement." },
       { q: 'Quel box ressemble le plus à HelloFresh ?', a: "Marley Spoon fonctionne presque de la même façon : plus de 80 recettes au choix chaque semaine et un abonnement que l'on peut mettre en pause. Les recettes sont plus élaborées, et Marley Spoon ne livre qu'en Flandre et à Bruxelles." },
       { q: 'Factor appartient-il à HelloFresh ?', a: "Oui, Factor fait partie du même groupe que HelloFresh. La grande différence : Factor livre des plats prêts à réchauffer, HelloFresh des ingrédients à cuisiner." },
@@ -881,7 +881,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         ],
       },
       { type: 'h2', text: 'Moins cher que HelloFresh ?' },
-      { type: 'p', html: true, text: "Si HelloFresh vous semble trop cher après la réduction, À Bruxelles et en Flandre, Foodprepper a le prix par portion le plus bas. Foodbag est plus cher, mais livre gratuitement dans toute la Belgique, Wallonie comprise, même sans abonnement. Toutes les options sont dans notre <a href=\"/fr/blog/hellofresh-alternatieven-belgie\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">comparatif des alternatives à HelloFresh</a>. Pour cuisiner au plus bas prix avec une recette, les <a href=\"/fr/blog/maaltijdbox-supermarkt-belgie\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">kits repas du supermarché</a> sont une option." },
+      { type: 'p', html: true, text: "Si HelloFresh vous semble trop cher après la réduction, regardez d'abord la réduction de bienvenue d'un autre fournisseur : Foodbag offre 60 € sur trois commandes, dans toute la Belgique et même sans abonnement. Au tarif normal, nous n'avons trouvé aucun box à cuisiner nettement moins cher que HelloFresh. Toutes les options sont dans notre <a href=\"/fr/blog/hellofresh-alternatieven-belgie\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">comparatif des alternatives à HelloFresh</a>. Pour cuisiner au plus bas prix avec une recette, les <a href=\"/fr/blog/maaltijdbox-supermarkt-belgie\" style=\"color:#1B4332;font-weight:600;text-decoration:underline\">kits repas du supermarché</a> sont une option." },
       {
         type: 'slotCta',
         kop: 'Testez-le vous-même, sans risque',
@@ -925,7 +925,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       {
         type: 'ul',
         items: [
-          "Prix : un kit coûte 5 à 7 € pour 2 à 4 personnes, mais sans viande ni poisson. Un box repas coûte de 4,75 à environ 9 € par portion, tout compris.",
+          "Prix : un kit coûte 5 à 7 € pour 2 à 4 personnes, mais sans viande ni poisson. Pour deux personnes, un box repas coûte environ 8 à 10 € par portion, tout compris.",
           "Contenu : un kit, c'est un plat. Un box repas livre tous les ingrédients pour au moins trois plats, dosés par personne.",
           "Facilité : avec un kit, vous allez toujours au magasin et achetez le reste. Un box repas est livré chez vous.",
           "Choix : au supermarché, vous prenez ce qu'il y a ce jour-là. Chez HelloFresh, vous choisissez chaque semaine parmi plus de 80 recettes, chez Foodbag parmi une quarantaine.",
@@ -1246,7 +1246,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         alternatief: {
           inleiding: 'Vous cherchez le prix le plus bas et habitez en Flandre ou à Bruxelles ? →',
           slug: 'foodprepper',
-          label: 'Foodprepper : à partir de 4,75 €/portion',
+          label: 'Foodprepper : environ 9,67 €/portion',
         },
       },
       {
@@ -1297,7 +1297,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
             badgeTekst: '#92400E',
             tagline: 'Recettes Jeroen Meus · réchauffer, pas cuisiner',
             waarom:
-              "Foodmaker est un service anversois de plats préparés, avec une collaboration signée Jeroen Meus. Vous réchauffez en quelques minutes, sans cuisiner. Aucun abonnement obligatoire, une trentaine de plats par semaine, une gamme entièrement végane et une livraison gratuite dans toute la Belgique. Commande minimum : 39,90 €.",
+              "Foodmaker est un service anversois de plats préparés, avec une collaboration signée Jeroen Meus. Vous réchauffez en quelques minutes, sans cuisiner. Aucun abonnement obligatoire, une trentaine de plats par semaine, une gamme entièrement végane et une livraison dans toute la Belgique (5,99 €). La plupart des plats coûtent 7,90 € ; commande minimum : 39 €.",
             deal: "Aucun code permanent — consultez leur offre de bienvenue actuelle",
           },
           {
@@ -1340,7 +1340,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
             aanbeveling: 'Foodmaker',
             slug: 'foodmaker',
             uitleg:
-              "Recettes Jeroen Meus préparées à Anvers, prêtes en quelques minutes. Aucun abonnement, livraison gratuite dans tout le pays. Commande minimum de 39,90 €.",
+              "Recettes Jeroen Meus préparées à Anvers, prêtes en quelques minutes. Aucun abonnement, le plus souvent 7,90 € le plat, livraison dans tout le pays pour 5,99 €. Commande minimum de 39 €.",
             achtergrond: '#FFF7ED',
             rand: '#FED7AA',
           },
@@ -1362,7 +1362,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       },
       {
         q: 'Quel est le box sans abonnement le moins cher ?',
-        a: "Foodprepper, à partir de 4,75 € la portion avec livraison gratuite — mais uniquement en Flandre et à Bruxelles. En Wallonie, Foodbag livre aussi sans abonnement, à 10,38 € la portion (2 personnes), avec 60 € de réduction via notre lien.",
+        a: "Pour cuisiner, Foodprepper : environ 9,67 € la portion avec livraison gratuite, mais uniquement en Flandre et à Bruxelles. Pour ne pas cuisiner, Foodmaker, partout en Belgique : le plus souvent 7,90 € le plat, plus 5,99 € de livraison. En Wallonie, Foodbag livre aussi sans abonnement, à 10,38 € la portion (2 personnes), avec 60 € de réduction via notre lien.",
       },
     ],
   },
@@ -1395,9 +1395,9 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         items: [
           'HelloFresh : à partir de 7,92 € la portion, livraison 5,99 € (première box offerte), livre dans tout le pays',
           'Foodbag : 10,38 € la portion (2 personnes), ingrédients belges en filière courte, livre aussi en Wallonie',
-          'Ekomenu : à partir de 6,42 €, entièrement bio — mais pas de livraison en Wallonie',
-          'Foodprepper : à partir de 4,75 €, le prix le plus bas — Flandre et Bruxelles uniquement',
-          'Factor : dès 8,79 € (première box dès 5,27 €), plats prêts, + 5,99 € de livraison, couvre tout le pays',
+          'Ekomenu : 8,92 € pour 2 personnes et 3 plats, entièrement bio — mais pas de livraison en Wallonie',
+          'Foodprepper : environ 9,67 €, prêt en 15 minutes — Flandre et Bruxelles uniquement',
+          'Factor : 9,99 € pour 6 repas (première box dès 5,27 €), plats prêts, + 5,99 € de livraison, couvre tout le pays',
         ],
       },
       { type: 'h2', text: 'Quand cuisiner soi-même revient moins cher' },
@@ -1441,7 +1441,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       },
       {
         q: 'Quel box est le moins cher en Wallonie ?',
-        a: "HelloFresh, avec la première livraison offerte et une réduction de bienvenue allant jusqu'à 70 €. Foodprepper est moins cher par portion mais ne livre pas au sud du pays.",
+        a: "HelloFresh, avec la première livraison offerte et une réduction de bienvenue allant jusqu'à 70 €. Au tarif normal, comptez 53,49 € par semaine pour deux personnes et trois repas, livraison comprise.",
       },
     ],
   },
@@ -1647,8 +1647,8 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'ul',
         items: [
           'Prix par semaine = portions × prix par portion + frais de livraison',
-          'Factor facture 5,99 € par livraison, Marley Spoon 6,99 €, Crowd Cooks 4,90 €, HelloFresh 5,99 € à partir de la deuxième box',
-          'Foodbag, Foodmaker, Ekomenu et Foodprepper livrent gratuitement',
+          'Factor et Foodmaker facturent 5,99 € par livraison, Marley Spoon 6,99 €, Crowd Cooks 4,90 €, HelloFresh 5,99 € à partir de la deuxième box',
+          'Foodbag et Foodprepper livrent gratuitement ; Ekomenu facture 1,00 € de frais de commande',
           'La réduction de bienvenue couvre 3 à 5 box selon le fournisseur',
         ],
       },
@@ -1713,7 +1713,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       { type: 'h2', text: 'Combien coûte Factor réellement ?' },
       {
         type: 'p',
-        text: "Votre première box coûte dès 5,27 € la portion, mais c'est un prix de bienvenue : ensuite, vous payez dès 8,79 € la portion (box de 14 repas). Comptez aussi les 5,99 € de livraison par commande. Pour deux personnes et trois repas par semaine, vous arrivez à au moins 58,73 € par semaine.",
+        text: "Votre première box coûte dès 5,27 € la portion, mais c'est un prix de bienvenue : ensuite, vous payez 9,99 € la portion pour 6 repas, et 8,79 € dès 14 repas. Comptez aussi les 5,99 € de livraison par commande. Pour deux personnes et trois repas par semaine, vous arrivez à 65,93 € par semaine.",
       },
       { type: 'h2', text: 'À qui Factor convient-il ?' },
       {
@@ -1738,7 +1738,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       },
       {
         q: 'Combien coûte Factor par semaine ?',
-        a: "Dès 5,27 € la portion dans votre première box, puis dès 8,79 €, plus 5,99 € de livraison par commande. Pour deux personnes et trois repas, comptez au moins 58,73 € par semaine au tarif standard.",
+        a: "Dès 5,27 € la portion dans votre première box, puis 9,99 € pour 6 repas (8,79 € dès 14), plus 5,99 € de livraison par commande. Pour deux personnes et trois repas, comptez 65,93 € par semaine au tarif standard.",
       },
     ],
   },
@@ -1771,13 +1771,13 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         items: [
           'Factor : le plus grand choix et plusieurs styles diététiques, livraison dans tout le pays, + 5,99 € par livraison',
           'Crowd Cooks : plats belges, portions de plus de 450 g, livraison à Bruxelles, Liège, Charleroi, Namur et en Brabant wallon, + 4,90 €',
-          'Foodmaker : qualité artisanale anversoise avec Jeroen Meus, livraison gratuite nationale, minimum de commande 39,90 €',
+          'Foodmaker : qualité artisanale anversoise avec Jeroen Meus, le plus souvent 7,90 € le plat, livraison nationale à 5,99 €, commande dès 39 €',
         ],
       },
       { type: 'h2', text: 'Combien ça coûte ?' },
       {
         type: 'p',
-        text: "Le prix par portion se situe dans la gamme premium propre au prêt-à-réchauffer. Factor démarre à 5,27 € la portion dans la première box, puis coûte dès 8,79 €, plus 5,99 € de livraison. Crowd Cooks est plus cher par portion avec des frais de livraison plus faibles. Foodmaker livre gratuitement mais impose un minimum de 39,90 €.",
+        text: "Le prix par portion se situe dans la gamme premium propre au prêt-à-réchauffer. Factor démarre à 5,27 € la portion dans la première box, puis coûte 9,99 € pour 6 repas, plus 5,99 € de livraison. Crowd Cooks est plus cher (11,65 € pour 6 repas) avec des frais de livraison plus faibles (4,90 €). Chez Foodmaker, la plupart des plats coûtent 7,90 €, plus 5,99 € de livraison, avec un minimum de 39 €. Pour 6 repas, Foodmaker est donc le moins cher (environ 53,39 €), devant Factor (65,93 €) et Crowd Cooks (74,80 €).",
       },
       { type: 'h2', text: 'À qui cela convient-il ?' },
       {
@@ -1787,7 +1787,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       { type: 'h2', text: 'Lequel choisir ?' },
       {
         type: 'p',
-        text: "Vous cherchez le plus grand choix et des styles diététiques marqués (high-protein, calories contrôlées) ? Factor est le plus solide, et il livre partout. Vous voulez du belge avec de grosses portions ? Crowd Cooks, à condition que votre code postal soit couvert. Vous ne voulez aucun abonnement et une livraison gratuite ? Foodmaker.",
+        text: "Vous cherchez le plus grand choix et des styles diététiques marqués (high-protein, calories contrôlées) ? Factor est le plus solide, et il livre partout. Vous voulez du belge avec de grosses portions ? Crowd Cooks, à condition que votre code postal soit couvert. Vous cherchez le prix le plus bas, sans abonnement ? Foodmaker.",
       },
     ],
     faq: [
@@ -1880,7 +1880,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       { type: 'p', text: "GTA 6 sort le 19 novembre 2026. Pour beaucoup de joueurs, c'est une longue soirée (ou nuit) devant l'écran, seul ou entre amis. Cuisiner n'y a pas vraiment sa place, et commander une pizza chaque soir revient vite cher. Un box repas est un bon compromis : vous mangez chaud et varié sans lâcher la manette trop longtemps." },
       { type: 'p', text: "Il existe deux formules. Les plats préparés arrivent entièrement cuisinés : il suffit de les réchauffer. Le box à cuisiner contient les ingrédients et la recette. Pour une soirée gaming, le plat préparé est le plus simple, mais un box à cuisiner rapide coûte moins cher par portion." },
       { type: 'h2', text: 'Plats préparés : réchauffer et reprendre la partie' },
-      { type: 'p', html: true, text: 'Si vous ne voulez vraiment pas cuisiner, trois services existent en Belgique. <a href="/fr/fournisseur/factor" style="color:#1B4332;font-weight:600">Factor</a> affiche le prix par portion le plus bas et livre dans tout le pays. <a href="/fr/fournisseur/foodmaker" style="color:#1B4332;font-weight:600">Foodmaker</a> fonctionne sans abonnement et livre aussi partout en Belgique. <a href="/fr/fournisseur/crowd-cooks" style="color:#1B4332;font-weight:600">Crowd Cooks</a> mise sur de grandes portions, mais ne livre pas partout : vérifiez votre code postal.' },
+      { type: 'p', html: true, text: 'Si vous ne voulez vraiment pas cuisiner, trois services existent en Belgique. <a href="/fr/fournisseur/factor" style="color:#1B4332;font-weight:600">Factor</a> offre le plus grand choix et livre dans tout le pays. <a href="/fr/fournisseur/foodmaker" style="color:#1B4332;font-weight:600">Foodmaker</a> affiche le prix le plus bas (le plus souvent 7,90 € le plat), fonctionne sans abonnement et livre aussi partout en Belgique. <a href="/fr/fournisseur/crowd-cooks" style="color:#1B4332;font-weight:600">Crowd Cooks</a> mise sur de grandes portions, mais ne livre pas partout : vérifiez votre code postal.' },
       {
         type: 'tabel',
         kop: 'Plats préparés comparés',
@@ -1895,7 +1895,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       },
       { type: 'cta', tekst: 'Voir Factor', slug: 'factor' },
       { type: 'h2', text: 'Cuisiner vite : prêt pour la prochaine mission' },
-      { type: 'p', html: true, text: 'Si un quart d\'heure en cuisine ne vous dérange pas, un box à cuisiner revient moins cher. En Wallonie, <a href="/fr/fournisseur/hellofresh" style="color:#1B4332;font-weight:600">HelloFresh</a> est l\'option la plus pratique : plus de 80 recettes par semaine, dont vous choisissez les plus rapides. <a href="/fr/fournisseur/foodprepper" style="color:#1B4332;font-weight:600">Foodprepper</a> est prêt en environ 15 minutes, mais ne livre qu\'en Flandre et à Bruxelles.' },
+      { type: 'p', html: true, text: 'Si un quart d\'heure en cuisine ne vous dérange pas, un box à cuisiner vous laisse plus de choix. En Wallonie, <a href="/fr/fournisseur/hellofresh" style="color:#1B4332;font-weight:600">HelloFresh</a> est l\'option la plus pratique : plus de 80 recettes par semaine, dont vous choisissez les plus rapides. <a href="/fr/fournisseur/foodprepper" style="color:#1B4332;font-weight:600">Foodprepper</a> est prêt en environ 15 minutes, mais ne livre qu\'en Flandre et à Bruxelles.' },
       {
         type: 'tabel',
         kop: 'Box à cuisiner rapides comparés',
@@ -1918,14 +1918,14 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         "Pensez à mettre votre abonnement en pause après la sortie si vous voulez recuisiner vous-même. C'est possible chaque semaine chez la plupart des fournisseurs.",
       ]},
       { type: 'h2', text: 'Lequel choisir ?' },
-      { type: 'p', text: "Pour ne pas cuisiner du tout, prenez des plats préparés : Factor pour le prix par portion le plus bas, Foodmaker si vous ne voulez pas d'abonnement, Crowd Cooks pour les grandes portions si votre commune est desservie. Si vous cuisinez vite, HelloFresh est le meilleur choix en Wallonie, et Foodprepper le plus rapide en Flandre et à Bruxelles." },
+      { type: 'p', text: "Pour ne pas cuisiner du tout, prenez des plats préparés : Foodmaker pour le prix le plus bas ou si vous ne voulez pas d'abonnement, Factor pour des plats riches en protéines ou à calories contrôlées, Crowd Cooks pour les grandes portions si votre commune est desservie. Si vous cuisinez vite, HelloFresh est le meilleur choix en Wallonie, et Foodprepper le plus rapide en Flandre et à Bruxelles." },
       { type: 'p', html: true, text: 'Consultez les offres de bienvenue actuelles sur notre <a href="/fr/codes-promo" style="color:#1B4332;font-weight:600">page des codes promo</a>. Nous recevons une petite commission via les liens de cette page, sans surcoût pour vous.' },
     ],
     faqKop: 'Questions fréquentes sur les repas pendant le gaming',
     faq: [
       { q: 'Quand sort GTA 6 ?', a: "GTA 6 sort le 19 novembre 2026. Pour avoir vos repas prêts le jour J, commandez quelques jours à l'avance : la plupart des fournisseurs ont une date limite de commande." },
       { q: 'Quel est le repas le plus simple pendant une session de jeu ?', a: "Un plat préparé à réchauffer. Chez Factor, Foodmaker et Crowd Cooks, votre repas est prêt en quelques minutes, sans cuisiner et presque sans vaisselle." },
-      { q: 'Quelle est l\'option la moins chère sans cuisiner ?', a: "Factor a le prix par portion le plus bas parmi les plats préparés, mais comptez les frais de livraison. Si vous cuisinez en un quart d'heure, Foodprepper est moins cher par portion, mais il ne livre qu'en Flandre et à Bruxelles." },
+      { q: 'Quelle est l\'option la moins chère sans cuisiner ?', a: "Foodmaker : la plupart des plats coûtent 7,90 €, plus 5,99 € de livraison, à partir de 39 € par commande. Chez Factor, comptez 9,99 € par repas pour 6 repas, avec jusqu'à 40 % de réduction sur la première box. Si vous cuisinez en un quart d'heure, Foodprepper est le plus rapide, mais il ne livre qu'en Flandre et à Bruxelles." },
       { q: 'Puis-je commander pour un groupe d\'amis ?', a: "Oui. Dans un box à cuisiner, vous choisissez le nombre de personnes ; pour les plats préparés, commandez des plats en plus. Prévoyez assez tôt pour que tout soit livré avant la soirée." },
     ],
   },

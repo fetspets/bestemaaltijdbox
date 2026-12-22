@@ -18,7 +18,7 @@ export const LAATST_BIJGEWERKT_PER_TAAL: Record<string, string> = {
 };
 
 /** Dezelfde controledatum in ISO-vorm, voor dateModified in de markup. */
-export const LAATST_GECONTROLEERD_ISO = '2026-12-02';
+export const LAATST_GECONTROLEERD_ISO = '2026-12-22';
 
 /** Jaar in titels en H1, volgt de laatste controle (schuift mee bij de januari-audit). */
 export const JAAR = LAATST_GECONTROLEERD_ISO.slice(0, 4);

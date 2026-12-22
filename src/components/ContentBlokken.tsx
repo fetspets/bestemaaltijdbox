@@ -18,8 +18,8 @@ const kopStijl = {
 
 /** Waarde van één tabelcel; afgeleide kolommen lezen uit aanbieders.ts. */
 const woorden = {
-  nl: { vanaf: 'vanaf', gratis: 'Gratis' },
-  fr: { vanaf: 'à partir de', gratis: 'Gratuite' },
+  nl: { gratis: 'Gratis' },
+  fr: { gratis: 'Gratuite' },
 } as const;
 
 function celWaarde(kolom: BlokTabelKolom, slug: string, porties: number, taal: Locale): string {
@@ -27,7 +27,7 @@ function celWaarde(kolom: BlokTabelKolom, slug: string, porties: number, taal: L
   const w = woorden[taal];
   if (!a) return '—';
   switch (kolom.soort) {
-    case 'portie': return `${w.vanaf} ${euro(a.prijsPerPortie)}`;
+    case 'portie': return euro(a.prijsPerPortie);
     case 'weekprijs': return euro(berekenWeekprijs(a, porties));
     case 'recepten': return `${a.receptenPerWeek}+`;
     case 'score': return `${a.score.totaal.toFixed(1)}/10`;
@@ -150,7 +150,7 @@ export function Blok({ blok, taal = routing.defaultLocale }: { blok: ContentBlok
 
                 <div className="ranking-stats-grid" style={{ marginBottom: 14 }}>
                   {[
-                    { val: `${w.vanaf} ${euro(a.prijsPerPortie)}`, key: taal === 'fr' ? 'Par portion' : 'Per portie' },
+                    { val: euro(a.prijsPerPortie), key: taal === 'fr' ? 'Par portion' : 'Per portie' },
                     { val: euro(berekenWeekprijs(a, 6)), key: taal === 'fr' ? 'Par semaine (2p, 3×)' : 'Per week (2p, 3×)' },
                     { val: `${a.receptenPerWeek}+`, key: taal === 'fr' ? 'Recettes/semaine' : 'Recepten/week' },
                     { val: a.gratisBezorging ? w.gratis : euro(a.bezorgkosten ?? 0), key: taal === 'fr' ? 'Livraison' : 'Bezorging' },
@@ -194,7 +194,7 @@ export function Blok({ blok, taal = routing.defaultLocale }: { blok: ContentBlok
                     <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
                       <span style={{ fontFamily: 'Fraunces, serif', fontSize: 15, fontWeight: 700 }}>{a.naam}</span>
                       <span style={{ fontFamily: 'Fraunces, serif', fontSize: 14, fontWeight: 900, color: '#1B4332' }}>{a.score.totaal.toFixed(1)}/10</span>
-                      <span style={{ fontSize: 12, color: 'var(--muted)' }}>· vanaf {euro(a.prijsPerPortie)}</span>
+                      <span style={{ fontSize: 12, color: 'var(--muted)' }}>· {euro(a.prijsPerPortie)}</span>
                     </div>
                     <p style={{ fontSize: 13, lineHeight: 1.6, color: '#4B5563', margin: 0 }}>{omschrijving}</p>
                   </div>

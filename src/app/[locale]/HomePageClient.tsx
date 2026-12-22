@@ -42,6 +42,9 @@ const accentColors: Record<string, string> = {
   hellofresh: '#1B4332', foodbag: '#1E40AF', 'marley-spoon': '#7C3AED',
 };
 
+/** Weekprijs voor 2 personen × 3 maaltijden, bezorging inbegrepen (prijsPopulaireBox = 6 porties). */
+const weekprijs = (a: Aanbieder) => a.prijsPopulaireBox + (a.gratisBezorging ? 0 : (a.bezorgkosten ?? 0));
+
 export default function HomePageClient({
   sponsor,
   aanbieders: lijst,
@@ -59,6 +62,7 @@ export default function HomePageClient({
   const namen = lijst.map(a => a.naam).join(', ');
   const faqLijst = [0, 1, 2, 3, 4, 5].map(i => ({ q: tf(`v${i}`, { jaar: JAAR }), a: tf(`a${i}`, { jaar: JAAR, n: aantalAanbieders, namen }) }));
   const jsonLd = bouwJsonLd(lijst, taal);
+  const eur = (n: number) => taal === 'fr' ? `${n.toFixed(2).replace('.', ',')} €` : `€${n.toFixed(2).replace('.', ',')}`;
   const top3 = lijst.slice(0, 3);
   const rest = lijst.slice(3);
   const gesponsord = sponsor ? lijst.find(a => a.slug === sponsor.slug) : undefined;
@@ -126,9 +130,14 @@ export default function HomePageClient({
         <p style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.65, marginBottom: 20, maxWidth: 560 }}>
           {t('intro', { n: aantalAanbieders })}
         </p>
-        <a href="#quiz" data-plaatsing="hero-quiz" style={{ display: 'inline-block', marginBottom: 20, fontSize: 14, fontWeight: 700, color: '#1B4332', textDecoration: 'underline' }}>
-          {t('heroQuizLink')}
-        </a>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px 24px', marginBottom: 20 }}>
+          <a href="#vergelijkingstabel" style={{ fontSize: 14, fontWeight: 700, color: '#1B4332', textDecoration: 'underline' }}>
+            {t('heroTabelLink', { n: aantalAanbieders })}
+          </a>
+          <a href="#quiz" data-plaatsing="hero-quiz" style={{ fontSize: 14, fontWeight: 700, color: '#1B4332', textDecoration: 'underline' }}>
+            {t('heroQuizLink')}
+          </a>
+        </div>
 
         {/* Stats */}
         <div style={{ display: 'flex', gap: 24, marginBottom: 24, flexWrap: 'wrap' }}>
@@ -193,7 +202,7 @@ export default function HomePageClient({
                 <div className="ranking-stats-grid">
                   {[
                     { val: a.score.totaal.toFixed(1), key: 'Score' },
-                    { val: taal === 'fr' ? `dès ${a.prijsPerPortie.toFixed(2).replace('.', ',')} €` : `v.a. €${a.prijsPerPortie.toFixed(2)}`, key: t('perPortie') },
+                    { val: eur(a.prijsPerPortie), key: t('perPortie') },
                     { val: `${a.receptenPerWeek}+`, key: taal === 'fr' ? 'Recettes' : 'Recepten' },
                     { val: a.gratisBezorging ? (taal === 'fr' ? 'Gratuite' : 'Gratis') : taal === 'fr' ? `${a.bezorgkosten?.toFixed(2).replace('.', ',')} €` : `€${a.bezorgkosten?.toFixed(2).replace('.', ',')}`, key: t('bezorging') },
                   ].map(({ val, key }) => (
@@ -251,11 +260,11 @@ export default function HomePageClient({
             </div>
             <div style={{ flex: 1, minWidth: 0 }}>
               <div style={{ fontFamily: 'Fraunces, serif', fontSize: 15, fontWeight: 700 }}>{a.naam} {a.belgisch && '🇧🇪'}</div>
-              <div style={{ fontSize: 12, color: 'var(--muted)' }}>{taal === 'fr' ? `dès ${a.prijsPerPortie.toFixed(2).replace('.', ',')} €/portion` : `v.a. €${a.prijsPerPortie.toFixed(2)}/portie`}</div>
+              <div style={{ fontSize: 12, color: 'var(--muted)' }}>{eur(a.prijsPerPortie)}{taal === 'fr' ? '/portion' : '/portie'}</div>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 4, flexShrink: 0 }}>
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: 4, background: '#E8F5EE', borderRadius: 100, padding: '3px 10px', fontSize: 12, fontWeight: 700, color: '#1B4332' }}>{a.score.totaal.toFixed(1)} ★</div>
-              <Link href={`/aanbieder/${a.slug}`} style={{ fontSize: 12, fontWeight: 700, color: '#1B4332', textDecoration: 'none' }}>{t('review')}</Link>
+              <Link data-plaatsing="home-overige" href={a.ctaUrl || `/ga/${a.slug}`} rel="noopener sponsored nofollow" style={{ display: 'inline-block', background: '#1B4332', color: 'white', borderRadius: 8, padding: '9px 12px', fontSize: 12, fontWeight: 700, textDecoration: 'none', whiteSpace: 'nowrap' }}>{t('naarAanbod')}</Link>
+              <Link href={`/aanbieder/${a.slug}`} style={{ fontSize: 12, fontWeight: 700, color: '#1B4332', textDecoration: 'none', padding: '4px 0' }}>{a.score.totaal.toFixed(1)} ★ · {t('review')}</Link>
             </div>
           </div>
         ))}
@@ -274,17 +283,17 @@ export default function HomePageClient({
         </div>
 
         {/* VERGELIJKINGSTABEL */}
-        <div style={{ marginTop: 48, marginBottom: 48 }}>
+        <div id="vergelijkingstabel" style={{ marginTop: 48, marginBottom: 48, scrollMarginTop: 80 }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8, paddingBottom: 14, borderBottom: '2px solid var(--ink)', flexWrap: 'wrap', gap: 8 }}>
             <h2 style={{ fontSize: 'clamp(18px, 4vw, 26px)', fontWeight: 900 }}>{t('vergelijkAlle')}</h2>
             <div style={{ fontSize: 13, color: 'var(--muted)' }}>{aantalAanbieders} {taal === 'fr' ? 'fournisseurs' : 'aanbieders'}</div>
           </div>
           <p style={{ fontSize: 13, color: 'var(--muted)', marginBottom: 16 }}>{t('tabelIntro', { datum: laatstBijgewerkt(taal) })}</p>
           <div className="table-wrap" style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 12, minWidth: 700 }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 12, minWidth: 860 }}>
               <thead>
                 <tr style={{ background: '#1B4332', color: 'white' }}>
-                  {[t('aanbieder'), 'Score', t('prijsPortie'), t('minMaaltijden'), t('bezorgkost'), '🇧🇪', t('leverdagKiezen'), t('tijdslotKiezen'), t('losBestellen'), t('besteVoor'), ''].map(h => (
+                  {[t('aanbieder'), 'Score', t('perWeek'), t('prijsPortie'), t('minMaaltijden'), t('bezorgkost'), '🇧🇪', t('leverdagKiezen'), t('tijdslotKiezen'), t('losBestellen'), t('besteVoor'), ''].map(h => (
                     <th key={h} style={{ padding: '10px 10px', textAlign: 'left', fontWeight: 600, fontSize: 10, letterSpacing: '0.05em', textTransform: 'uppercase', whiteSpace: 'nowrap' }}>{h}</th>
                   ))}
                 </tr>
@@ -304,9 +313,11 @@ export default function HomePageClient({
                         </div>
                         {a.naam}
                       </div>
+                      <Link data-plaatsing="home-tabel" href={a.ctaUrl || `/ga/${a.slug}`} rel="noopener sponsored nofollow" style={{ display: 'inline-block', marginTop: 6, background: '#1B4332', color: 'white', borderRadius: 7, padding: '7px 11px', fontSize: 11, fontWeight: 700, textDecoration: 'none', whiteSpace: 'nowrap' }}>{t('naarAanbod')}</Link>
                     </td>
                     <td style={{ padding: '10px 10px', fontWeight: 800, color: '#1B4332' }}>{a.score.totaal}</td>
-                    <td style={{ padding: '10px 10px' }}>v.a. €{a.prijsPerPortie.toFixed(2).replace('.', ',')}</td>
+                    <td style={{ padding: '10px 10px', fontWeight: 700, whiteSpace: 'nowrap' }}>{eur(weekprijs(a))}</td>
+                    <td style={{ padding: '10px 10px', whiteSpace: 'nowrap' }}>{eur(a.prijsPerPortie)}</td>
                     <td style={{ padding: '10px 10px', textAlign: 'center' }}>{a.minMaaltijdenPerWeek === 1 ? '—' : `${a.minMaaltijdenPerWeek}/${taal === 'fr' ? 'semaine' : 'week'}`}</td>
                     <td style={{ padding: '10px 10px', color: bezorgGratis ? '#16A34A' : '#DC2626', fontWeight: 600 }}>{bezorgLabel}</td>
                     <td style={{ padding: '10px 10px', textAlign: 'center' }}>{a.belgisch ? '🇧🇪' : '—'}</td>

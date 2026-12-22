@@ -274,7 +274,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
       },
       {
         q: 'Foodprepper est-il moins cher que HelloFresh ?',
-        a: "Cela dépend de vos choix. HelloFresh applique un prix fixe par portion. Foodprepper travaille avec un menu variable — vérifiez le tarif actuel sur foodprepper.be. Les nouveaux clients Foodprepper reçoivent trois fois 15 € de réduction via notre lien, ce qui rend les premières commandes moins chères. HelloFresh propose aussi une réduction de bienvenue.",
+        a: "En général, non. Pour deux personnes et trois repas, HelloFresh coûte 53,49 € par semaine, livraison de 5,99 € comprise. Chez Foodprepper, trois dîners pour deux reviennent à 58,00 €, livraison gratuite (décembre 2026). Les nouveaux clients Foodprepper reçoivent trois fois 15 € de réduction avec notre code promo. HelloFresh offre jusqu'à 70 € aux nouveaux clients, répartis sur les trois premières box.",
       },
       {
         q: 'Lequel convient le mieux aux familles pressées ?',
@@ -412,7 +412,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
       },
       {
         q: 'Lequel est le moins cher ?',
-        a: "Factor a un prix d'entrée par portion plus bas. Les frais de livraison sont proches : 5,99 € chez Factor, 4,90 € chez Crowd Cooks. Comptez le total par semaine plutôt que le prix par portion seul.",
+        a: "Factor. Pour six repas, vous payez 59,94 € plus 5,99 € de livraison, soit 65,93 €. Chez Crowd Cooks, six repas coûtent 69,90 € plus 4,90 €, soit 74,80 € (décembre 2026).",
       },
       {
         q: 'Puis-je mettre en pause ou résilier ?',

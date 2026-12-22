@@ -49,8 +49,8 @@ export default function Prijsindex({ taal }: { taal: Locale }) {
       </p>
       <p style={{ fontSize: 15, lineHeight: 1.7, color: '#374151', marginBottom: 16 }}>
         {fr
-          ? `Une portion coûte de ${eur(p.goedkoopste.portie)} (${p.goedkoopste.naam}) à ${eur(p.duurste.portie)} (${p.duurste.naam}). Le prix médian est de ${eur(p.mediaanAlles)}. Les plats prêts coûtent nettement plus que les box à cuisiner.`
-          : `Een portie kost van ${eur(p.goedkoopste.portie)} (${p.goedkoopste.naam}) tot ${eur(p.duurste.portie)} (${p.duurste.naam}). De mediaanprijs is ${eur(p.mediaanAlles)}. Kant-en-klare maaltijden kosten duidelijk meer dan kookboxen.`}
+          ? `Livraison comprise, une semaine (2 personnes, 3 repas) coûte de ${eur(p.goedkoopste.weekprijs)} (${p.goedkoopste.naam}, ${SOORT_LABEL.fr[p.goedkoopste.soort].toLowerCase()}) à ${eur(p.duurste.weekprijs)} (${p.duurste.naam}).${p.goedkoopsteKoken && p.goedkoopsteKoken.slug !== p.goedkoopste.slug ? ` Le box à cuisiner le moins cher est ${p.goedkoopsteKoken.naam} : ${eur(p.goedkoopsteKoken.weekprijs)}.` : ''} Le prix médian par portion est de ${eur(p.mediaanAlles)}.`
+          : `Inclusief bezorging kost een week (2 personen, 3 maaltijden) van ${eur(p.goedkoopste.weekprijs)} (${p.goedkoopste.naam}, ${SOORT_LABEL.nl[p.goedkoopste.soort].toLowerCase()}) tot ${eur(p.duurste.weekprijs)} (${p.duurste.naam}).${p.goedkoopsteKoken && p.goedkoopsteKoken.slug !== p.goedkoopste.slug ? ` De goedkoopste kookbox is ${p.goedkoopsteKoken.naam}: ${eur(p.goedkoopsteKoken.weekprijs)}.` : ''} De mediaanprijs per portie is ${eur(p.mediaanAlles)}.`}
       </p>
       <div style={{ overflowX: 'auto', background: 'white', border: '1px solid var(--rule)', borderRadius: 12 }}>
         <table style={{ width: '100%', borderCollapse: 'collapse' }}>

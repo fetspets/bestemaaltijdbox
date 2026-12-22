@@ -129,7 +129,7 @@ export default async function SituatiePage({ params }: { params: Promise<{ situa
 
                 <div className="three-col-stats-grid" style={{ border: '1px solid var(--rule)', borderRadius: 10, overflow: 'hidden', fontSize: 12, marginBottom: 14 }}>
                   {[
-                    { val: fr ? `dès ${a.prijsPerPortie.toFixed(2).replace('.', ',')} €` : `vanaf €${a.prijsPerPortie.toFixed(2).replace('.', ',')}`, key: tl('perPortie') },
+                    { val: fr ? `${a.prijsPerPortie.toFixed(2).replace('.', ',')} €` : `€${a.prijsPerPortie.toFixed(2).replace('.', ',')}`, key: tl('perPortie') },
                     { val: `${a.receptenPerWeek}+`, key: tl('receptenWeek') },
                     { val: a.gratisBezorging ? (fr ? 'Gratuite' : 'Gratis') : fr ? `${(a.bezorgkosten ?? 0).toFixed(2).replace('.', ',')} €` : `€${(a.bezorgkosten ?? 0).toFixed(2).replace('.', ',')}`, key: tl('bezorging') },
                   ].map(({ val, key }) => (

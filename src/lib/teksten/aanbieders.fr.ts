@@ -50,7 +50,7 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       voorWie:
         "HelloFresh convient aux couples, aux familles et aux personnes seules qui veulent varier sans y consacrer une soirée. La variété (80+ recettes) permet de composer autour des goûts de chacun. Moins indiqué si vous tenez au circuit court ou au bio : l'approvisionnement est international, ce qui explique aussi le prix.",
       hoeWerktHet:
-        "Vous composez votre box sur hellofresh.be : nombre de personnes (1 à 6) et nombre de repas par semaine (3 à 5). Chaque semaine, vous choisissez vous-même vos recettes parmi plus de 50, variantes en plus. La première livraison est offerte, ensuite 5,99 € par box, et plusieurs jours sont proposés. Pause ou résiliation jusqu'à la date limite, 3 à 6 jours avant la livraison suivante.",
+        "Vous composez votre box sur hellofresh.be : nombre de personnes (1 à 6) et nombre de repas par semaine (2 à 5 ; au moins 3 pour une personne). Chaque semaine, vous choisissez vous-même vos recettes parmi plus de 50, variantes en plus. La première livraison est offerte, ensuite 5,99 € par box, et plusieurs jours sont proposés. Pause ou résiliation jusqu'à la date limite, 3 à 6 jours avant la livraison suivante.",
       vergelijking:
         "Face à Foodbag, HelloFresh est moins cher mais moins local — les deux livrent en Wallonie. Marley Spoon propose des recettes plus travaillées mais ne livre pas au sud du pays, ce qui le sort d'office de la comparaison pour une grande partie des lecteurs francophones. Pour un premier essai avec réduction, HelloFresh reste l'option la plus accessible.",
       eindoordeel:
@@ -159,7 +159,7 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       nietGeschiktVoor: [
         "Vous habitez en Wallonie : Marley Spoon n'y livre pas, uniquement en Flandre et à Bruxelles.",
         'Vous avez peu de temps pour cuisiner : comptez 45 à 60 minutes par recette.',
-        'Vous cherchez le box repas le moins cher : le prix par portion est plus élevé que chez la plupart des concurrents.',
+        'Vous cherchez le box repas le moins cher : au tarif normal, vous payez à peu près autant que chez HelloFresh, mais la réduction de bienvenue est répartie sur 12 box.',
         'Vous cuisinez pour de jeunes enfants aux goûts simples : les recettes sont parfois complexes ou plus relevées.',
         'Vous voulez choisir vos ingrédients à la carte : vous choisissez dans un menu, pas ingrédient par ingrédient.',
       ],
@@ -230,7 +230,7 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       faq: [
         {
           vraag: 'Foodprepper est-il cher ?',
-          antwoord: "Foodprepper n'est ni le box repas le moins cher de Belgique, ni le plus cher. Le prix dépend des repas choisis et du nombre de personnes. Les nouveaux clients profitent d'une réduction de bienvenue : 3 x 15 € sur les 3 premières commandes (jusqu'à 45 €), appliquée avec notre code promo. Les prix actuels sont sur foodprepper.be et peuvent changer.",
+          antwoord: "Foodprepper n'est ni le box repas le moins cher de Belgique, ni le plus cher. Pour 2 personnes et 3 dîners, nous arrivons à 58,00 € (environ 9,67 € la portion, panier du 22 décembre 2026), livraison gratuite comprise. Le prix varie selon les plats et la commande minimum est de 55 €. Les nouveaux clients profitent d'une réduction de bienvenue : 3 x 15 € sur les 3 premières commandes (jusqu'à 45 €), appliquée avec notre code promo. Les prix actuels sont sur foodprepper.be et peuvent changer.",
         },
         {
           vraag: 'Puis-je commander sans abonnement ?',
@@ -317,7 +317,7 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
     ],
     cons: [
       'Frais de livraison de 5,99 € par commande',
-      'Dès 8,79 € la portion après la première box',
+      'Après la première box, 9,99 € la portion pour 6 repas (8,79 € dès 14)',
       "Aucune expérience de cuisine",
     ],
     besteVoor: 'manger sans cuisiner, partout en Belgique',
@@ -374,37 +374,37 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
   },
 
   foodmaker: {
-    ctaSubtekst: 'Jeroen Meus · livraison gratuite partout en Belgique',
+    ctaSubtekst: 'Jeroen Meus · livré partout en Belgique',
     tagline: 'Qualité artisanale anversoise — livrée dans toute la Belgique',
     beschrijving:
-      "Foodmaker prépare des plats à réchauffer à Anvers, avec une collaboration signée Jeroen Meus. La livraison est gratuite dans tout le pays, Wallonie comprise, et il n'y a pas d'abonnement obligatoire.",
+      "Foodmaker prépare des plats à réchauffer à Anvers, avec une collaboration signée Jeroen Meus. La livraison couvre tout le pays, Wallonie comprise (5,99 €), et il n'y a pas d'abonnement obligatoire.",
     opzegTermijn: 'aucun abonnement obligatoire',
     uitgebreideReview: {
       intro:
-        "Foodmaker est un acteur belge de plats préparés, basé à Anvers. Pour le lecteur francophone, deux éléments comptent : la livraison gratuite partout en Belgique et l'absence d'abonnement, ce qui permet de tester sans engagement.",
+        "Foodmaker est un acteur belge de plats préparés, basé à Anvers. Pour le lecteur francophone, deux éléments comptent : la livraison partout en Belgique et l'absence d'abonnement, ce qui permet de tester sans engagement.",
       testervaring:
-        "L'offre est large pour du prêt-à-réchauffer — une trentaine de plats par semaine — et inclut une gamme entièrement végane. La qualité est constante, avec un positionnement artisanal assumé. Minimum de commande de 39,90 €.",
+        "L'offre est large pour du prêt-à-réchauffer — une trentaine de plats par semaine — et inclut une gamme entièrement végane. La qualité est constante, avec un positionnement artisanal assumé. La plupart des plats coûtent 7,90 € et la commande minimum est de 39 €.",
       voorWie:
         "Pour qui veut de la qualité belge sans cuisiner ni s'engager. Convient bien aux personnes seules et aux ménages au rythme irrégulier, puisque rien n'oblige à commander chaque semaine.",
       hoeWerktHet:
-        "Vous commandez quand cela vous arrange, sans abonnement. Livraison gratuite dans toute la Belgique, minimum 39,90 € par commande. Les plats se réchauffent en quelques minutes.",
+        "Vous commandez quand cela vous arrange, sans abonnement. Livraison le mardi dans toute la Belgique pour 5,99 €, minimum 39 € par commande. Les plats se réchauffent en quelques minutes.",
       vergelijking:
-        "Face à Factor, Foodmaker est plus belge et livre gratuitement, mais impose un minimum de commande. Face à Crowd Cooks, la couverture nationale est plus large et les créneaux plus souples.",
+        "Face à Factor, Foodmaker est plus belge et moins cher par portion (7,90 € contre 9,99 € pour 6 repas), mais impose un minimum de commande. Les frais de livraison sont identiques : 5,99 €. Face à Crowd Cooks, la couverture nationale est plus large et les créneaux plus souples.",
       eindoordeel:
         "Une valeur sûre si vous cherchez du belge prêt à réchauffer sans engagement, où que vous habitiez dans le pays.",
     },
-    kenmerken: ['👨‍🍳 Recettes Jeroen Meus', '🇧🇪 Artisanal belge', '✓ Sans abonnement', '✓ Livraison gratuite nationale'],
+    kenmerken: ['👨‍🍳 Recettes Jeroen Meus', '🇧🇪 Artisanal belge', '✓ Sans abonnement', '✓ Partout en Belgique'],
     pros: [
-      'Livraison gratuite dans toute la Belgique',
+      'Livraison dans toute la Belgique, Wallonie comprise',
       'Aucun abonnement obligatoire',
       'Gamme végane complète',
       'Une trentaine de plats par semaine',
     ],
-    cons: ['Minimum de commande de 39,90 €', 'Aucune réduction de bienvenue permanente', 'Prix par portion élevé'],
+    cons: ['Minimum de commande de 39 €', 'Aucune réduction de bienvenue permanente', '5,99 € de frais de livraison'],
     besteVoor: 'du belge prêt à réchauffer, sans engagement',
     seoTitle: 'Foodmaker avis (2026) : plats belges livrés partout en Belgique',
     seoDescription:
-      "Notre avis sur Foodmaker : plats préparés à Anvers, livraison gratuite nationale et sans abonnement. Prix, choix et gamme végane.",
+      "Notre avis sur Foodmaker : plats préparés à Anvers, livrés dans tout le pays et sans abonnement. Prix, choix et gamme végane.",
   },
 
   ekomenu: {
@@ -417,7 +417,7 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       intro:
         "Ekomenu occupe une place à part dans notre comparatif : 100 % bio, avec une large offre végétarienne et végane. Le problème pour une partie de nos lecteurs est simple : la livraison ne dépasse pas la Flandre et Bruxelles.",
       testervaring:
-        "Les ingrédients sont certifiés biologiques et la qualité des légumes s'en ressent. Le prix par portion est plus bas que chez plusieurs concurrents non bio, ce qui surprend. L'offre hebdomadaire (plus de 35 plats, dont du poisson et de la viande) reste plus restreinte que chez HelloFresh.",
+        "Les ingrédients sont certifiés biologiques et la qualité des légumes s'en ressent. Pour deux personnes et trois repas, vous payez à peu près autant que chez HelloFresh (53,50 € contre 53,49 €, frais compris), ce qui surprend pour du 100 % bio. L'offre hebdomadaire (plus de 35 plats, dont du poisson et de la viande) reste plus restreinte que chez HelloFresh.",
       voorWie:
         "Pour les Bruxellois et Flamands qui tiennent au bio et mangent souvent végétarien ou végan. Sans objet en Wallonie.",
       hoeWerktHet:
@@ -430,7 +430,7 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
     kenmerken: ['🌱 100 % bio', '⚠️ Pas de livraison en Wallonie', '✓ Livraison gratuite', '✓ Résiliable chaque semaine'],
     pros: [
       'Seul box 100 % bio de notre comparatif',
-      'Prix par portion inférieur à plusieurs concurrents',
+      'Prix par semaine comparable à celui des box non bio',
       'Livraison gratuite',
     ],
     cons: [

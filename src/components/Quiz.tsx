@@ -69,7 +69,7 @@ const vragen: Array<{ vraagSleutel: string; opties: Optie[] }> = [
   {
     vraagSleutel: 'v2',
     opties: [
-      { labelSleutel: 'v2o0', scores: { hf: 3, fb: 0, ms: 0, ek: 0, fp: 2, cc: 0, fa: 0 } },
+      { labelSleutel: 'v2o0', scores: { hf: 3, fb: 0, ms: 1, ek: 1, fp: 0, cc: 0, fa: 0 } },
       { labelSleutel: 'v2o1', scores: { hf: 2, fb: 1, ms: 1, ek: 0, fp: 3, cc: 2, fa: 2 } },
       { labelSleutel: 'v2o2', scores: { hf: 1, fb: 0, ms: 0, ek: 2, fp: 0, cc: 0, fa: 2 } },
       { labelSleutel: 'v2o3', scores: { hf: 0, fb: 1, ms: 3, ek: 0, fp: 0, cc: 0, fa: 0 } },

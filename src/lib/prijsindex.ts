@@ -3,6 +3,7 @@
 // ze bijwerkt door de aanbiedersdata aan te passen. Niets hier hardcoderen.
 import type { Locale } from '@/i18n/routing';
 import { aanbiedersVoor } from '@/lib/teksten';
+import { berekenWeekprijs } from '@/lib/gidsen';
 import { LAATST_GECONTROLEERD_ISO } from '@/lib/site';
 
 export type BoxSoort = 'kookbox' | 'snel' | 'kant-en-klaar';
@@ -45,19 +46,21 @@ export function prijsindex(taal: Locale) {
         soort: SOORT[a.slug] ?? 'kookbox',
         portie: a.prijsPerPortie,
         bezorging,
-        weekprijs: a.prijsPerPortie * PORTIES_PER_WEEK + bezorging,
+        weekprijs: berekenWeekprijs(a, PORTIES_PER_WEEK),
         wallonie: a.levergebied === 'heel-belgie' ? 'ja' : a.levergebied === 'gedeeltelijk' ? 'deels' : 'nee',
         welkomst: a.kortingsCode?.bedragKort,
       };
     })
-    .sort((x, y) => x.portie - y.portie);
+    .sort((x, y) => x.weekprijs - y.weekprijs);
 
   const koken = rijen.filter(r => r.soort !== 'kant-en-klaar').map(r => r.portie);
   const klaar = rijen.filter(r => r.soort === 'kant-en-klaar').map(r => r.portie);
   return {
     rijen,
+    // Rangschikking op weekprijs inclusief bezorging: dat is wat je echt betaalt.
     goedkoopste: rijen[0],
     duurste: rijen[rijen.length - 1],
+    goedkoopsteKoken: rijen.find(r => r.soort !== 'kant-en-klaar'),
     mediaanAlles: mediaan(rijen.map(r => r.portie)),
     mediaanKoken: koken.length ? mediaan(koken) : undefined,
     mediaanKlaar: klaar.length ? mediaan(klaar) : undefined,
