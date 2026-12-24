@@ -483,7 +483,7 @@ export const aanbieders: Aanbieder[] = [
     },
     ranking: 6,
     status: 'active',
-    score: { totaal: 7.8, smaak: 7.8, prijsKwaliteit: 6.8, flexibiliteit: 8.0, duurzaamheid: 6.5, gemak: 9.3 },
+    score: { totaal: 7.8, smaak: 7.8, prijsKwaliteit: 6.8, flexibiliteit: 8.0, duurzaamheid: 7.5, gemak: 9.3 },
     // 4 maaltijden €49,90 + €10 per extra maaltijd: 6 maaltijden = €69,90 (22/12/2026).
     prijsPerPortie: 11.65,
     prijsPopulaireBox: 69.90,

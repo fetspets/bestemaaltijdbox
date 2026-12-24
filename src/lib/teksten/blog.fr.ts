@@ -1775,7 +1775,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'ul',
         items: [
           'Factor : le plus grand choix et plusieurs styles diététiques, livraison dans tout le pays, + 5,99 € par livraison',
-          'Crowd Cooks : plats belges, portions de 400 à 450 g, livraison à Bruxelles, Liège, Charleroi, Namur et en Brabant wallon, + 4,90 €',
+          'Crowd Cooks : plats belges, portions de 400 à 450 g, livraison à Bruxelles, Anvers, Gand, Liège, Charleroi, Namur, Mons et dans les deux Brabants, + 4,90 €',
           'Foodmaker : qualité artisanale anversoise avec Jeroen Meus, le plus souvent 7,90 € le plat, livraison nationale à 5,99 €, commande dès 39 €',
         ],
       },
@@ -1799,7 +1799,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
     faq: [
       {
         q: 'Quels services de plats préparés livrent en Wallonie ?',
-        a: "Factor et Foodmaker livrent dans toute la Belgique. Crowd Cooks couvre Bruxelles, le Brabant wallon, Liège, Charleroi et Namur, mais pas l'ensemble du territoire — vérifiez votre code postal.",
+        a: "Factor et Foodmaker livrent dans toute la Belgique. Crowd Cooks couvre Bruxelles, les deux Brabants, Anvers, Gand, Liège, Charleroi, Namur et Mons, mais pas l'ensemble du territoire — vérifiez votre code postal.",
       },
       {
         q: 'Faut-il un abonnement ?',

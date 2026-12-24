@@ -400,7 +400,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
     seoDescription:
       "Deux services de plats prêts à réchauffer comparés : Crowd Cooks est belge avec des frais de livraison plus bas, Factor couvre tout le pays.",
     verdictTekst:
-      "Crowd Cooks et Factor jouent dans le même segment : rien à cuisiner, seulement à réchauffer. Bonne nouvelle pour un lecteur francophone, les deux sont accessibles au sud du pays — Factor livre partout en Belgique, Crowd Cooks couvre Bruxelles, le Brabant wallon, Liège, Charleroi et Namur. Crowd Cooks est plus belge, avec des portions de 400 à 450 g, et facture moins cher la livraison, mais impose un créneau du dimanche ou du lundi. Factor offre plus de souplesse et un prix d'entrée plus bas. Vérifiez d'abord votre code postal chez Crowd Cooks.",
+      "Crowd Cooks et Factor jouent dans le même segment : rien à cuisiner, seulement à réchauffer. Bonne nouvelle pour un lecteur francophone, les deux sont accessibles au sud du pays — Factor livre partout en Belgique, Crowd Cooks couvre Bruxelles, les deux Brabants, Anvers, Gand, Liège, Charleroi, Namur et Mons. Crowd Cooks est belge et en partie bio, avec des portions de 400 à 450 g, et facture moins cher la livraison, mais impose un créneau du dimanche ou du lundi. Factor offre plus de souplesse et un prix d'entrée plus bas. Vérifiez d'abord votre code postal chez Crowd Cooks.",
     faq: [
       {
         q: 'Les deux livrent-ils en Wallonie ?',
