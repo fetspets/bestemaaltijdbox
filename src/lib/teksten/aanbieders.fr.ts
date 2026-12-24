@@ -25,7 +25,7 @@ export type AanbiederTeksten = Pick<
   | 'besteVoor'
   | 'opzegTermijn'
 > &
-  Partial<Pick<Aanbieder, 'seoTitle' | 'seoDescription' | 'ctaSubtekst' | 'ctaTekst' | 'ctaTekst2' | 'kortingsCode' | 'badge'>>;
+  Partial<Pick<Aanbieder, 'seoTitle' | 'seoDescription' | 'ctaSubtekst' | 'ctaTekst' | 'ctaTekst2' | 'kortingsCode' | 'badge' | 'bioLabel'>>;
 
 export const aanbiedersFr: Record<string, AanbiederTeksten> = {
   hellofresh: {
@@ -336,28 +336,30 @@ export const aanbiedersFr: Record<string, AanbiederTeksten> = {
       voorwaarden: "Réservé aux nouveaux clients · 20 € en semaine 1 + 4 × 10 € · résiliable chaque semaine · vérifiez votre code postal",
       beschrijving: "20 € de réduction la première semaine, puis 10 € par semaine pendant quatre semaines — 60 € au total. Commandez via notre lien : Crowd Cooks affiche le code promo en haut de sa page de commande, vous n'avez donc rien à chercher.",
     },
+    bioLabel: 'En partie : min. 6 plats sur 12',
     tagline: 'Plats belges préparés par des chefs — large couverture wallonne',
     beschrijving:
-      "Crowd Cooks prépare des plats belges à réchauffer, avec de grosses portions. La livraison couvre Bruxelles, le Brabant wallon, Liège, Charleroi et Namur, en plus de la Flandre — une couverture wallonne bien plus large que la moyenne des concurrents rapides.",
+      "Crowd Cooks prépare des plats belges à réchauffer : viande, poisson et végétarien, dont au moins 6 sur 12 certifiés bio chaque semaine. La livraison couvre Bruxelles, les deux Brabants, Anvers, Gand, Liège, Charleroi, Namur et Mons — une couverture wallonne bien plus large que la moyenne des concurrents rapides.",
     opzegTermijn: 'résiliable chaque semaine',
     uitgebreideReview: {
       intro:
         "Crowd Cooks est un service belge de plats préparés par des chefs. Ce qui le distingue pour un lecteur francophone : la zone de livraison inclut explicitement Liège, Charleroi, Namur et le Brabant wallon, là où plusieurs concurrents s'arrêtent à Bruxelles.",
       testervaring:
-        "Les portions sont généreuses — plus de 450 grammes — et les plats restent dans un registre belge reconnaissable. Douze nouveaux plats par semaine, livrés le dimanche ou le lundi, ce qui convient bien à qui planifie la semaine à l'avance. Les frais de livraison de 4,90 € sont à prévoir.",
+        "Les portions font 400 à 450 grammes et les plats restent dans un registre belge reconnaissable. Selon Crowd Cooks, au moins 6 des 12 plats de la semaine sont entièrement bio et certifiés, au même prix que les autres. Douze nouveaux plats par semaine, livrés le dimanche ou le lundi, ce qui convient bien à qui planifie la semaine à l'avance. Les frais de livraison de 4,90 € sont à prévoir.",
       voorWie:
         "Pour qui veut du belge sans cuisiner, avec de vraies portions. Le créneau du dimanche ou lundi suppose toutefois d'anticiper : ce n'est pas une solution de dernière minute.",
       hoeWerktHet:
         "Vous composez votre commande en ligne et recevez les plats prêts le dimanche ou le lundi. Rien à cuisiner, seulement à réchauffer. Résiliable chaque semaine.",
       vergelijking:
-        "Face à Factor, Crowd Cooks est plus belge et plus copieux, mais son créneau de livraison est plus rigide. Face à Foodbag, la différence est simple : ici, vous ne cuisinez pas.",
+        "Face à Factor, Crowd Cooks est belge et en partie bio, mais son créneau de livraison est plus rigide. Face à Foodbag, la différence est simple : ici, vous ne cuisinez pas.",
       eindoordeel:
         "Une bonne option pour les grandes villes wallonnes si vous cherchez du prêt-à-réchauffer belge. Vérifiez votre code postal avant de commander.",
     },
-    kenmerken: ['🇧🇪 Plats belges', '✓ Grosses portions (450 g+)', '✓ Liège, Charleroi, Namur', '+ 4,90 € de livraison'],
+    kenmerken: ['🇧🇪 Plats belges', '✓ Portions de 400 à 450 g', '✓ Bruxelles, Anvers, Gand, Liège, Namur…', '+ 4,90 € de livraison'],
     pros: [
-      'Livre dans les grandes villes wallonnes',
-      'Portions généreuses de plus de 450 g',
+      'Livre à Bruxelles, dans les grandes villes wallonnes et en partie en Flandre',
+      'Au moins 6 plats sur 12 certifiés bio chaque semaine',
+      'Portions de 400 à 450 g',
       'Plats belges préparés par des chefs',
       'Aucune cuisson nécessaire',
     ],

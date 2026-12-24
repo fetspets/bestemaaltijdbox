@@ -61,6 +61,8 @@ export interface Aanbieder {
   };
   prijsPerPortie: number;
   prijsPerPortieLabel?: string;
+  /** Als een deel van het menu bio is: vervangt "Nee" in de feitentabel. `bio` blijft enkel true bij 100% bio. */
+  bioLabel?: string;
   prijsPopulaireBox: number;
   receptenPerWeek: number;
   gratisBezorging: boolean;
@@ -470,14 +472,14 @@ export const aanbieders: Aanbieder[] = [
     logo: '/logos/crowd-cooks.svg',
     merkKleur: '#1B4332',
     tagline: 'Kant-en-klare chef-maaltijden — vers bereid, thuisbezorgd',
-    beschrijving: 'Crowd Cooks is een Belgische kant-en-klare maaltijdservice: verse maaltijden bereid door chefs, die je enkel hoeft op te warmen. Elke week 12 nieuwe gerechten, royale porties van 450+ gram, en bezorging op zondag of maandag (€4,90). Geen koken vereist.',
+    beschrijving: 'Crowd Cooks is een Belgische kant-en-klare maaltijdservice: verse maaltijden bereid door chefs, die je enkel hoeft op te warmen. Elke week 12 nieuwe gerechten met vlees, vis en vegetarisch, waarvan minstens 6 biogecertificeerd, porties van 400 à 450 gram, en bezorging op zondag of maandag (€4,90). Geen koken vereist.',
     uitgebreideReview: {
       intro: 'Crowd Cooks is geen klassieke kookbox maar een kant-en-klare maaltijdservice. De gerechten worden vers bereid door chefs en geleverd — jij warmt ze enkel op in een paar minuten. Een Belgisch alternatief voor wie wil eten zonder te koken.',
-      testervaring: 'Crowd Cooks mikt op het gemak van kant-en-klaar zonder in te boeten op porties: de maaltijden wegen 450 gram of meer, wat ruim is voor het segment. Je kiest wekelijks uit 12 nieuwe gerechten die 5 dagen houdbaar zijn in de koelkast en in enkele minuten warm zijn. Het abonnement is flexibel — pauzeren of annuleren kan met één klik. De bezorging kost €4,90 (op zondag of maandag) — lager dan de €5,99 die Factor in hetzelfde segment aanrekent, al is het niet gratis. De keuze van 12 gerechten is wat beperkter dan bij sommige grotere spelers, en de prijs per portie ligt in de premium-klasse die eigen is aan kant-en-klaar.',
+      testervaring: 'Crowd Cooks mikt op het gemak van kant-en-klaar zonder in te boeten op porties: de maaltijden wegen 400 tot 450 gram en zijn bedoeld als volledige hoofdmaaltijd. Je kiest wekelijks uit 12 nieuwe gerechten, met vlees, vis en vegetarisch. Volgens Crowd Cooks zijn er minstens 6 van de 12 volledig bio en gecertificeerd; je herkent ze aan het biolabel in het menu en ze kosten evenveel als de andere. De gerechten zijn 5 dagen houdbaar zijn in de koelkast en in enkele minuten warm zijn. Het abonnement is flexibel — pauzeren of annuleren kan met één klik. De bezorging kost €4,90 (op zondag of maandag) — lager dan de €5,99 die Factor in hetzelfde segment aanrekent, al is het niet gratis. De bakjes zijn van gerecycleerd materiaal en recycleerbaar. De keuze van 12 gerechten is wat beperkter dan bij sommige grotere spelers, en de prijs per portie ligt in de premium-klasse die eigen is aan kant-en-klaar.',
       voorWie: 'Crowd Cooks is ideaal voor drukke professionals, singles en koppels die gezond willen eten zonder kooktijd. Minder geschikt voor wie het kookplezier zoekt of voor wie prijs de doorslaggevende factor is.',
-      hoeWerktHet: 'Bestellen via crowdcooks.be. Kies wekelijks uit 12 nieuwe gerechten. Bezorging kost €4,90 op zondag of maandag in onder meer Brussel, Vlaams- en Waals-Brabant, Luik, Charleroi, Namen, Gent en Antwerpen. De maaltijden zijn 5 dagen houdbaar in de koelkast en klaar in een paar minuten. Flexibel abonnement: pauzeren of annuleren met één klik.',
+      hoeWerktHet: 'Bestellen via crowdcooks.be. Kies wekelijks uit 12 nieuwe gerechten. Bezorging kost €4,90 op zondag of maandag in onder meer Brussel, Vlaams- en Waals-Brabant, Luik, Charleroi, Namen, Bergen, Gent en Antwerpen. De maaltijden zijn 5 dagen houdbaar in de koelkast en klaar in een paar minuten. Flexibel abonnement: pauzeren of annuleren met één klik.',
       vergelijking: 'Crowd Cooks speelt in hetzelfde kant-en-klaar-segment als Factor, maar is Belgisch en rekent €4,90 bezorgkosten — lager dan de €5,99 van Factor. Tegenover klassieke kookboxen zoals HelloFresh of Foodbag bespaart Crowd Cooks alle kooktijd, maar je levert wel de kookbeleving en een deel van de receptkeuze in.',
-      eindoordeel: 'Crowd Cooks vult een andere behoefte dan de klassieke maaltijdboxen: eten zonder koken, met Belgische verankering en royale porties als troeven. Voor wie tijd de grootste schaarste is en toch verse, royale maaltijden wil, is het een sterk alternatief voor restaurant of take-away.',
+      eindoordeel: 'Crowd Cooks vult een andere behoefte dan de klassieke maaltijdboxen: eten zonder koken, met Belgische verankering en een half biologisch menu als troeven. Voor wie tijd de grootste schaarste is en toch verse maaltijden wil, is het een sterk alternatief voor restaurant of take-away.',
     },
     ranking: 6,
     status: 'active',
@@ -493,8 +495,9 @@ export const aanbieders: Aanbieder[] = [
     opzegTermijn: 'Wekelijks opzegbaar',
     levergebied: 'gedeeltelijk',
     belgisch: true,
-    vegetarisch: false,
+    vegetarisch: true,
     bio: false,
+    bioLabel: 'Deels: min. 6 van de 12',
     affiliateUrl: 'https://tc.tradetracker.net/?c=34031&m=1868354&a=507243&r=&u=https%3A%2F%2Fcrowdcooks.be%2Fnl%2Fonboarding%2Fplan',
     kortingsCode: {
       code: null,
@@ -505,8 +508,8 @@ export const aanbieders: Aanbieder[] = [
       beschrijving: '€20 korting in week 1 + €10 korting per week gedurende 4 weken. Totale besparing: €60. Bestel via onze link: Crowd Cooks toont de actiecode zelf bovenaan de bestelpagina, dus je hoeft niets op te zoeken.',
     },
     ctaSubtekst: 'tot €60 korting · automatisch via onze link',
-    kenmerken: ['⚡ Kant-en-klaar', '🇧🇪 Belgisch', '🚚 Bezorging €4,90', '🍽️ 450+ g per maaltijd'],
-    pros: ['Geen koken vereist — enkel opwarmen', 'Lagere bezorgkosten dan Factor (€4,90 vs €5,99)', 'Belgische service met royale porties (450+ g)', 'Flexibel: pauzeren of annuleren met één klik'],
+    kenmerken: ['⚡ Kant-en-klaar', '🇧🇪 Belgisch', '🚚 Bezorging €4,90', '🍽️ 400-450 g per maaltijd'],
+    pros: ['Geen koken vereist — enkel opwarmen', 'Minstens 6 van de 12 gerechten per week zijn biogecertificeerd', 'Lagere bezorgkosten dan Factor (€4,90 vs €5,99)', 'Belgische service met porties van 400 à 450 g', 'Flexibel: pauzeren of annuleren met één klik'],
     cons: ['Premium prijs per portie', '€4,90 bezorgkosten per levering', 'Beperktere keuze (12 gerechten per week)', 'Minder culinaire beleving dan een kookbox'],
     geschiktVoor: ['singles', 'koppel', 'gezin'],
     losBestellenMogelijk: false,
@@ -515,7 +518,7 @@ export const aanbieders: Aanbieder[] = [
     besteVoor: 'Ready-to-eat',
     minMaaltijdenPerWeek: 4,
     seoTitle: 'Crowd Cooks review 2026: Belgische chef-maaltijden aan huis',
-    seoDescription: 'Crowd Cooks: verse kant-en-klare maaltijden van Belgische chefs, porties van 450+ g. Prijs, bezorging (€4,90), levergebied en onze eerlijke score: 7,8/10. Plus tot €60 welkomstkorting.',
+    seoDescription: 'Crowd Cooks: verse kant-en-klare maaltijden van Belgische chefs, porties van 400 à 450 g. Prijs, bezorging (€4,90), levergebied en onze eerlijke score: 7,8/10. Plus tot €60 welkomstkorting.',
   },
   {
     slug: 'foodmaker',

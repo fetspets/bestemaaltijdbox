@@ -400,7 +400,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
     seoDescription:
       "Deux services de plats prêts à réchauffer comparés : Crowd Cooks est belge avec des frais de livraison plus bas, Factor couvre tout le pays.",
     verdictTekst:
-      "Crowd Cooks et Factor jouent dans le même segment : rien à cuisiner, seulement à réchauffer. Bonne nouvelle pour un lecteur francophone, les deux sont accessibles au sud du pays — Factor livre partout en Belgique, Crowd Cooks couvre Bruxelles, le Brabant wallon, Liège, Charleroi et Namur. Crowd Cooks est plus belge, plus copieux (450 g et plus) et facture moins cher la livraison, mais impose un créneau du dimanche ou du lundi. Factor offre plus de souplesse et un prix d'entrée plus bas. Vérifiez d'abord votre code postal chez Crowd Cooks.",
+      "Crowd Cooks et Factor jouent dans le même segment : rien à cuisiner, seulement à réchauffer. Bonne nouvelle pour un lecteur francophone, les deux sont accessibles au sud du pays — Factor livre partout en Belgique, Crowd Cooks couvre Bruxelles, le Brabant wallon, Liège, Charleroi et Namur. Crowd Cooks est plus belge, avec des portions de 400 à 450 g, et facture moins cher la livraison, mais impose un créneau du dimanche ou du lundi. Factor offre plus de souplesse et un prix d'entrée plus bas. Vérifiez d'abord votre code postal chez Crowd Cooks.",
     faq: [
       {
         q: 'Les deux livrent-ils en Wallonie ?',
@@ -408,7 +408,7 @@ export const vergelijkingenFr: Record<string, Partial<Vergelijking>> = {
       },
       {
         q: 'Quelle est la principale différence ?',
-        a: "Les deux livrent des plats prêts à réchauffer. Crowd Cooks est un service belge avec de grosses portions et une livraison le dimanche ou le lundi. Factor propose plus de styles diététiques et des créneaux plus souples.",
+        a: "Les deux livrent des plats prêts à réchauffer. Crowd Cooks est un service belge, avec au moins 6 plats sur 12 certifiés bio et une livraison le dimanche ou le lundi. Factor propose plus de styles diététiques et des créneaux plus souples.",
       },
       {
         q: 'Lequel est le moins cher ?',

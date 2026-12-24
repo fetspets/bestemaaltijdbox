@@ -166,7 +166,7 @@ const resultaten: Record<string, {
     bullets: [
       'Geen koken — klaar in een paar minuten',
       'Bezorging op zondag of maandag (€4,90)',
-      'Belgisch, met royale porties van 450+ gram',
+      'Belgisch, met porties van 400 à 450 gram',
     ],
     runnerUp: { slug: 'factor', naam: 'Factor', vergelijkSlug: 'crowd-cooks-vs-factor' },
   },
@@ -207,7 +207,7 @@ const resultatenFr: Record<string, { tagline: string; bullets: string[] }> = {
   },
   cc: {
     tagline: 'Des plats belges prêts à manger : préparés frais, il suffit de réchauffer.',
-    bullets: ['Rien à cuisiner, prêt en quelques minutes', 'Livraison le dimanche ou le lundi (4,90 €)', 'Belge, avec de grandes portions de 450 g et plus'],
+    bullets: ['Rien à cuisiner, prêt en quelques minutes', 'Livraison le dimanche ou le lundi (4,90 €)', 'Belge, avec des portions de 400 à 450 g'],
   },
   fa: {
     tagline: 'Des plats de chef prêts à manger : quelques minutes au micro-ondes, rien à cuisiner.',

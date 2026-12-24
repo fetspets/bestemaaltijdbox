@@ -1727,7 +1727,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       { type: 'h2', text: 'Factor face à un box à cuisiner' },
       {
         type: 'p',
-        text: "La grande différence avec HelloFresh ou Foodbag est que vous ne cuisinez pas. Cela fait gagner du temps, mais vous perdez le plaisir de préparer et une partie de la fraîcheur. Si vous cherchez du prêt-à-réchauffer belge avec de grosses portions, regardez Crowd Cooks ou Foodmaker.",
+        text: "La grande différence avec HelloFresh ou Foodbag est que vous ne cuisinez pas. Cela fait gagner du temps, mais vous perdez le plaisir de préparer et une partie de la fraîcheur. Si vous cherchez du prêt-à-réchauffer belge, regardez Crowd Cooks ou Foodmaker.",
       },
       { type: 'h2', text: 'Notre verdict' },
       {
@@ -1775,7 +1775,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         type: 'ul',
         items: [
           'Factor : le plus grand choix et plusieurs styles diététiques, livraison dans tout le pays, + 5,99 € par livraison',
-          'Crowd Cooks : plats belges, portions de plus de 450 g, livraison à Bruxelles, Liège, Charleroi, Namur et en Brabant wallon, + 4,90 €',
+          'Crowd Cooks : plats belges, portions de 400 à 450 g, livraison à Bruxelles, Liège, Charleroi, Namur et en Brabant wallon, + 4,90 €',
           'Foodmaker : qualité artisanale anversoise avec Jeroen Meus, le plus souvent 7,90 € le plat, livraison nationale à 5,99 €, commande dès 39 €',
         ],
       },
@@ -1792,7 +1792,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       { type: 'h2', text: 'Lequel choisir ?' },
       {
         type: 'p',
-        text: "Vous cherchez le plus grand choix et des styles diététiques marqués (high-protein, calories contrôlées) ? Factor est le plus solide, et il livre partout. Vous voulez du belge avec de grosses portions ? Crowd Cooks, à condition que votre code postal soit couvert. Vous cherchez le prix le plus bas, sans abonnement ? Foodmaker.",
+        text: "Vous cherchez le plus grand choix et des styles diététiques marqués (high-protein, calories contrôlées) ? Factor est le plus solide, et il livre partout. Vous voulez du belge, en partie bio ? Crowd Cooks, à condition que votre code postal soit couvert. Vous cherchez le prix le plus bas, sans abonnement ? Foodmaker.",
       },
       { type: 'cta', tekst: "Voir l'offre de Factor", slug: 'factor' },
     ],
@@ -1887,7 +1887,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
       { type: 'p', text: "GTA 6 sort le 19 novembre 2026. Pour beaucoup de joueurs, c'est une longue soirée (ou nuit) devant l'écran, seul ou entre amis. Cuisiner n'y a pas vraiment sa place, et commander une pizza chaque soir revient vite cher. Un box repas est un bon compromis : vous mangez chaud et varié sans lâcher la manette trop longtemps." },
       { type: 'p', text: "Il existe deux formules. Les plats préparés arrivent entièrement cuisinés : il suffit de les réchauffer. Le box à cuisiner contient les ingrédients et la recette. Pour une soirée gaming, le plat préparé est le plus simple, mais un box à cuisiner rapide coûte moins cher par portion." },
       { type: 'h2', text: 'Plats préparés : réchauffer et reprendre la partie' },
-      { type: 'p', html: true, text: 'Si vous ne voulez vraiment pas cuisiner, trois services existent en Belgique. <a href="/fr/fournisseur/factor" style="color:#1B4332;font-weight:600">Factor</a> offre le plus grand choix et livre dans tout le pays. <a href="/fr/fournisseur/foodmaker" style="color:#1B4332;font-weight:600">Foodmaker</a> affiche le prix le plus bas (le plus souvent 7,90 € le plat), fonctionne sans abonnement et livre aussi partout en Belgique. <a href="/fr/fournisseur/crowd-cooks" style="color:#1B4332;font-weight:600">Crowd Cooks</a> mise sur de grandes portions, mais ne livre pas partout : vérifiez votre code postal.' },
+      { type: 'p', html: true, text: 'Si vous ne voulez vraiment pas cuisiner, trois services existent en Belgique. <a href="/fr/fournisseur/factor" style="color:#1B4332;font-weight:600">Factor</a> offre le plus grand choix et livre dans tout le pays. <a href="/fr/fournisseur/foodmaker" style="color:#1B4332;font-weight:600">Foodmaker</a> affiche le prix le plus bas (le plus souvent 7,90 € le plat), fonctionne sans abonnement et livre aussi partout en Belgique. <a href="/fr/fournisseur/crowd-cooks" style="color:#1B4332;font-weight:600">Crowd Cooks</a> propose au moins 6 plats sur 12 entièrement bio, mais ne livre pas partout : vérifiez votre code postal.' },
       {
         type: 'tabel',
         kop: 'Plats préparés comparés',
@@ -1925,7 +1925,7 @@ export const blogFr: Record<string, Partial<BlogPost>> = {
         "Pensez à mettre votre abonnement en pause après la sortie si vous voulez recuisiner vous-même. C'est possible chaque semaine chez la plupart des fournisseurs.",
       ]},
       { type: 'h2', text: 'Lequel choisir ?' },
-      { type: 'p', text: "Pour ne pas cuisiner du tout, prenez des plats préparés : Foodmaker pour le prix le plus bas ou si vous ne voulez pas d'abonnement, Factor pour des plats riches en protéines ou à calories contrôlées, Crowd Cooks pour les grandes portions si votre commune est desservie. Si vous cuisinez vite, HelloFresh est le meilleur choix en Wallonie, et Foodprepper le plus rapide en Flandre et à Bruxelles." },
+      { type: 'p', text: "Pour ne pas cuisiner du tout, prenez des plats préparés : Foodmaker pour le prix le plus bas ou si vous ne voulez pas d'abonnement, Factor pour des plats riches en protéines ou à calories contrôlées, Crowd Cooks pour des plats en partie bio si votre commune est desservie. Si vous cuisinez vite, HelloFresh est le meilleur choix en Wallonie, et Foodprepper le plus rapide en Flandre et à Bruxelles." },
       { type: 'p', html: true, text: 'Consultez les offres de bienvenue actuelles sur notre <a href="/fr/codes-promo" style="color:#1B4332;font-weight:600">page des codes promo</a>. Nous recevons une petite commission via les liens de cette page, sans surcoût pour vous.' },
     ],
     faqKop: 'Questions fréquentes sur les repas pendant le gaming',

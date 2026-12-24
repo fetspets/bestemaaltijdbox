@@ -31,7 +31,7 @@ const TEKST: Record<'nl' | 'fr', KortingscodeTekst> = {
     ],
     overKop: 'Waarom Crowd Cooks?',
     overAlineas: [
-      'Crowd Cooks is een Belgische kant-en-klare maaltijdservice — geen kookbox, maar verse maaltijden bereid door chefs die je in een paar minuten opwarmt. Elke week kies je uit 12 nieuwe gerechten met royale porties van 450+ gram, 5 dagen houdbaar in de koelkast. De bezorging (€4,90) gebeurt op zondag of maandag en het abonnement is flexibel: pauzeren of annuleren kan met één klik. Ideaal voor drukke professionals, singles en koppels die gezond willen eten zonder kooktijd.',
+      'Crowd Cooks is een Belgische kant-en-klare maaltijdservice — geen kookbox, maar verse maaltijden bereid door chefs die je in een paar minuten opwarmt. Elke week kies je uit 12 nieuwe gerechten met porties van 400 à 450 gram, 5 dagen houdbaar in de koelkast. De bezorging (€4,90) gebeurt op zondag of maandag en het abonnement is flexibel: pauzeren of annuleren kan met één klik. Ideaal voor drukke professionals, singles en koppels die gezond willen eten zonder kooktijd.',
     ],
     reviewTekst: 'Lees onze volledige Crowd Cooks review →',
     allesTekst: '← Alle kortingscodes bekijken',
@@ -67,7 +67,7 @@ const TEKST: Record<'nl' | 'fr', KortingscodeTekst> = {
     ],
     overKop: 'Pourquoi Crowd Cooks ?',
     overAlineas: [
-      "Crowd Cooks est un service belge de plats préparés : pas un box à cuisiner, mais des repas frais préparés par des chefs, à réchauffer en quelques minutes. Chaque semaine, vous choisissez parmi 12 nouveaux plats aux portions généreuses (450 g et plus), qui se conservent 5 jours au réfrigérateur. La livraison (4,90 €) a lieu le dimanche ou le lundi et l'abonnement est flexible : pause ou annulation en un clic. Idéal pour les professionnels pressés, les personnes seules et les couples qui veulent manger sainement sans cuisiner.",
+      "Crowd Cooks est un service belge de plats préparés : pas un box à cuisiner, mais des repas frais préparés par des chefs, à réchauffer en quelques minutes. Chaque semaine, vous choisissez parmi 12 nouveaux plats (portions de 400 à 450 g), qui se conservent 5 jours au réfrigérateur. La livraison (4,90 €) a lieu le dimanche ou le lundi et l'abonnement est flexible : pause ou annulation en un clic. Idéal pour les professionnels pressés, les personnes seules et les couples qui veulent manger sainement sans cuisiner.",
     ],
     reviewTekst: 'Lire notre avis complet sur Crowd Cooks →',
     allesTekst: '← Voir tous les codes promo',

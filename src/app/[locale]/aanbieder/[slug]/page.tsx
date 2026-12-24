@@ -471,7 +471,7 @@ export default async function AanbiederPage({ params }: { params: Promise<{ slug
                 [t('opzegbaar'), a.opzegTermijn],
                 [t('belgisch'), jaNee(a.belgisch, '🇧🇪 Ja')],
                 [fr ? 'Végétarien' : 'Vegetarisch', jaNee(a.vegetarisch, '✓ Ja')],
-                [tl('biologisch'), jaNee(a.bio, '✓ Ja')],
+                [tl('biologisch'), a.bioLabel ?? jaNee(a.bio, '✓ Ja')],
               ].map(([k, v]) => (
                 <div key={k} style={{ display: 'flex', justifyContent: 'space-between', padding: '6px 0', borderBottom: '1px solid var(--rule)', fontSize: 13 }}>
                   <span style={{ color: 'var(--muted)' }}>{k}</span>
